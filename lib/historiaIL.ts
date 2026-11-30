@@ -45,8 +45,6 @@ export type Momento = {
   // Só as convenções que vêm aí: banner na página inicial nos dias da convenção e entrada no calendário (/datas) até lá.
   banner?: { etiqueta: string; titulo: string; frase: string; imagem: Img };
   link?: { texto: string; href: string };
-  // Momentos da IL Trofa: aparecem na parte "A IL na Trofa" da página, à parte da história do partido.
-  trofa?: true;
 };
 
 const data = (id: string, titulo: string, dia: [number, number], desde: number): DataAnual => ({
@@ -110,7 +108,6 @@ export const momentosIL: Momento[] = [
     texto: [
       "A 26 de setembro de 2021, a Iniciativa Liberal foi pela primeira vez a eleições autárquicas, em 53 concelhos. Não elegeu presidentes de câmara, mas passou a ter dezenas de eleitos nas assembleias municipais e de freguesia.",
       "No Porto, nas listas do movimento de Rui Moreira, com quem concorreu, elegeu o primeiro vereador liberal, Ricardo Valente, e o primeiro presidente de junta, Tiago Mayan Gonçalves, em Aldoar, Foz do Douro e Nevogilde.",
-      "Foi o começo de uma nova forma de fazer política no poder local.",
     ],
   },
   {
@@ -204,17 +201,6 @@ export const momentosIL: Momento[] = [
       "A 12 de outubro de 2025, nas segundas autárquicas, a Iniciativa Liberal passou de um para pelo menos nove vereadores, em sete concelhos, e de menos de trinta para 90 deputados municipais.",
       "Elegeu vereadores em listas próprias em Braga, onde Rui Rocha, antigo presidente do partido, teve mais de 12% dos votos, e em Castelo Branco; e em coligações com o PSD em Lisboa (dois), no Porto (dois), em Vila Nova de Gaia, em Sintra e em Coimbra. Nas freguesias, chegou à presidência de juntas como a de Campolide, em Lisboa.",
     ],
-  },
-  {
-    id: "autarquicas-2025",
-    data: data("autarquicas-2025", "Primeiras autárquicas da IL Trofa", [10, 12], 2025),
-    trofa: true,
-    tipo: "Eleições autárquicas",
-    titulo: "As primeiras autárquicas na Trofa",
-    texto: [
-      "A 12 de outubro de 2025, a IL Trofa foi a votos pela primeira vez, com listas à Câmara, à Assembleia Municipal e às freguesias de Bougado e de Alvarelhos.",
-    ],
-    link: { texto: "As nossas listas e propostas →", href: "/autarquicas-2025" },
   },
   {
     id: "presidenciais-2026",

@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import Marcos from "@/components/Marcos";
 import PageHero from "@/components/PageHero";
 import PartilharBotao from "@/components/PartilharBotao";
 import { Figura, MostrarBloco } from "@/components/PaginaComemoracao";
 import { comemoracoes, preencher, valoresDe, type Comemoracao } from "@/lib/comemoracoes";
 import { MESES, type DataAnual } from "@/lib/datasAnuais";
 import { momentosIL, PAGINA_HISTORIA, type Momento } from "@/lib/historiaIL";
-import { marcos } from "@/lib/nucleo";
+import { historiaNucleo, type EntradaNucleo } from "@/lib/nucleo";
 
 // As datas da Iniciativa Liberal e da IL Trofa numa página só, ano a ano (como as festas, mas por ordem da história).
 // As três grandes (fundação, Parlamento, núcleo) têm banner e o texto todo (lib/comemoracoes.ts); as eleições e as
@@ -56,17 +56,8 @@ function Grande({ id, c }: { id: string; c: Comemoracao }) {
       <div className="mt-6 space-y-5 text-lg leading-relaxed text-ink/85">
         <p className="font-display text-xl font-bold leading-snug text-navy md:text-2xl">{preencher(c.abertura, v)}</p>
         {!fotoNoTexto && <Figura img={c.imagem} />}
-        {c.blocos.map((b, i) =>
-          typeof b === "object" && "marcos" in b ? (
-            <p key={i}>
-              <a href="#marcos" className="font-bold text-cyan-dark hover:underline">
-                Os marcos do núcleo, no fim da página ↓
-              </a>
-            </p>
-          ) : (
-            <MostrarBloco key={i} b={b} v={v} />
-          ),
-        )}
+        {/* Os marcos do núcleo não entram aqui: nesta página, a história do núcleo segue logo abaixo, desenrolada. */}
+        {c.blocos.map((b, i) => (typeof b === "object" && "marcos" in b ? null : <MostrarBloco key={i} b={b} v={v} />))}
         {c.fecho && <p className="font-display text-2xl font-bold text-pink">{preencher(c.fecho, v)}</p>}
       </div>
       <div className="mt-6">
@@ -98,6 +89,48 @@ function Pequena({ id, e }: { id: string; e: Momento }) {
   );
 }
 
+// Uma entrada da história do núcleo (lib/nucleo.ts): texto, foto e as ligações para a notícia e para a página.
+function DoNucleo({ e }: { e: Exclude<EntradaNucleo, { id: "nucleo" }> }) {
+  return (
+    <article id={e.id} className="relative scroll-mt-28 rounded-2xl bg-mist p-6">
+      <Ponto cor="bg-navy" />
+      <Cabeca data={e.quando ?? String(e.ano)} tipo="IL Trofa" />
+      <h4 className="font-display mt-2 text-2xl font-bold text-navy">{e.titulo}</h4>
+      <div className={e.foto ? "mt-4 grid gap-5 sm:grid-cols-[1fr_14rem] sm:items-start" : "mt-3"}>
+        <div className="space-y-3 leading-relaxed text-ink/85">
+          {e.texto.map((t) => (
+            <p key={t}>{t}</p>
+          ))}
+          {(e.noticia || e.link) && (
+            <p className="flex flex-wrap gap-x-5 gap-y-1 pt-1">
+              {e.link && (
+                <Link href={e.link.href} className="font-bold text-cyan-dark hover:underline">
+                  {e.link.texto}
+                </Link>
+              )}
+              {e.noticia && (
+                <a href={e.noticia.href} target="_blank" rel="noopener noreferrer" className="font-bold text-cyan-dark hover:underline">
+                  Notícia: {e.noticia.texto} ↗
+                </a>
+              )}
+            </p>
+          )}
+        </div>
+        {e.foto && (
+          <Image
+            src={e.foto.src}
+            width={e.foto.w}
+            height={e.foto.h}
+            alt={e.foto.alt}
+            sizes="(min-width: 640px) 14rem, 100vw"
+            className="w-full rounded-xl object-cover sm:max-h-72"
+          />
+        )}
+      </div>
+    </article>
+  );
+}
+
 export default function ANossaHistoria() {
   const itens: Item[] = [
     ...comemoracoes
@@ -105,12 +138,13 @@ export default function ANossaHistoria() {
       .map((c) => ({ id: c.data.slug.split("#")[1], data: c.data, c })),
     ...momentosIL.map((e) => ({ id: e.id, data: e.data, e })),
   ].sort((a, b) => ordem(a.data) - ordem(b.data));
-  // A história do partido e a do núcleo em duas partes, para não se misturarem (pedido do Ivo, 30/11/2026).
-  const daTrofa = (i: Item) => (i.c ? i.c.data.slug.endsWith("#nucleo") : !!i.e.trofa);
-  const partido = itens.filter((i) => !daTrofa(i));
-  const trofa = itens.filter(daTrofa);
+  // A história do partido e a do núcleo em duas partes, para não se misturarem (pedido do Ivo, 30/11/2026). O núcleo
+  // tem a sua própria lista (lib/nucleo.ts), com o aniversário (a comemoração "#nucleo") no seu lugar.
+  const doNucleo = (i: Item) => !!i.c && i.c.data.slug.endsWith("#nucleo");
+  const partido = itens.filter((i) => !doNucleo(i));
+  const aniversarioNucleo = itens.find(doNucleo);
   const anos = [...new Set(partido.map((i) => i.data.desde ?? 0))];
-  const anosTrofa = [...new Set(trofa.map((i) => i.data.desde ?? 0))];
+  const anosTrofa = [...new Set(historiaNucleo.map((e) => e.ano))];
 
   // Uma linha do tempo, ano a ano. O prefixo separa as âncoras dos anos das duas partes (#ano-2022 e #trofa-2022).
   const linha = (lista: Item[], anosLista: number[], prefixo: string) =>
@@ -184,20 +218,28 @@ export default function ANossaHistoria() {
             O núcleo da Trofa nasceu em 2022 e foi a votos pela primeira vez nas autárquicas de 2025.
           </p>
         </div>
-        {linha(trofa, anosTrofa, "trofa")}
+        {anosTrofa.map((ano) => (
+          <section key={ano} id={`trofa-${ano}`} aria-labelledby={`titulo-trofa-${ano}`} className="mx-auto max-w-3xl scroll-mt-24 px-4 pt-12 sm:px-6">
+            <h3 id={`titulo-trofa-${ano}`} className="font-display text-5xl font-bold text-navy">
+              {ano}
+            </h3>
+            <div className="mt-6 space-y-6 border-l-4 border-navy/15 pl-6 sm:pl-8">
+              {historiaNucleo
+                .filter((e) => e.ano === ano)
+                .map((e) =>
+                  "titulo" in e ? (
+                    <DoNucleo key={e.id} e={e} />
+                  ) : (
+                    aniversarioNucleo?.c && <Grande key={e.id} id={aniversarioNucleo.id} c={aniversarioNucleo.c} />
+                  ),
+                )}
+            </div>
+          </section>
+        ))}
       </section>
 
       <section className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
         <PartilharBotao titulo="A nossa história" texto="A Iniciativa Liberal e a IL Trofa, ano a ano." />
-      </section>
-
-      {/* Os marcos do núcleo, no fim da página (pedido do Ivo, 26/11/2026), a fechar a parte da Trofa. */}
-      <section id="marcos" className="scroll-mt-24 bg-navy py-14 text-white">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <p className="text-sm font-bold uppercase tracking-[0.25em] text-sun">IL Trofa · desde 2022</p>
-          <h2 className="font-display mt-2 text-3xl font-bold md:text-4xl">Os marcos do núcleo</h2>
-          <Marcos marcos={marcos} />
-        </div>
       </section>
 
       <section className="bg-navy py-12 text-center text-white">
