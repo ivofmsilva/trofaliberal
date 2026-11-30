@@ -10,9 +10,10 @@ export type Publicacao = {
   h: number;
 };
 
-// As três mais recentes do @liberaltrofa (atualizado a 23/11/2026).
+// As três mais recentes do @liberaltrofa (atualizado a 30/11/2026). O segundo post do Jantar de Natal (DgGQh9bAQs0, partilhado
+// com a Maia) não entra: é horizontal e o quadrado cortava-lhe o texto; fica o convite, do mesmo jantar.
 export const ultimasPublicacoes: Publicacao[] = [
+  { id: "DgSSaIcsMUq", alt: "Livres de amarras, ou Fazemos? Novo artigo de opinião de Ivo Silva sobre o movimento «A Trofa é de Todos».", w: 1080, h: 1350 },
   { id: "DgC3AeRIBwN", alt: "Vira o disco e paga mais à mesma: IVA 0% nos alimentos, um alívio temporário, e fim dos benefícios fiscais para o arrendamento, rendas mais caras. O resultado? Mais cara a habitação, mas mais barato o camarão.", w: 1080, h: 1080 },
-  { id: "Df712fao88G", alt: "19 de novembro: 28 anos do Concelho da Trofa. Em 1998, os trofenses foram a Lisboa e trouxeram o concelho para casa. Bom feriado, Trofa!", w: 1080, h: 1350 },
   { id: "DfvVtWMMAsZ", alt: "Convite para o Jantar de Natal dos 11 núcleos liberais do distrito do Porto: sábado, 5 de dezembro, 20h, Casa da Agra, Maia", w: 900, h: 1125 },
 ];
