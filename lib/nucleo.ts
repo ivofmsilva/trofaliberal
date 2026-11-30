@@ -135,9 +135,13 @@ export const historiaNucleo: EntradaNucleo[] = [
   {
     id: "nucleo-2022-deputados",
     ano: 2022,
-    quando: "Dezembro de 2022",
-    titulo: "Deputados liberais em Bougado",
-    texto: ["Os deputados Carlos Guimarães Pinto e Patrícia Gilvaz vieram à Trofa para um encontro com a população, em Bougado."],
+    quando: "17 de dezembro de 2022",
+    titulo: "Aqui há Parlamento",
+    texto: [
+      "Os deputados Carlos Guimarães Pinto e Patrícia Gilvaz vieram ao auditório da Junta de Freguesia de Santiago de Bougado falar com a população sobre o trabalho no Parlamento. Foi a primeira edição do «Aqui há Parlamento».",
+    ],
+    foto: { src: "/images/eventos/aqui-ha-parlamento/parlamento-38.jpg", w: 1600, h: 1064, alt: "A mesa do Aqui há Parlamento, com os deputados liberais, no auditório da Junta de Freguesia de Santiago de Bougado" },
+    link: { texto: "O evento →", href: "/eventos/aqui-ha-parlamento" },
     noticia: { texto: "O Notícias da Trofa", href: "https://www.onoticiasdatrofa.pt/deputados-da-il-em-bougado/" },
   },
   {

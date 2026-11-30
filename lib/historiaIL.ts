@@ -67,13 +67,13 @@ export const momentosIL: Momento[] = [
     ],
     foto: {
       img: {
-        src: "/images/datas/carlos-guimaraes-pinto-2022.webp",
-        w: 418,
-        h: 473,
-        alt: "Carlos Guimarães Pinto, a sorrir, sentado na bancada da Assembleia da República",
-        credito: { autor: "ARTV, via Esquerda.net", licenca: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:CarlosGuimaraesPinto.png" },
+        // Foto nossa, do "Aqui há Parlamento" (no lugar da do Esquerda.net, pedido do Ivo, 30/11/2026).
+        src: "/images/datas/carlos-guimaraes-pinto-trofa-2022.webp",
+        w: 800,
+        h: 865,
+        alt: "Carlos Guimarães Pinto, de camisola vermelha, a falar ao microfone, com uma bandeira da Iniciativa Liberal atrás, no auditório da Junta de Freguesia de Santiago de Bougado",
       },
-      legenda: "Carlos Guimarães Pinto na Assembleia da República, em 2022.",
+      legenda: "Carlos Guimarães Pinto na Trofa, no «Aqui há Parlamento», a 17 de dezembro de 2022.",
     },
   },
   {
