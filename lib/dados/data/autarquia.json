@@ -1,6 +1,14 @@
 {
- "recolhido": "2026-11-23T09:30:43.952Z",
+ "recolhido": "2026-11-30T10:17:26.987Z",
  "camara": [
+  {
+   "tipo": "camara-ata",
+   "ano": 2026,
+   "data": null,
+   "numero": null,
+   "ficheiro": "Ata_2026-25",
+   "url": "https://mun-trofa.pt/upload_files/1/1/Munic%C3%ADpio/C%C3%A2mara%20Municipal/Reuni%C3%B5es%20de%20C%C3%A2mara/Atas/2026/Ata_2026-25.pdf"
+  },
   {
    "tipo": "camara-ata",
    "ano": 2026,
@@ -1644,6 +1652,14 @@
    "ficheiro": "0Atas2017-0",
    "url": "https://mun-trofa.pt/upload_files/1/1/documentos/Atas/2017/0Atas2017-0.PDF",
    "indice": 0
+  },
+  {
+   "tipo": "camara-deliberacoes",
+   "ano": 2026,
+   "data": "2026-11-20",
+   "numero": null,
+   "ficheiro": "Deliberações Ata 26_2026, 20 de novembro",
+   "url": "https://mun-trofa.pt/upload_files/1/1/Munic%C3%ADpio/C%C3%A2mara%20Municipal/Reuni%C3%B5es%20de%20C%C3%A2mara/deliberacoes/2026/Delibera%C3%A7%C3%B5es%20Ata%2026_2026%2C%2020%20de%20novembro.pdf"
   },
   {
    "tipo": "camara-deliberacoes",
@@ -5002,6 +5018,14 @@
    "url": "https://mun-trofa.pt/upload_files/1/1/documentos/Assembleia/Deliberacoes/0Deliberacoes-0.PDF",
    "indice": 0,
    "dataDoPdf": true
+  },
+  {
+   "tipo": "am-ordem",
+   "ano": 2026,
+   "data": null,
+   "numero": null,
+   "ficheiro": "ORDEM DO DIA 2711",
+   "url": "https://mun-trofa.pt/upload_files/1/1/Munic%C3%ADpio/Assembleia%20Municipal/ot/2026/ORDEM%20DO%20DIA%202711.pdf"
   },
   {
    "tipo": "am-ordem",
