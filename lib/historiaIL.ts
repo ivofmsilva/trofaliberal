@@ -45,6 +45,8 @@ export type Momento = {
   // Só as convenções que vêm aí: banner na página inicial nos dias da convenção e entrada no calendário (/datas) até lá.
   banner?: { etiqueta: string; titulo: string; frase: string; imagem: Img };
   link?: { texto: string; href: string };
+  // Foto ao lado do texto (Wikimedia Commons, com o crédito que a licença pede).
+  foto?: { img: Img; legenda: string };
 };
 
 const data = (id: string, titulo: string, dia: [number, number], desde: number): DataAnual => ({
@@ -63,6 +65,16 @@ export const momentosIL: Momento[] = [
     texto: [
       "A 13 de outubro de 2018, na II Convenção Nacional, em Montemor-o-Velho (distrito de Coimbra), Carlos Guimarães Pinto foi eleito presidente da Iniciativa Liberal. Sucedeu a Miguel Ferreira da Silva.",
     ],
+    foto: {
+      img: {
+        src: "/images/datas/carlos-guimaraes-pinto-2022.webp",
+        w: 418,
+        h: 473,
+        alt: "Carlos Guimarães Pinto, a sorrir, sentado na bancada da Assembleia da República",
+        credito: { autor: "ARTV, via Esquerda.net", licenca: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:CarlosGuimaraesPinto.png" },
+      },
+      legenda: "Carlos Guimarães Pinto na Assembleia da República, em 2022.",
+    },
   },
   {
     id: "europeias-2019",
@@ -128,6 +140,16 @@ export const momentosIL: Momento[] = [
     texto: [
       "A 22 de janeiro de 2023, na VII Convenção Nacional, em Lisboa, Rui Rocha foi eleito presidente, com 51,7% dos votos, contra Carla Castro (44%) e José Cardoso (4,3%). Foi a primeira vez que mais de um candidato disputou a liderança do partido.",
     ],
+    foto: {
+      img: {
+        src: "/images/datas/rui-rocha-convencao-2023.webp",
+        w: 1366,
+        h: 768,
+        alt: "Rui Rocha a discursar no palanque da VII Convenção Nacional da Iniciativa Liberal, com membros do partido atrás",
+        credito: { autor: "Agência Lusa", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/wiki/File:Rui_Rocha,_VII_Conven%C3%A7%C3%A3o_Nacional_Iniciativa_Liberal_(Ag%C3%AAncia_Lusa).png" },
+      },
+      legenda: "Rui Rocha na VII Convenção Nacional, em janeiro de 2023.",
+    },
   },
   {
     id: "madeira-2023",
@@ -191,6 +213,16 @@ export const momentosIL: Momento[] = [
     texto: [
       "A 31 de maio, Rui Rocha deixou a presidência. A 19 de julho de 2025, na X Convenção Nacional, em Alcobaça, Mariana Leitão foi eleita presidente, com 73% dos votos. É a primeira mulher a liderar o partido.",
     ],
+    foto: {
+      img: {
+        src: "/images/datas/mariana-leitao-convencao-2025.webp",
+        w: 276,
+        h: 450,
+        alt: "Mariana Leitão, de pé, na IX Convenção Nacional da Iniciativa Liberal",
+        credito: { autor: "Agência Lusa", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/wiki/File:Mariana_Leit%C3%A3o,_IX_Conven%C3%A7%C3%A3o_Nacional_da_IL_(Ag%C3%AAncia_Lusa).png" },
+      },
+      legenda: "Mariana Leitão na IX Convenção Nacional, em fevereiro de 2025.",
+    },
   },
   {
     id: "autarquicas-2025-pais",

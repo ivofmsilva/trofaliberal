@@ -73,10 +73,13 @@ function Pequena({ id, e }: { id: string; e: Momento }) {
       <Ponto cor="bg-navy" />
       <Cabeca data={e.quando ?? dataPorExtenso(e.data)} tipo={e.tipo} />
       <h3 className="font-display mt-2 text-2xl font-bold text-navy">{e.titulo}</h3>
-      <div className="mt-3 space-y-3 leading-relaxed text-ink/85">
-        {e.texto.map((t) => (
-          <p key={t}>{t}</p>
-        ))}
+      <div className={e.foto ? "mt-4 grid gap-5 sm:grid-cols-[1fr_14rem] sm:items-start" : "mt-3"}>
+        <div className="space-y-3 leading-relaxed text-ink/85">
+          {e.texto.map((t) => (
+            <p key={t}>{t}</p>
+          ))}
+        </div>
+        {e.foto && <Figura img={e.foto.img} legenda={e.foto.legenda} pequena />}
       </div>
       {e.link && (
         <p className="mt-3">
