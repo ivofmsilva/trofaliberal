@@ -14,7 +14,16 @@ import { anoDe, proximaVez, type DataAnual } from "@/lib/datasAnuais";
 // - Eleições: resultados nacionais na Wikipédia em português e em inglês, que batem nas percentagens e nos eleitos (os
 //   votos diferem por causa das repetições no círculo da Europa, por isso não os pomos); deputados pelo Porto na
 //   Wikipédia em português. Autárquicas de 2021: 0 presidentes de câmara e dezenas de eleitos nas assembleias (26 a 30
-//   municipais e 45 a 58 de freguesia, conforme a fonte), por isso o texto fica em "dezenas".
+//   municipais e 45 a 58 de freguesia, conforme a fonte), por isso o texto fica em "dezenas". Em 53 concelhos (46 listas
+//   próprias, 6 coligações e o movimento de Rui Moreira no Porto), o único vereador foi Ricardo Valente, no Porto, e
+//   Tiago Mayan Gonçalves ficou presidente da junta de Aldoar, Foz do Douro e Nevogilde, ambos nas listas de Rui Moreira
+//   (Observador, 27/9/2021).
+// - Autárquicas de 2025: pelo menos 9 vereadores em 7 concelhos — Braga (Rui Rocha, mais de 12%) e Castelo Branco em
+//   listas próprias; Coimbra, Gaia, Sintra, Porto (2) e Lisboa (2) em coligações com o PSD — e a junta de Campolide
+//   (Lusa/Açoriano Oriental, 13/10/2025); 90 deputados municipais (Wikipédia, caixa do partido; e-konomista). Os nomes dos
+//   outros vereadores ficam de fora enquanto não forem confirmados.
+// - Madeira: Nuno Morna reeleito a 26/5/2024 (2,56%); a 23/3/2025 a IL manteve o lugar com Gonçalo Maia Camelo, líder
+//   regional desde 27/7/2024 (Wikipédia em inglês; Jornal Económico, 10/2/2025). Nunca teve dois deputados ao mesmo tempo.
 // - II Convenção, 13/10/2018, Montemor-o-Velho: ECO (19/10/2018), Sábado; Miguel Ferreira da Silva demitiu-se em agosto.
 // - III Convenção, 8/12/2019, Pombal (Biblioteca Municipal): Sábado, Observador (candidato único, 96%).
 // - VII Convenção, 21-22/1/2023, Lisboa: Rui Rocha 51,7%, Carla Castro 44%, José Cardoso 4,3% (DN, RTP, Observador);
@@ -99,7 +108,9 @@ export const momentosIL: Momento[] = [
     tipo: "Eleições autárquicas",
     titulo: "As primeiras autárquicas",
     texto: [
-      "A 26 de setembro de 2021, a Iniciativa Liberal concorreu pela primeira vez às eleições autárquicas, em vários concelhos do país. Não elegeu presidentes de câmara, mas passou a ter dezenas de eleitos nas assembleias municipais e de freguesia.",
+      "A 26 de setembro de 2021, a Iniciativa Liberal foi pela primeira vez a eleições autárquicas, em 53 concelhos. Não elegeu presidentes de câmara, mas passou a ter dezenas de eleitos nas assembleias municipais e de freguesia.",
+      "No Porto, nas listas do movimento de Rui Moreira, com quem concorreu, elegeu o primeiro vereador liberal, Ricardo Valente, e o primeiro presidente de junta, Tiago Mayan Gonçalves, em Aldoar, Foz do Douro e Nevogilde.",
+      "Foi o começo de uma nova forma de fazer política no poder local.",
     ],
   },
   {
@@ -127,7 +138,7 @@ export const momentosIL: Momento[] = [
     tipo: "Eleições regionais",
     titulo: "O primeiro deputado na Madeira",
     texto: [
-      "A 24 de setembro de 2023, a Iniciativa Liberal elegeu o seu primeiro deputado na Assembleia Legislativa da Madeira: Nuno Morna. Teve 2,62% dos votos.",
+      "A 24 de setembro de 2023, a Iniciativa Liberal elegeu o seu primeiro deputado na Assembleia Legislativa da Madeira: Nuno Morna. Teve 2,62% dos votos. Foi reeleito nas regionais antecipadas de 26 de maio de 2024.",
     ],
   },
   {
@@ -158,6 +169,15 @@ export const momentosIL: Momento[] = [
     ],
   },
   {
+    id: "madeira-2025",
+    data: data("madeira-2025", "Novo deputado liberal na Madeira", [3, 23], 2025),
+    tipo: "Eleições regionais",
+    titulo: "O segundo deputado na Madeira",
+    texto: [
+      "A 23 de março de 2025, nas regionais antecipadas, a Iniciativa Liberal manteve o lugar na Assembleia Legislativa da Madeira. O deputado passou a ser Gonçalo Maia Camelo, líder da IL Madeira desde julho de 2024, o segundo liberal eleito na região.",
+    ],
+  },
+  {
     id: "legislativas-2025",
     data: data("legislativas-2025", "Legislativas de 2025: nove deputados liberais", [5, 18], 2025),
     tipo: "Eleições legislativas",
@@ -173,6 +193,16 @@ export const momentosIL: Momento[] = [
     titulo: "Mariana Leitão, a primeira presidente",
     texto: [
       "A 31 de maio, Rui Rocha deixou a presidência. A 19 de julho de 2025, na X Convenção Nacional, em Alcobaça, Mariana Leitão foi eleita presidente, com 73% dos votos. É a primeira mulher a liderar o partido.",
+    ],
+  },
+  {
+    id: "autarquicas-2025-pais",
+    data: data("autarquicas-2025-pais", "Segundas autárquicas da Iniciativa Liberal", [10, 12], 2025),
+    tipo: "Eleições autárquicas",
+    titulo: "As segundas autárquicas",
+    texto: [
+      "A 12 de outubro de 2025, nas segundas autárquicas, a Iniciativa Liberal passou de um para pelo menos nove vereadores, em sete concelhos, e de menos de trinta para 90 deputados municipais.",
+      "Elegeu vereadores em listas próprias em Braga, onde Rui Rocha, antigo presidente do partido, teve mais de 12% dos votos, e em Castelo Branco; e em coligações com o PSD em Lisboa (dois), no Porto (dois), em Vila Nova de Gaia, em Sintra e em Coimbra. Nas freguesias, chegou à presidência de juntas como a de Campolide, em Lisboa.",
     ],
   },
   {
