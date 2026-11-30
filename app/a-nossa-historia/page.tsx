@@ -105,7 +105,27 @@ export default function ANossaHistoria() {
       .map((c) => ({ id: c.data.slug.split("#")[1], data: c.data, c })),
     ...momentosIL.map((e) => ({ id: e.id, data: e.data, e })),
   ].sort((a, b) => ordem(a.data) - ordem(b.data));
-  const anos = [...new Set(itens.map((i) => i.data.desde ?? 0))];
+  // A história do partido e a do núcleo em duas partes, para não se misturarem (pedido do Ivo, 30/11/2026).
+  const daTrofa = (i: Item) => (i.c ? i.c.data.slug.endsWith("#nucleo") : !!i.e.trofa);
+  const partido = itens.filter((i) => !daTrofa(i));
+  const trofa = itens.filter(daTrofa);
+  const anos = [...new Set(partido.map((i) => i.data.desde ?? 0))];
+  const anosTrofa = [...new Set(trofa.map((i) => i.data.desde ?? 0))];
+
+  // Uma linha do tempo, ano a ano. O prefixo separa as âncoras dos anos das duas partes (#ano-2022 e #trofa-2022).
+  const linha = (lista: Item[], anosLista: number[], prefixo: string) =>
+    anosLista.map((ano) => (
+      <section key={ano} id={`${prefixo}-${ano}`} aria-labelledby={`titulo-${prefixo}-${ano}`} className="mx-auto max-w-3xl scroll-mt-24 px-4 pt-12 sm:px-6">
+        <h3 id={`titulo-${prefixo}-${ano}`} className="font-display text-5xl font-bold text-navy">
+          {ano}
+        </h3>
+        <div className="mt-6 space-y-6 border-l-4 border-navy/15 pl-6 sm:pl-8">
+          {lista
+            .filter((i) => (i.data.desde ?? 0) === ano)
+            .map((i) => (i.c ? <Grande key={i.id} id={i.id} c={i.c} /> : <Pequena key={i.id} id={i.id} e={i.e} />))}
+        </div>
+      </section>
+    ));
 
   return (
     <>
@@ -119,8 +139,23 @@ export default function ANossaHistoria() {
         <div className="bg-pink" />
       </div>
 
-      <section className="mx-auto max-w-3xl px-4 pt-14 sm:px-6">
-        <p className="text-lg leading-relaxed text-ink/85">
+      <nav aria-label="Partes da história" className="mx-auto grid max-w-3xl gap-3 px-4 pt-10 sm:grid-cols-2 sm:px-6">
+        <a href="#partido" className="rounded-2xl bg-mist px-5 py-4 transition hover:bg-navy hover:text-white">
+          <span className="block text-xs font-bold uppercase tracking-widest text-pink">Desde 2016</span>
+          <span className="font-display mt-1 block text-xl font-bold">A Iniciativa Liberal ↓</span>
+        </a>
+        <a href="#trofa" className="rounded-2xl bg-mist px-5 py-4 transition hover:bg-navy hover:text-white">
+          <span className="block text-xs font-bold uppercase tracking-widest text-pink">Desde 2021</span>
+          <span className="font-display mt-1 block text-xl font-bold">A IL na Trofa ↓</span>
+        </a>
+      </nav>
+
+      <section id="partido" aria-labelledby="titulo-partido" className="mx-auto max-w-3xl scroll-mt-24 px-4 pt-14 sm:px-6">
+        <p className="text-sm font-bold uppercase tracking-[0.25em] text-pink">O partido</p>
+        <h2 id="titulo-partido" className="font-display mt-2 text-4xl font-bold text-navy md:text-5xl">
+          A Iniciativa Liberal
+        </h2>
+        <p className="mt-4 text-lg leading-relaxed text-ink/85">
           Em 2016 era uma associação de cidadãos. Hoje, a Iniciativa Liberal tem nove deputados na Assembleia da
           República, dois eurodeputados e núcleos por todo o país.
         </p>
@@ -137,24 +172,26 @@ export default function ANossaHistoria() {
         </nav>
       </section>
 
-      {anos.map((ano) => (
-        <section key={ano} id={`ano-${ano}`} aria-labelledby={`titulo-${ano}`} className="mx-auto max-w-3xl scroll-mt-24 px-4 pt-12 sm:px-6">
-          <h2 id={`titulo-${ano}`} className="font-display text-5xl font-bold text-navy">
-            {ano}
+      {linha(partido, anos, "ano")}
+
+      <section id="trofa" aria-labelledby="titulo-trofa" className="mt-16 scroll-mt-24 border-t-4 border-navy/10">
+        <div className="mx-auto max-w-3xl px-4 pt-14 sm:px-6">
+          <p className="text-sm font-bold uppercase tracking-[0.25em] text-pink">O núcleo</p>
+          <h2 id="titulo-trofa" className="font-display mt-2 text-4xl font-bold text-navy md:text-5xl">
+            A IL na Trofa
           </h2>
-          <div className="mt-6 space-y-6 border-l-4 border-navy/15 pl-6 sm:pl-8">
-            {itens
-              .filter((i) => (i.data.desde ?? 0) === ano)
-              .map((i) => (i.c ? <Grande key={i.id} id={i.id} c={i.c} /> : <Pequena key={i.id} id={i.id} e={i.e} />))}
-          </div>
-        </section>
-      ))}
+          <p className="mt-4 text-lg leading-relaxed text-ink/85">
+            O núcleo da Trofa nasceu em 2022 e foi a votos pela primeira vez nas autárquicas de 2025.
+          </p>
+        </div>
+        {linha(trofa, anosTrofa, "trofa")}
+      </section>
 
       <section className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
         <PartilharBotao titulo="A nossa história" texto="A Iniciativa Liberal e a IL Trofa, ano a ano." />
       </section>
 
-      {/* Os marcos do núcleo, no fim da página (pedido do Ivo, 26/11/2026). */}
+      {/* Os marcos do núcleo, no fim da página (pedido do Ivo, 26/11/2026), a fechar a parte da Trofa. */}
       <section id="marcos" className="scroll-mt-24 bg-navy py-14 text-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <p className="text-sm font-bold uppercase tracking-[0.25em] text-sun">IL Trofa · desde 2022</p>

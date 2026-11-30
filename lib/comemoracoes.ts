@@ -169,7 +169,7 @@ export const comemoracoes: Comemoracao[] = [
     etiqueta: "26 de novembro · 2017",
     titulo: "{anos} anos de Iniciativa Liberal",
     naHistoria: "A Convenção Fundadora",
-    subtitulo: "No Porto, cidadãos que decidiram tomar a iniciativa fundaram um partido liberal.",
+    subtitulo: "No Porto, liberais de todo o país tomaram a iniciativa de se unir e criar um partido liberal.",
     descricao: "26 de novembro de 2017: a Convenção Fundadora da Iniciativa Liberal, no Porto. Como nasceu o partido.",
     abertura: "A 26 de novembro de 2017, no Porto, a Convenção Fundadora deu início à Iniciativa Liberal.",
     blocos: [

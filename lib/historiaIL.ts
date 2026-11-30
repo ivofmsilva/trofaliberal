@@ -36,6 +36,8 @@ export type Momento = {
   // Só as convenções que vêm aí: banner na página inicial nos dias da convenção e entrada no calendário (/datas) até lá.
   banner?: { etiqueta: string; titulo: string; frase: string; imagem: Img };
   link?: { texto: string; href: string };
+  // Momentos da IL Trofa: aparecem na parte "A IL na Trofa" da página, à parte da história do partido.
+  trofa?: true;
 };
 
 const data = (id: string, titulo: string, dia: [number, number], desde: number): DataAnual => ({
@@ -176,6 +178,7 @@ export const momentosIL: Momento[] = [
   {
     id: "autarquicas-2025",
     data: data("autarquicas-2025", "Primeiras autárquicas da IL Trofa", [10, 12], 2025),
+    trofa: true,
     tipo: "Eleições autárquicas",
     titulo: "As primeiras autárquicas na Trofa",
     texto: [
