@@ -38,6 +38,12 @@ export default function Fontes() {
       ligacoes: [{ nome: "iefp.pt", url: "https://www.iefp.pt/estatisticas" }],
     },
     {
+      nome: "SNS — Portal da Transparência",
+      texto:
+        "Médico de família, consultas, rastreios oncológicos e tempos de espera no hospital. O SNS publica estes dados por ULS (Unidade Local de Saúde), não por concelho: a Trofa está na ULS do Médio Ave, com Santo Tirso e Vila Nova de Famalicão, e cada um dos 8 concelhos aparece com a sua ULS. Usamos dezembro de cada ano e, quando o valor é o retrato de um mês, também o mês mais recente.",
+      ligacoes: [{ nome: "transparencia.sns.gov.pt", url: "https://transparencia.sns.gov.pt/" }],
+    },
+    {
       nome: "DGAL, DGEG e APA",
       texto:
         "Dívida, limite da dívida e prazo médio de pagamentos do município (Direção-Geral das Autarquias Locais, Portal Autárquico), consumo de eletricidade (Direção-Geral de Energia e Geologia) e emissões de poluentes e de gases com efeito de estufa por concelho (Agência Portuguesa do Ambiente).",

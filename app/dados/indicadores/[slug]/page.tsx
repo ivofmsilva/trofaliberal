@@ -49,6 +49,8 @@ function comoGrupo(i: { slug: string; metodoGrupo?: string }): string {
       return "Aqui, o valor dos 8 concelhos próximos vem já calculado do portal de onde partiu a recolha (ver Fontes).";
     case "sem":
       return "Aqui não há valor para os 8 concelhos próximos: não se pode calcular a partir dos valores de cada concelho, e o INE não o publica para este conjunto.";
+    case "uls":
+      return "Aqui não há valor para os 8 concelhos próximos: o SNS publica estes dados por ULS (Unidade Local de Saúde), e as ULS destes concelhos não coincidem com o grupo.";
     default:
       return "";
   }

@@ -116,15 +116,22 @@ export const temas: Tema[] = [
   {
     id: "saude",
     titulo: "Saúde",
-    texto: "Médicos, dentistas, enfermeiros, farmácias e mortalidade.",
+    texto: "Médicos, dentistas, enfermeiros, farmácias e mortalidade; e, por ULS, médico de família, consultas, cirurgias e rastreios.",
     principais: 4,
     slugs: [
+      "utentes_sem_medico_familia",
       "medicos_por_1000_habitantes",
       "enfermeiros_por_1000_habitantes",
       "farmacias_por_1000_habitantes",
       "taxa_mortalidade_tumores_malignos",
       "taxa_mortalidade_aparelho_circulatorio",
       "dentistas_por_1000_habitantes",
+      "utentes_com_consulta_medica",
+      "primeiras_consultas_hospital_tempo_adequado",
+      "cirurgia_espera_dentro_tmrg",
+      "rastreio_cancro_mama",
+      "rastreio_cancro_colo_utero",
+      "rastreio_cancro_colorretal",
     ],
   },
   {

@@ -1,5 +1,5 @@
 {
- "juntado": "2026-11-30T11:06:45.663Z",
+ "juntado": "2026-11-30T11:39:54.807Z",
  "atualizado": "30/11/2026",
  "indicadores": [
   {
@@ -43733,6 +43733,2077 @@
       "Santo Tirso": 609,
       "Maia": 959,
       "Vila do Conde": 804
+     }
+    }
+   ]
+  },
+  {
+   "slug": "utentes_sem_medico_familia",
+   "titulo": "Utentes sem médico de família (por ULS)",
+   "categoria": "saude",
+   "unidade": "% dos utentes inscritos",
+   "texto": "Percentagem dos utentes inscritos nos centros de saúde que não têm médico de família atribuído. Não conta quem ficou sem médico por opção própria. É o retrato de dezembro de cada ano; o último valor é o do mês mais recente que o SNS publicou.",
+   "palavras": "médico de família centro de saúde USF utentes SNS",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "notaColunas": "Valores por ULS (Unidade Local de Saúde), não por concelho: na coluna Trofa está a ULS do Médio Ave (centros de saúde da Trofa, de Santo Tirso e de Vila Nova de Famalicão) e, em cada um dos 8 concelhos, a sua ULS. Antes de 2024, a soma dos dois agrupamentos de centros de saúde que formaram a ULS. Não há valor para a Área Metropolitana do Porto nem para o grupo dos 8.",
+   "fonte": "SNS, Portal da Transparência: Utentes inscritos em cuidados de saúde primários",
+   "metodoGrupo": "uls",
+   "origem": "sns",
+   "linhas": [
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": 1.68,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 7.66,
+       "var": null
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": 0.47,
+       "var": -72
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 7.04,
+       "var": -8.1
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 0.4,
+       "var": -14.9
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 6.77,
+       "var": -3.8
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 0.4,
+       "var": 0
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 7.08,
+       "var": 4.6
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 1.89,
+       "var": 372.5
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 8.1,
+       "var": 14.4
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 1.63,
+       "var": -13.8
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 10.87,
+       "var": 34.2
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 3.73,
+       "var": 128.8
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 14.14,
+       "var": 30.1
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 1.13,
+       "var": -69.7
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 16.32,
+       "var": 15.4
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 0.72,
+       "var": -36.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 14.5,
+       "var": -11.2
+      }
+     ],
+     "concelhos": {
+      "Trofa": 0.72,
+      "Santo Tirso": 0.72,
+      "Vila Nova de Famalicão": 0.72,
+      "Guimarães": 4.55,
+      "Vizela": 4.55,
+      "Fafe": 4.55,
+      "Maia": 3.71,
+      "Vila do Conde": 4.33
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 0.68,
+       "var": -5.6
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 14.57,
+       "var": 0.5
+      }
+     ],
+     "concelhos": {
+      "Trofa": 0.68,
+      "Santo Tirso": 0.68,
+      "Vila Nova de Famalicão": 0.68,
+      "Guimarães": 1.54,
+      "Vizela": 1.54,
+      "Fafe": 1.54,
+      "Maia": 5.5,
+      "Vila do Conde": 2.14
+     }
+    },
+    {
+     "periodo": "2026 (junho)",
+     "valores": [
+      {
+       "v": 0.01,
+       "var": -98.5
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 15.47,
+       "var": 6.2
+      }
+     ],
+     "concelhos": {
+      "Trofa": 0.01,
+      "Santo Tirso": 0.01,
+      "Vila Nova de Famalicão": 0.01,
+      "Guimarães": 1.6,
+      "Vizela": 1.6,
+      "Fafe": 1.6,
+      "Maia": 4.04,
+      "Vila do Conde": 1.49
+     }
+    }
+   ]
+  },
+  {
+   "slug": "utentes_com_consulta_medica",
+   "titulo": "Utentes com consulta médica no ano (por ULS)",
+   "categoria": "saude",
+   "unidade": "% dos utentes inscritos",
+   "texto": "Percentagem dos utentes inscritos nos centros de saúde que tiveram pelo menos uma consulta médica no ano (presencial ou não). Conta o ano inteiro, de janeiro a dezembro.",
+   "palavras": "consulta centro de saúde médico de família SNS",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "notaColunas": "Valores por ULS (Unidade Local de Saúde), não por concelho: na coluna Trofa está a ULS do Médio Ave (centros de saúde da Trofa, de Santo Tirso e de Vila Nova de Famalicão) e, em cada um dos 8 concelhos, a sua ULS. Antes de 2024, a soma dos dois agrupamentos de centros de saúde que formaram a ULS. Não há valor para a Área Metropolitana do Porto nem para o grupo dos 8.",
+   "fonte": "SNS, Portal da Transparência: Acesso a consultas médicas pela população inscrita",
+   "metodoGrupo": "uls",
+   "origem": "sns",
+   "linhas": [
+    {
+     "periodo": "2015",
+     "valores": [
+      {
+       "v": 74.9,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 68,
+       "var": null
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": 75.4,
+       "var": 0.7
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 68.6,
+       "var": 0.9
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": 73.2,
+       "var": -2.9
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 67.5,
+       "var": -1.6
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 73.2,
+       "var": 0
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 67.4,
+       "var": -0.1
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 74.2,
+       "var": 1.4
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 67.6,
+       "var": 0.3
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 71.3,
+       "var": -3.9
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 64.6,
+       "var": -4.4
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 76.3,
+       "var": 7
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 68,
+       "var": 5.3
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 76.9,
+       "var": 0.8
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 68,
+       "var": 0
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 76.5,
+       "var": -0.5
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 67,
+       "var": -1.5
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 77.5,
+       "var": 1.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 69.4,
+       "var": 3.6
+      }
+     ],
+     "concelhos": {
+      "Trofa": 77.5,
+      "Santo Tirso": 77.5,
+      "Vila Nova de Famalicão": 77.5,
+      "Guimarães": 79.9,
+      "Vizela": 79.9,
+      "Fafe": 79.9,
+      "Maia": 74.8,
+      "Vila do Conde": 75.1
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 76.7,
+       "var": -1
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 68.9,
+       "var": -0.7
+      }
+     ],
+     "concelhos": {
+      "Trofa": 76.7,
+      "Santo Tirso": 76.7,
+      "Vila Nova de Famalicão": 76.7,
+      "Guimarães": 79.5,
+      "Vizela": 79.5,
+      "Fafe": 79.5,
+      "Maia": 73,
+      "Vila do Conde": 75.6
+     }
+    }
+   ]
+  },
+  {
+   "slug": "rastreio_cancro_mama",
+   "titulo": "Rastreio do cancro da mama (por ULS)",
+   "categoria": "saude",
+   "unidade": "% das mulheres dos 50 aos 70 anos",
+   "texto": "Percentagem das mulheres dos 50 aos 70 anos inscritas nos centros de saúde que fizeram uma mamografia nos últimos dois anos. É o retrato de dezembro de cada ano; o último valor é o do mês mais recente que o SNS publicou.",
+   "palavras": "rastreio cancro mama mamografia prevenção SNS",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "notaColunas": "Valores por ULS (Unidade Local de Saúde), não por concelho: na coluna Trofa está a ULS do Médio Ave (centros de saúde da Trofa, de Santo Tirso e de Vila Nova de Famalicão) e, em cada um dos 8 concelhos, a sua ULS. Antes de 2024, a soma dos dois agrupamentos de centros de saúde que formaram a ULS. Não há valor para a Área Metropolitana do Porto nem para o grupo dos 8.",
+   "fonte": "SNS, Portal da Transparência: Rastreios oncológicos",
+   "metodoGrupo": "uls",
+   "origem": "sns",
+   "linhas": [
+    {
+     "periodo": "2015",
+     "valores": [
+      {
+       "v": 68.3,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 51.9,
+       "var": null
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": 68.2,
+       "var": -0.1
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 52.3,
+       "var": 0.8
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": 64.2,
+       "var": -5.9
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 52.3,
+       "var": 0
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 60.4,
+       "var": -5.9
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 51.7,
+       "var": -1.1
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 63,
+       "var": 4.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 56.6,
+       "var": 9.5
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 48.5,
+       "var": -23
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 45.9,
+       "var": -18.9
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 69,
+       "var": 42.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 47.4,
+       "var": 3.3
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 80.4,
+       "var": 16.5
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 59.2,
+       "var": 24.9
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 69,
+       "var": -14.2
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 58.2,
+       "var": -1.7
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 76,
+       "var": 10.1
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 59.9,
+       "var": 2.9
+      }
+     ],
+     "concelhos": {
+      "Trofa": 76,
+      "Santo Tirso": 76,
+      "Vila Nova de Famalicão": 76,
+      "Guimarães": 69,
+      "Vizela": 69,
+      "Fafe": 69,
+      "Maia": 66.3,
+      "Vila do Conde": 69.3
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 62.9,
+       "var": -17.2
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 49.5,
+       "var": -17.4
+      }
+     ],
+     "concelhos": {
+      "Trofa": 62.9,
+      "Santo Tirso": 62.9,
+      "Vila Nova de Famalicão": 62.9,
+      "Guimarães": 59.1,
+      "Vizela": 59.1,
+      "Fafe": 59.1,
+      "Maia": 58.2,
+      "Vila do Conde": 61.5
+     }
+    },
+    {
+     "periodo": "2026 (outubro)",
+     "valores": [
+      {
+       "v": 48,
+       "var": -23.7
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 43.8,
+       "var": -11.5
+      }
+     ],
+     "concelhos": {
+      "Trofa": 48,
+      "Santo Tirso": 48,
+      "Vila Nova de Famalicão": 48,
+      "Guimarães": 62.4,
+      "Vizela": 62.4,
+      "Fafe": 62.4,
+      "Maia": 56,
+      "Vila do Conde": 47.3
+     }
+    }
+   ]
+  },
+  {
+   "slug": "rastreio_cancro_colo_utero",
+   "titulo": "Rastreio do cancro do colo do útero (por ULS)",
+   "categoria": "saude",
+   "unidade": "% das mulheres dos 25 aos 60 anos",
+   "texto": "Percentagem das mulheres dos 25 aos 60 anos inscritas nos centros de saúde com o rastreio do cancro do colo do útero em dia. É o retrato de dezembro de cada ano; o último valor é o do mês mais recente que o SNS publicou.",
+   "palavras": "rastreio cancro colo do útero citologia prevenção SNS",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "notaColunas": "Valores por ULS (Unidade Local de Saúde), não por concelho: na coluna Trofa está a ULS do Médio Ave (centros de saúde da Trofa, de Santo Tirso e de Vila Nova de Famalicão) e, em cada um dos 8 concelhos, a sua ULS. Antes de 2024, a soma dos dois agrupamentos de centros de saúde que formaram a ULS. Não há valor para a Área Metropolitana do Porto nem para o grupo dos 8.",
+   "fonte": "SNS, Portal da Transparência: Rastreios oncológicos",
+   "metodoGrupo": "uls",
+   "origem": "sns",
+   "linhas": [
+    {
+     "periodo": "2015",
+     "valores": [
+      {
+       "v": 62.3,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 46.5,
+       "var": null
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": 63.1,
+       "var": 1.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 47,
+       "var": 1.1
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": 62.1,
+       "var": -1.6
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 46.4,
+       "var": -1.3
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 59.4,
+       "var": -4.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 45.9,
+       "var": -1.1
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 61.6,
+       "var": 3.7
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 48.1,
+       "var": 4.8
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 55.9,
+       "var": -9.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 42.9,
+       "var": -10.8
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 56,
+       "var": 0.2
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 41.5,
+       "var": -3.3
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 61.8,
+       "var": 10.4
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 46,
+       "var": 10.8
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 65.4,
+       "var": 5.8
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 52.4,
+       "var": 13.9
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 68.1,
+       "var": 4.1
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 57.2,
+       "var": 9.2
+      }
+     ],
+     "concelhos": {
+      "Trofa": 68.1,
+      "Santo Tirso": 68.1,
+      "Vila Nova de Famalicão": 68.1,
+      "Guimarães": 73.4,
+      "Vizela": 73.4,
+      "Fafe": 73.4,
+      "Maia": 65.5,
+      "Vila do Conde": 68.3
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 71,
+       "var": 4.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 59.1,
+       "var": 3.3
+      }
+     ],
+     "concelhos": {
+      "Trofa": 71,
+      "Santo Tirso": 71,
+      "Vila Nova de Famalicão": 71,
+      "Guimarães": 74.3,
+      "Vizela": 74.3,
+      "Fafe": 74.3,
+      "Maia": 66.1,
+      "Vila do Conde": 68.4
+     }
+    },
+    {
+     "periodo": "2026 (outubro)",
+     "valores": [
+      {
+       "v": 71.6,
+       "var": 0.8
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 60.8,
+       "var": 2.9
+      }
+     ],
+     "concelhos": {
+      "Trofa": 71.6,
+      "Santo Tirso": 71.6,
+      "Vila Nova de Famalicão": 71.6,
+      "Guimarães": 74.4,
+      "Vizela": 74.4,
+      "Fafe": 74.4,
+      "Maia": 65.5,
+      "Vila do Conde": 68.4
+     }
+    }
+   ]
+  },
+  {
+   "slug": "rastreio_cancro_colorretal",
+   "titulo": "Rastreio do cancro do cólon e reto (por ULS)",
+   "categoria": "saude",
+   "unidade": "% dos utentes dos 50 aos 75 anos",
+   "texto": "Percentagem dos utentes dos 50 aos 75 anos inscritos nos centros de saúde com o rastreio do cancro do cólon e reto em dia. É o retrato de dezembro de cada ano; o último valor é o do mês mais recente que o SNS publicou.",
+   "palavras": "rastreio cancro cólon reto intestino prevenção SNS",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "notaColunas": "Valores por ULS (Unidade Local de Saúde), não por concelho: na coluna Trofa está a ULS do Médio Ave (centros de saúde da Trofa, de Santo Tirso e de Vila Nova de Famalicão) e, em cada um dos 8 concelhos, a sua ULS. Antes de 2024, a soma dos dois agrupamentos de centros de saúde que formaram a ULS. Não há valor para a Área Metropolitana do Porto nem para o grupo dos 8.",
+   "fonte": "SNS, Portal da Transparência: Rastreios oncológicos",
+   "metodoGrupo": "uls",
+   "origem": "sns",
+   "linhas": [
+    {
+     "periodo": "2015",
+     "valores": [
+      {
+       "v": 60.4,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 41.7,
+       "var": null
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": 64.3,
+       "var": 6.5
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 45,
+       "var": 7.9
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": 65,
+       "var": 1.1
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 47.2,
+       "var": 4.9
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 66.6,
+       "var": 2.5
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 50.5,
+       "var": 7
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 69.2,
+       "var": 3.9
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 53.8,
+       "var": 6.5
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 67.1,
+       "var": -3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 49.9,
+       "var": -7.2
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 73.7,
+       "var": 9.8
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 50.1,
+       "var": 0.4
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 74.6,
+       "var": 1.2
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 55,
+       "var": 9.8
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 71.7,
+       "var": -3.9
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 57.5,
+       "var": 4.5
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 74.6,
+       "var": 4
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 60.9,
+       "var": 5.9
+      }
+     ],
+     "concelhos": {
+      "Trofa": 74.6,
+      "Santo Tirso": 74.6,
+      "Vila Nova de Famalicão": 74.6,
+      "Guimarães": 77.7,
+      "Vizela": 77.7,
+      "Fafe": 77.7,
+      "Maia": 68.8,
+      "Vila do Conde": 70.9
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 73.4,
+       "var": -1.6
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 61.5,
+       "var": 1
+      }
+     ],
+     "concelhos": {
+      "Trofa": 73.4,
+      "Santo Tirso": 73.4,
+      "Vila Nova de Famalicão": 73.4,
+      "Guimarães": 72.5,
+      "Vizela": 72.5,
+      "Fafe": 72.5,
+      "Maia": 67.2,
+      "Vila do Conde": 73.2
+     }
+    },
+    {
+     "periodo": "2026 (outubro)",
+     "valores": [
+      {
+       "v": 70.2,
+       "var": -4.4
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 60.5,
+       "var": -1.6
+      }
+     ],
+     "concelhos": {
+      "Trofa": 70.2,
+      "Santo Tirso": 70.2,
+      "Vila Nova de Famalicão": 70.2,
+      "Guimarães": 70,
+      "Vizela": 70,
+      "Fafe": 70,
+      "Maia": 64.9,
+      "Vila do Conde": 70.9
+     }
+    }
+   ]
+  },
+  {
+   "slug": "primeiras_consultas_hospital_tempo_adequado",
+   "titulo": "Primeiras consultas no hospital dentro do prazo (por ULS)",
+   "categoria": "saude",
+   "unidade": "% das primeiras consultas",
+   "texto": "Percentagem das primeiras consultas de especialidade no hospital, pedidas pelos centros de saúde, que se fizeram dentro do tempo máximo de resposta garantido (TMRG) que a lei fixa para cada caso. Conta o ano inteiro, de janeiro a dezembro.",
+   "palavras": "consulta hospital especialidade espera tempo SNS",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "notaColunas": "Valores por ULS (Unidade Local de Saúde), não por concelho: na coluna Trofa estão os hospitais da ULS do Médio Ave (Vila Nova de Famalicão e Santo Tirso) e, em cada um dos 8 concelhos, os hospitais da sua ULS. Antes de 2024, o Centro Hospitalar do Médio Ave (os mesmos hospitais). Não há valor para a Área Metropolitana do Porto nem para o grupo dos 8.",
+   "fonte": "SNS, Portal da Transparência: Primeiras consultas em tempo adequado",
+   "metodoGrupo": "uls",
+   "origem": "sns",
+   "linhas": [
+    {
+     "periodo": "2013",
+     "valores": [
+      {
+       "v": 89.6,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 73.4,
+       "var": null
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2014",
+     "valores": [
+      {
+       "v": 81.5,
+       "var": -9
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 74.9,
+       "var": 2
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2015",
+     "valores": [
+      {
+       "v": 81.5,
+       "var": 0
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 73.7,
+       "var": -1.6
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": 74.4,
+       "var": -8.7
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 71.1,
+       "var": -3.5
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": 69.1,
+       "var": -7.1
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 70.2,
+       "var": -1.3
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 75.9,
+       "var": 9.8
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 69.9,
+       "var": -0.4
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 80.5,
+       "var": 6.1
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 68.8,
+       "var": -1.6
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 76.2,
+       "var": -5.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 58.7,
+       "var": -14.7
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 92,
+       "var": 20.7
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 77.7,
+       "var": 32.4
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 77.9,
+       "var": -15.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 68.6,
+       "var": -11.7
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 65.6,
+       "var": -15.8
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 54.6,
+       "var": -20.4
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 51.6,
+       "var": -21.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 49.2,
+       "var": -9.9
+      }
+     ],
+     "concelhos": {
+      "Trofa": 51.6,
+      "Santo Tirso": 51.6,
+      "Vila Nova de Famalicão": 51.6,
+      "Guimarães": 31.2,
+      "Vizela": 31.2,
+      "Fafe": 31.2,
+      "Maia": 45.2,
+      "Vila do Conde": 71.2
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 54.5,
+       "var": 5.6
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 49.4,
+       "var": 0.4
+      }
+     ],
+     "concelhos": {
+      "Trofa": 54.5,
+      "Santo Tirso": 54.5,
+      "Vila Nova de Famalicão": 54.5,
+      "Guimarães": 33.3,
+      "Vizela": 33.3,
+      "Fafe": 33.3,
+      "Maia": 51,
+      "Vila do Conde": 77.8
+     }
+    }
+   ]
+  },
+  {
+   "slug": "cirurgia_espera_dentro_tmrg",
+   "titulo": "Espera por cirurgia dentro do prazo (por ULS)",
+   "categoria": "saude",
+   "unidade": "% dos inscritos para cirurgia",
+   "texto": "Percentagem dos doentes em lista de espera para cirurgia no hospital que ainda estão dentro do tempo máximo de resposta garantido (TMRG) que a lei fixa para cada caso. É o retrato de dezembro de cada ano; o último valor é o do mês mais recente que o SNS publicou.",
+   "palavras": "cirurgia operação lista de espera hospital SNS",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "notaColunas": "Valores por ULS (Unidade Local de Saúde), não por concelho: na coluna Trofa estão os hospitais da ULS do Médio Ave (Vila Nova de Famalicão e Santo Tirso) e, em cada um dos 8 concelhos, os hospitais da sua ULS. Antes de 2024, o Centro Hospitalar do Médio Ave (os mesmos hospitais). Não há valor para a Área Metropolitana do Porto nem para o grupo dos 8.",
+   "fonte": "SNS, Portal da Transparência: Inscritos em lista de inscritos para cirurgia dentro do TMRG (180 dias)",
+   "metodoGrupo": "uls",
+   "origem": "sns",
+   "linhas": [
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 91.1,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 69.5,
+       "var": null
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 89.9,
+       "var": -1.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 67.6,
+       "var": -2.7
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 87.6,
+       "var": -2.6
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 60.9,
+       "var": -9.9
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 95.2,
+       "var": 8.7
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 70.7,
+       "var": 16.1
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 90.1,
+       "var": -5.4
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 69,
+       "var": -2.4
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 82.3,
+       "var": -8.7
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 69.4,
+       "var": 0.6
+      }
+     ],
+     "concelhos": null
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 83.8,
+       "var": 1.8
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 71.7,
+       "var": 3.3
+      }
+     ],
+     "concelhos": {
+      "Trofa": 83.8,
+      "Santo Tirso": 83.8,
+      "Vila Nova de Famalicão": 83.8,
+      "Guimarães": 88.9,
+      "Vizela": 88.9,
+      "Fafe": 88.9,
+      "Maia": 88.2,
+      "Vila do Conde": 99.5
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 88.2,
+       "var": 5.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 68.3,
+       "var": -4.7
+      }
+     ],
+     "concelhos": {
+      "Trofa": 88.2,
+      "Santo Tirso": 88.2,
+      "Vila Nova de Famalicão": 88.2,
+      "Guimarães": 91.7,
+      "Vizela": 91.7,
+      "Fafe": 91.7,
+      "Maia": 81.1,
+      "Vila do Conde": 98.1
+     }
+    },
+    {
+     "periodo": "2026 (agosto)",
+     "valores": [
+      {
+       "v": 83.6,
+       "var": -5.2
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 67.9,
+       "var": -0.6
+      }
+     ],
+     "concelhos": {
+      "Trofa": 83.6,
+      "Santo Tirso": 83.6,
+      "Vila Nova de Famalicão": 83.6,
+      "Guimarães": 84.7,
+      "Vizela": 84.7,
+      "Fafe": 84.7,
+      "Maia": 83.2,
+      "Vila do Conde": 98.5
      }
     }
    ]
