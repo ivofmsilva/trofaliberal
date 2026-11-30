@@ -116,24 +116,31 @@ export const temas: Tema[] = [
   {
     id: "saude",
     titulo: "Saúde",
-    texto: "Profissionais de saúde, farmácias e mortalidade.",
+    texto: "Médicos, dentistas, enfermeiros, farmácias e mortalidade.",
     principais: 4,
     slugs: [
       "medicos_por_1000_habitantes",
       "enfermeiros_por_1000_habitantes",
       "farmacias_por_1000_habitantes",
       "taxa_mortalidade_tumores_malignos",
+      "taxa_mortalidade_aparelho_circulatorio",
+      "dentistas_por_1000_habitantes",
     ],
   },
   {
     id: "seguranca",
     titulo: "Segurança",
-    texto: "Crimes registados pelas autoridades policiais.",
+    texto: "Crimes registados pelas autoridades policiais, no total e por tipo.",
     principais: 3,
     slugs: [
       "taxa_criminalidade",
       "crimes_registados",
       "crimes_violencia_domestica",
+      "taxa_crimes_patrimonio",
+      "taxa_crimes_integridade_fisica",
+      "taxa_furto_veiculos",
+      "taxa_conducao_alcool",
+      "taxa_conducao_sem_carta",
     ],
   },
   {

@@ -1,6 +1,9 @@
 import assembleiaBruto from "@/public/dados/data/assembleia-votos.json";
 import camaraBruto from "@/public/dados/data/camara-votos.json";
 
+// Quando correu a última verificação semanal (atas e deliberações), para a data no topo da página inicial.
+export const verificadoEm: string | null = (assembleiaBruto as { gerado?: string }).gerado ?? null;
+
 type Sentidos = Record<string, number>;
 type Ponto = {
   resultado: string;

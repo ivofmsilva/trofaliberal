@@ -1,6 +1,6 @@
 {
- "juntado": "2026-11-24T09:03:03.151Z",
- "atualizado": "24/11/2026",
+ "juntado": "2026-11-30T11:06:45.663Z",
+ "atualizado": "30/11/2026",
  "indicadores": [
   {
    "slug": "populacao_residente",
@@ -40257,6 +40257,1033 @@
    ]
   },
   {
+   "slug": "taxa_crimes_integridade_fisica",
+   "titulo": "Taxa de crimes contra a integridade física",
+   "categoria": "seguranca",
+   "unidade": "‰ (crimes por mil habitantes)",
+   "texto": "Agressões e outras ofensas à integridade física registadas pelas autoridades policiais no ano, por cada 1000 residentes. Os crimes contam-se onde acontecem e divide-se pela população residente, por isso os concelhos com muita gente de passagem podem ter valores mais altos. Só entram os crimes que chegam ao conhecimento das polícias.",
+   "palavras": "crime agressão violência segurança polícia",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "INE, com dados de: Direção-Geral da Política de Justiça",
+   "ine": "0012260",
+   "ineAntigo": null,
+   "metodoGrupo": "ponderada",
+   "unidadeINE": "Permilagem (‰)",
+   "origem": "ine-proprio",
+   "linhas": [
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 3.3,
+       "var": null
+      },
+      {
+       "v": 4.4,
+       "var": null
+      },
+      {
+       "v": 3.6,
+       "var": null
+      },
+      {
+       "v": 4.6,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Fafe": 4.2,
+      "Guimarães": 3.5,
+      "Vila Nova de Famalicão": 3.9,
+      "Vizela": 3.1,
+      "Trofa": 3.3,
+      "Santo Tirso": 3.8,
+      "Maia": 3.2,
+      "Vila do Conde": 3.6
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 3.6,
+       "var": 9.1
+      },
+      {
+       "v": 4.7,
+       "var": 6.8
+      },
+      {
+       "v": 3.8,
+       "var": 5.6
+      },
+      {
+       "v": 5.1,
+       "var": 10.9
+      }
+     ],
+     "concelhos": {
+      "Fafe": 4.4,
+      "Guimarães": 3.8,
+      "Vila Nova de Famalicão": 3.6,
+      "Vizela": 4.3,
+      "Trofa": 3.6,
+      "Santo Tirso": 3.7,
+      "Maia": 3.8,
+      "Vila do Conde": 4
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 4.6,
+       "var": 27.8
+      },
+      {
+       "v": 4.9,
+       "var": 4.3
+      },
+      {
+       "v": 4,
+       "var": 5.3
+      },
+      {
+       "v": 5.1,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Fafe": 4.3,
+      "Guimarães": 4,
+      "Vila Nova de Famalicão": 3.8,
+      "Vizela": 3.3,
+      "Trofa": 4.6,
+      "Santo Tirso": 4,
+      "Maia": 3.8,
+      "Vila do Conde": 4.3
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 3.8,
+       "var": -17.4
+      },
+      {
+       "v": 4.9,
+       "var": 0
+      },
+      {
+       "v": 4.1,
+       "var": 2.5
+      },
+      {
+       "v": 5.1,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Fafe": 4.5,
+      "Guimarães": 4,
+      "Vila Nova de Famalicão": 4.1,
+      "Vizela": 3.8,
+      "Trofa": 3.8,
+      "Santo Tirso": 4,
+      "Maia": 4.1,
+      "Vila do Conde": 4.2
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 4.5,
+       "var": 18.4
+      },
+      {
+       "v": 4.8,
+       "var": -2
+      },
+      {
+       "v": 4,
+       "var": -2.4
+      },
+      {
+       "v": 5,
+       "var": -2
+      }
+     ],
+     "concelhos": {
+      "Fafe": 6.3,
+      "Guimarães": 3.7,
+      "Vila Nova de Famalicão": 3.6,
+      "Vizela": 3.7,
+      "Trofa": 4.5,
+      "Santo Tirso": 4.1,
+      "Maia": 4.2,
+      "Vila do Conde": 3.5
+     },
+     "pesoGrupo": "população"
+    }
+   ]
+  },
+  {
+   "slug": "taxa_furto_veiculos",
+   "titulo": "Taxa de furtos de veículos e em veículos",
+   "categoria": "seguranca",
+   "unidade": "‰ (crimes por mil habitantes)",
+   "texto": "Furtos de carros e motas, e de objetos dentro deles, registados pelas autoridades policiais no ano, por cada 1000 residentes. Os crimes contam-se onde acontecem e divide-se pela população residente, por isso os concelhos com muita gente de passagem podem ter valores mais altos. Só entram os crimes que chegam ao conhecimento das polícias.",
+   "palavras": "crime furto carro mota segurança polícia",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "INE, com dados de: Direção-Geral da Política de Justiça",
+   "ine": "0012260",
+   "ineAntigo": null,
+   "metodoGrupo": "ponderada",
+   "unidadeINE": "Permilagem (‰)",
+   "origem": "ine-proprio",
+   "linhas": [
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 3.6,
+       "var": null
+      },
+      {
+       "v": 4.5,
+       "var": null
+      },
+      {
+       "v": 2.9,
+       "var": null
+      },
+      {
+       "v": 2.8,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Fafe": 1.3,
+      "Guimarães": 1.6,
+      "Vila Nova de Famalicão": 2.1,
+      "Vizela": 1.2,
+      "Trofa": 3.6,
+      "Santo Tirso": 1.9,
+      "Maia": 5.8,
+      "Vila do Conde": 3.8
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 2.4,
+       "var": -33.3
+      },
+      {
+       "v": 4.6,
+       "var": 2.2
+      },
+      {
+       "v": 2.9,
+       "var": 0
+      },
+      {
+       "v": 2.7,
+       "var": -3.6
+      }
+     ],
+     "concelhos": {
+      "Fafe": 1.1,
+      "Guimarães": 1.6,
+      "Vila Nova de Famalicão": 2,
+      "Vizela": 1,
+      "Trofa": 2.4,
+      "Santo Tirso": 2.6,
+      "Maia": 5.7,
+      "Vila do Conde": 4.1
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 2.5,
+       "var": 4.2
+      },
+      {
+       "v": 4.3,
+       "var": -6.5
+      },
+      {
+       "v": 2.6,
+       "var": -10.3
+      },
+      {
+       "v": 2.5,
+       "var": -7.4
+      }
+     ],
+     "concelhos": {
+      "Fafe": 1.1,
+      "Guimarães": 1.5,
+      "Vila Nova de Famalicão": 1.7,
+      "Vizela": 1.8,
+      "Trofa": 2.5,
+      "Santo Tirso": 1.8,
+      "Maia": 4.5,
+      "Vila do Conde": 5
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 1.9,
+       "var": -24
+      },
+      {
+       "v": 4.1,
+       "var": -4.7
+      },
+      {
+       "v": 2.2,
+       "var": -15.4
+      },
+      {
+       "v": 2.5,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Fafe": 1.1,
+      "Guimarães": 1.4,
+      "Vila Nova de Famalicão": 2,
+      "Vizela": 1.2,
+      "Trofa": 1.9,
+      "Santo Tirso": 1.8,
+      "Maia": 3.6,
+      "Vila do Conde": 3.5
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 2.3,
+       "var": 21.1
+      },
+      {
+       "v": 4.4,
+       "var": 7.3
+      },
+      {
+       "v": 2.1,
+       "var": -4.5
+      },
+      {
+       "v": 2.4,
+       "var": -4
+      }
+     ],
+     "concelhos": {
+      "Fafe": 1,
+      "Guimarães": 1.2,
+      "Vila Nova de Famalicão": 1.7,
+      "Vizela": 1.2,
+      "Trofa": 2.3,
+      "Santo Tirso": 1.4,
+      "Maia": 3.7,
+      "Vila do Conde": 3.2
+     },
+     "pesoGrupo": "população"
+    }
+   ]
+  },
+  {
+   "slug": "taxa_conducao_alcool",
+   "titulo": "Taxa de condução com álcool (crime)",
+   "categoria": "seguranca",
+   "unidade": "‰ (crimes por mil habitantes)",
+   "texto": "Crimes de condução com 1,2 g/l ou mais de álcool no sangue registados no ano, por cada 1000 residentes. Abaixo de 1,2 g/l é contraordenação e não entra aqui. O número depende muito da fiscalização: mais operações stop dão mais casos.",
+   "palavras": "crime álcool estrada condução segurança rodoviária polícia",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "INE, com dados de: Direção-Geral da Política de Justiça",
+   "ine": "0012260",
+   "ineAntigo": null,
+   "metodoGrupo": "ponderada",
+   "unidadeINE": "Permilagem (‰)",
+   "origem": "ine-proprio",
+   "linhas": [
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 1,
+       "var": null
+      },
+      {
+       "v": 1,
+       "var": null
+      },
+      {
+       "v": 1.2,
+       "var": null
+      },
+      {
+       "v": 1.5,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Fafe": 1.5,
+      "Guimarães": 1,
+      "Vila Nova de Famalicão": 1.7,
+      "Vizela": 1.4,
+      "Trofa": 1,
+      "Santo Tirso": 0.6,
+      "Maia": 0.8,
+      "Vila do Conde": 2
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 1.2,
+       "var": 20
+      },
+      {
+       "v": 1.4,
+       "var": 40
+      },
+      {
+       "v": 1.4,
+       "var": 16.7
+      },
+      {
+       "v": 2,
+       "var": 33.3
+      }
+     ],
+     "concelhos": {
+      "Fafe": 1.3,
+      "Guimarães": 0.9,
+      "Vila Nova de Famalicão": 1.7,
+      "Vizela": 1.7,
+      "Trofa": 1.2,
+      "Santo Tirso": 1.2,
+      "Maia": 1,
+      "Vila do Conde": 2.7
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 1.5,
+       "var": 25
+      },
+      {
+       "v": 1.7,
+       "var": 21.4
+      },
+      {
+       "v": 1.9,
+       "var": 35.7
+      },
+      {
+       "v": 2.2,
+       "var": 10
+      }
+     ],
+     "concelhos": {
+      "Fafe": 1.7,
+      "Guimarães": 1.4,
+      "Vila Nova de Famalicão": 1.9,
+      "Vizela": 1.2,
+      "Trofa": 1.5,
+      "Santo Tirso": 1.9,
+      "Maia": 1.3,
+      "Vila do Conde": 4.2
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 1,
+       "var": -33.3
+      },
+      {
+       "v": 1.1,
+       "var": -35.3
+      },
+      {
+       "v": 1.2,
+       "var": -36.8
+      },
+      {
+       "v": 1.6,
+       "var": -27.3
+      }
+     ],
+     "concelhos": {
+      "Fafe": 1.2,
+      "Guimarães": 1.1,
+      "Vila Nova de Famalicão": 1.3,
+      "Vizela": 0.8,
+      "Trofa": 1,
+      "Santo Tirso": 1.7,
+      "Maia": 0.9,
+      "Vila do Conde": 1.9
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 1.5,
+       "var": 50
+      },
+      {
+       "v": 1.5,
+       "var": 36.4
+      },
+      {
+       "v": 1.5,
+       "var": 25
+      },
+      {
+       "v": 2,
+       "var": 25
+      }
+     ],
+     "concelhos": {
+      "Fafe": 1.6,
+      "Guimarães": 1.7,
+      "Vila Nova de Famalicão": 1.8,
+      "Vizela": 0.9,
+      "Trofa": 1.5,
+      "Santo Tirso": 1.4,
+      "Maia": 0.9,
+      "Vila do Conde": 1.5
+     },
+     "pesoGrupo": "população"
+    }
+   ]
+  },
+  {
+   "slug": "taxa_conducao_sem_carta",
+   "titulo": "Taxa de condução sem carta",
+   "categoria": "seguranca",
+   "unidade": "‰ (crimes por mil habitantes)",
+   "texto": "Crimes de condução sem habilitação legal registados no ano, por cada 1000 residentes. Como na condução com álcool, o número depende muito da fiscalização.",
+   "palavras": "crime carta condução estrada segurança rodoviária polícia",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "INE, com dados de: Direção-Geral da Política de Justiça",
+   "ine": "0012260",
+   "ineAntigo": null,
+   "metodoGrupo": "ponderada",
+   "unidadeINE": "Permilagem (‰)",
+   "origem": "ine-proprio",
+   "linhas": [
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 0.4,
+       "var": null
+      },
+      {
+       "v": 1.3,
+       "var": null
+      },
+      {
+       "v": 1,
+       "var": null
+      },
+      {
+       "v": 1.4,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Fafe": 0.7,
+      "Guimarães": 0.5,
+      "Vila Nova de Famalicão": 0.6,
+      "Vizela": 0.7,
+      "Trofa": 0.4,
+      "Santo Tirso": 0.3,
+      "Maia": 1.8,
+      "Vila do Conde": 2.3
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 1.3,
+       "var": 225
+      },
+      {
+       "v": 1,
+       "var": -23.1
+      },
+      {
+       "v": 0.9,
+       "var": -10
+      },
+      {
+       "v": 1.3,
+       "var": -7.1
+      }
+     ],
+     "concelhos": {
+      "Fafe": 0.4,
+      "Guimarães": 0.5,
+      "Vila Nova de Famalicão": 0.6,
+      "Vizela": 0.8,
+      "Trofa": 1.3,
+      "Santo Tirso": 0.5,
+      "Maia": 1.5,
+      "Vila do Conde": 2
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 1.6,
+       "var": 23.1
+      },
+      {
+       "v": 1.1,
+       "var": 10
+      },
+      {
+       "v": 1,
+       "var": 11.1
+      },
+      {
+       "v": 1.4,
+       "var": 7.7
+      }
+     ],
+     "concelhos": {
+      "Fafe": 0.7,
+      "Guimarães": 0.7,
+      "Vila Nova de Famalicão": 0.7,
+      "Vizela": 0.4,
+      "Trofa": 1.6,
+      "Santo Tirso": 0.9,
+      "Maia": 1,
+      "Vila do Conde": 2.5
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 0.8,
+       "var": -50
+      },
+      {
+       "v": 0.9,
+       "var": -18.2
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 1,
+       "var": -28.6
+      }
+     ],
+     "concelhos": {
+      "Fafe": 0.4,
+      "Guimarães": 0.5,
+      "Vila Nova de Famalicão": 0.7,
+      "Vizela": null,
+      "Trofa": 0.8,
+      "Santo Tirso": 0.7,
+      "Maia": 1,
+      "Vila do Conde": 1.4
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 0.9,
+       "var": 12.5
+      },
+      {
+       "v": 1.2,
+       "var": 33.3
+      },
+      {
+       "v": 1,
+       "var": null
+      },
+      {
+       "v": 1.3,
+       "var": 30
+      }
+     ],
+     "concelhos": {
+      "Fafe": 0.8,
+      "Guimarães": 0.7,
+      "Vila Nova de Famalicão": 0.6,
+      "Vizela": 0.2,
+      "Trofa": 0.9,
+      "Santo Tirso": 0.5,
+      "Maia": 1.4,
+      "Vila do Conde": 2.2
+     },
+     "pesoGrupo": "população"
+    }
+   ]
+  },
+  {
+   "slug": "taxa_crimes_patrimonio",
+   "titulo": "Taxa de crimes contra o património",
+   "categoria": "seguranca",
+   "unidade": "‰ (crimes por mil habitantes)",
+   "texto": "Furtos, roubos, burlas, danos e outros crimes contra o património registados pelas autoridades policiais no ano, por cada 1000 residentes. São a maior parte dos crimes registados. Os crimes contam-se onde acontecem e divide-se pela população residente, por isso os concelhos com muita gente de passagem podem ter valores mais altos. Só entram os crimes que chegam ao conhecimento das polícias.",
+   "palavras": "crime furto roubo burla assalto segurança polícia",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "INE, com dados de: Direção-Geral da Política de Justiça",
+   "ine": "0012260",
+   "ineAntigo": null,
+   "metodoGrupo": "ponderada",
+   "unidadeINE": "Permilagem (‰)",
+   "origem": "ine-proprio",
+   "linhas": [
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 10.8,
+       "var": null
+      },
+      {
+       "v": 14.1,
+       "var": null
+      },
+      {
+       "v": 10.8,
+       "var": null
+      },
+      {
+       "v": 14.3,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Fafe": 10,
+      "Guimarães": 8.4,
+      "Vila Nova de Famalicão": 9.6,
+      "Vizela": 7.8,
+      "Trofa": 10.8,
+      "Santo Tirso": 8.8,
+      "Maia": 15.9,
+      "Vila do Conde": 11.8
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 9.4,
+       "var": -13
+      },
+      {
+       "v": 15.2,
+       "var": 7.8
+      },
+      {
+       "v": 10.9,
+       "var": 0.9
+      },
+      {
+       "v": 15.9,
+       "var": 11.2
+      }
+     ],
+     "concelhos": {
+      "Fafe": 9.9,
+      "Guimarães": 7.7,
+      "Vila Nova de Famalicão": 8.7,
+      "Vizela": 7.2,
+      "Trofa": 9.4,
+      "Santo Tirso": 9.3,
+      "Maia": 18.2,
+      "Vila do Conde": 12.1
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 8.5,
+       "var": -9.6
+      },
+      {
+       "v": 15.9,
+       "var": 4.6
+      },
+      {
+       "v": 11.2,
+       "var": 2.8
+      },
+      {
+       "v": 16.9,
+       "var": 6.3
+      }
+     ],
+     "concelhos": {
+      "Fafe": 10.9,
+      "Guimarães": 8.4,
+      "Vila Nova de Famalicão": 8.1,
+      "Vizela": 8.2,
+      "Trofa": 8.5,
+      "Santo Tirso": 8.7,
+      "Maia": 18.2,
+      "Vila do Conde": 14.6
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 8.5,
+       "var": 0
+      },
+      {
+       "v": 16.2,
+       "var": 1.9
+      },
+      {
+       "v": 11,
+       "var": -1.8
+      },
+      {
+       "v": 16.3,
+       "var": -3.6
+      }
+     ],
+     "concelhos": {
+      "Fafe": 11.2,
+      "Guimarães": 8.5,
+      "Vila Nova de Famalicão": 8.8,
+      "Vizela": 7.1,
+      "Trofa": 8.5,
+      "Santo Tirso": 8.7,
+      "Maia": 17.3,
+      "Vila do Conde": 13.2
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 10.1,
+       "var": 18.8
+      },
+      {
+       "v": 16.5,
+       "var": 1.9
+      },
+      {
+       "v": 10.5,
+       "var": -4.5
+      },
+      {
+       "v": 16.2,
+       "var": -0.6
+      }
+     ],
+     "concelhos": {
+      "Fafe": 10.5,
+      "Guimarães": 7.8,
+      "Vila Nova de Famalicão": 8.3,
+      "Vizela": 7.1,
+      "Trofa": 10.1,
+      "Santo Tirso": 8.2,
+      "Maia": 16.7,
+      "Vila do Conde": 12.5
+     },
+     "pesoGrupo": "população"
+    }
+   ]
+  },
+  {
+   "slug": "taxa_mortalidade_aparelho_circulatorio",
+   "titulo": "Taxa de mortalidade por doenças do aparelho circulatório",
+   "categoria": "saude",
+   "unidade": "‰ (óbitos por mil habitantes)",
+   "texto": "Mortes de residentes por doenças do coração e dos vasos sanguíneos (enfartes, AVC e outras) no ano, por cada 1000 habitantes. Não tem em conta as idades: estas doenças são mais frequentes em idades avançadas, por isso um concelho com mais idosos tende a ter uma taxa mais alta. Em concelhos pequenos, poucos casos a mais ou a menos mudam o valor.",
+   "palavras": "saúde coração enfarte AVC óbitos mortes",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "INE - Óbitos por causas de morte",
+   "ine": "0013165",
+   "ineAntigo": null,
+   "metodoGrupo": "ponderada",
+   "unidadeINE": "Permilagem (‰)",
+   "origem": "ine-proprio",
+   "linhas": [
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 2.1,
+       "var": null
+      },
+      {
+       "v": 2.5,
+       "var": null
+      },
+      {
+       "v": 2.2,
+       "var": null
+      },
+      {
+       "v": 3.2,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Fafe": 2.8,
+      "Guimarães": 2,
+      "Vila Nova de Famalicão": 2,
+      "Vizela": 2,
+      "Trofa": 2.1,
+      "Santo Tirso": 3,
+      "Maia": 2.1,
+      "Vila do Conde": 2.2
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 2.4,
+       "var": 14.3
+      },
+      {
+       "v": 2.3,
+       "var": -8
+      },
+      {
+       "v": 2.2,
+       "var": 0
+      },
+      {
+       "v": 2.8,
+       "var": -12.5
+      }
+     ],
+     "concelhos": {
+      "Fafe": 2.2,
+      "Guimarães": 2,
+      "Vila Nova de Famalicão": 1.9,
+      "Vizela": 2.1,
+      "Trofa": 2.4,
+      "Santo Tirso": 3.2,
+      "Maia": 2,
+      "Vila do Conde": 2.2
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 2.2,
+       "var": -8.3
+      },
+      {
+       "v": 2.3,
+       "var": 0
+      },
+      {
+       "v": 2.2,
+       "var": 0
+      },
+      {
+       "v": 2.8,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Fafe": 2.8,
+      "Guimarães": 2.1,
+      "Vila Nova de Famalicão": 2.1,
+      "Vizela": 1.6,
+      "Trofa": 2.2,
+      "Santo Tirso": 2.8,
+      "Maia": 1.8,
+      "Vila do Conde": 2.2
+     },
+     "pesoGrupo": "população"
+    }
+   ]
+  },
+  {
    "slug": "agregados_fiscais_menos_10mil_percentagem",
    "titulo": "Agregados fiscais com rendimento abaixo de 10 mil €",
    "categoria": "economia",
@@ -42081,6 +43108,184 @@
       "Guimarães": 44.7,
       "Vizela": 106.8,
       "Fafe": 35.7
+     }
+    }
+   ]
+  },
+  {
+   "slug": "dentistas_por_1000_habitantes",
+   "titulo": "Médicos dentistas por 1000 habitantes",
+   "categoria": "saude",
+   "unidade": "dentistas por 1000 habitantes",
+   "texto": "Médicos dentistas que vivem no concelho a dividir pela população média do ano, por cada 1000 habitantes. Conta-se pela morada do dentista e não pelo local onde trabalha, por isso não mede quantos dentistas atendem no concelho. O INE só publica esta taxa por região; aqui calcula-se com o número de dentistas de cada concelho.",
+   "palavras": "saúde dentista saúde oral consultório",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "cálculo nosso: médicos dentistas que residem no concelho (INE, Estatísticas do pessoal de saúde) ÷ população média residente (INE)",
+   "metodoGrupo": "razão das somas",
+   "componentes": [
+    "dentistas",
+    "populacao_media_residente"
+   ],
+   "origem": "calculado-proprio",
+   "linhas": [
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 0.77,
+       "var": null
+      },
+      {
+       "v": 1.61,
+       "var": null
+      },
+      {
+       "v": 1.19,
+       "var": null
+      },
+      {
+       "v": 1.08,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Trofa": 0.77,
+      "Santo Tirso": 1.03,
+      "Maia": 1.75,
+      "Vila do Conde": 1.24,
+      "Vila Nova de Famalicão": 1.07,
+      "Guimarães": 1.02,
+      "Vizela": 0.87,
+      "Fafe": 1.13
+     }
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 0.76,
+       "var": -1.3
+      },
+      {
+       "v": 1.64,
+       "var": 1.9
+      },
+      {
+       "v": 1.22,
+       "var": 2.5
+      },
+      {
+       "v": 1.1,
+       "var": 1.9
+      }
+     ],
+     "concelhos": {
+      "Trofa": 0.76,
+      "Santo Tirso": 1.06,
+      "Maia": 1.84,
+      "Vila do Conde": 1.26,
+      "Vila Nova de Famalicão": 1.09,
+      "Guimarães": 1.03,
+      "Vizela": 0.86,
+      "Fafe": 1.17
+     }
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 0.97,
+       "var": 27.6
+      },
+      {
+       "v": 1.63,
+       "var": -0.6
+      },
+      {
+       "v": 1.23,
+       "var": 0.8
+      },
+      {
+       "v": 1.09,
+       "var": -0.9
+      }
+     ],
+     "concelhos": {
+      "Trofa": 0.97,
+      "Santo Tirso": 1.02,
+      "Maia": 1.79,
+      "Vila do Conde": 1.24,
+      "Vila Nova de Famalicão": 1.16,
+      "Guimarães": 1.05,
+      "Vizela": 0.84,
+      "Fafe": 1.16
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 1.02,
+       "var": 5.2
+      },
+      {
+       "v": 1.68,
+       "var": 3.1
+      },
+      {
+       "v": 1.26,
+       "var": 2.4
+      },
+      {
+       "v": 1.11,
+       "var": 1.8
+      }
+     ],
+     "concelhos": {
+      "Trofa": 1.02,
+      "Santo Tirso": 1.02,
+      "Maia": 1.9,
+      "Vila do Conde": 1.22,
+      "Vila Nova de Famalicão": 1.14,
+      "Guimarães": 1.11,
+      "Vizela": 0.87,
+      "Fafe": 1.12
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 1.01,
+       "var": -1
+      },
+      {
+       "v": 1.72,
+       "var": 2.4
+      },
+      {
+       "v": 1.28,
+       "var": 1.6
+      },
+      {
+       "v": 1.12,
+       "var": 0.9
+      }
+     ],
+     "concelhos": {
+      "Trofa": 1.01,
+      "Santo Tirso": 1.02,
+      "Maia": 1.96,
+      "Vila do Conde": 1.2,
+      "Vila Nova de Famalicão": 1.19,
+      "Guimarães": 1.11,
+      "Vizela": 0.91,
+      "Fafe": 1.08
      }
     }
    ]

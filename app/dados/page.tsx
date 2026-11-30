@@ -17,6 +17,7 @@ import {
   type Indicador,
 } from "@/lib/dados/dados";
 import { ROTULO_GRUPO } from "@/lib/dados/rotulos";
+import { verificadoEm } from "@/lib/dados/votos";
 import { compacto, legenda } from "@/lib/dados/formatar";
 import { corDoTema } from "@/lib/dados/temas";
 
@@ -55,6 +56,15 @@ function resumo(i: Indicador): Cartao {
       fracao: nivel && maximo > 0 && base[k] !== null ? (base[k] as number) / maximo : null,
     })),
   };
+}
+
+// A data mais recente entre a dos indicadores (dd/mm/aaaa) e a da verificação semanal das atas e deliberações (ISO).
+// A verificação corre todas as segundas e publica sozinha (decisão do Ivo, 30/11/2026).
+function ultimaAtualizacao() {
+  const iso = (dmy: string | null) => (dmy ? dmy.slice(0, 10).split("/").reverse().join("-") : "");
+  const semana = verificadoEm ? new Date(verificadoEm).toLocaleDateString("sv-SE", { timeZone: "Europe/Lisbon" }) : "";
+  const maior = [iso(atualizado), semana].filter(Boolean).sort().pop();
+  return maior ? maior.split("-").reverse().join("/") : "—";
 }
 
 export default function Inicio() {
@@ -122,7 +132,7 @@ export default function Inicio() {
             ))}
           </ul>
           <p className="mt-6 text-sm text-white/70">
-            {total} indicadores · atualizado a {atualizado ?? "—"} ·{" "}
+            {total} indicadores · atualização semanal, a última a {ultimaAtualizacao()} ·{" "}
             <Link href="/dados/fontes" className="underline underline-offset-2 hover:text-white">
               fontes e método
             </Link>

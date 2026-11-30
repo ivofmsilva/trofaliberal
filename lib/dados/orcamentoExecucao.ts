@@ -72,7 +72,7 @@ export const orcamentoTrofa: AnoTrofa[] = [
     inicialAprox: true,
     corrigido: null,
     pago: null,
-    nota: "aprovado pela Câmara a 20/11/2026",
+    nota: "aprovado pela Câmara a 20/11 e pela Assembleia Municipal a 27/11/2026",
     fonte: { texto: "O Notícias da Trofa", url: "https://www.onoticiasdatrofa.pt/trofa-aprova-orcamento-de-90-milhoes-de-euros-para-2027-e-reduz-impostos-municipais/" },
   },
 ];
