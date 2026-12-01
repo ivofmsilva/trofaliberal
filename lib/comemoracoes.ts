@@ -102,6 +102,7 @@ export const comemoracoes: Comemoracao[] = [
     imagem: F["restauracao"],
     banner: { etiqueta: "1640 · {anos} anos", titulo: "Restauração da Independência", frase: "Há {anos} anos, Portugal voltou a decidir o seu próprio destino." },
     partilhar: "1 de dezembro de 1640: o dia em que Portugal voltou a decidir o seu destino.",
+    historia: "/historias/restauracao-da-independencia",
   },
   {
     data: { slug: "/direitos-humanos", titulo: "Declaração Universal dos Direitos Humanos", dia: [12, 10], desde: 1948 },
