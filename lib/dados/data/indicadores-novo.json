@@ -1,5 +1,5 @@
 {
- "juntado": "2026-12-02T11:09:44.208Z",
+ "juntado": "2026-12-02T12:00:50.239Z",
  "atualizado": "30/11/2026",
  "indicadores": [
   {
@@ -46657,6 +46657,590 @@
       "Guimarães": 74.2,
       "Vizela": 84.5,
       "Fafe": 84.1
+     }
+    }
+   ]
+  },
+  {
+   "slug": "ajustes_diretos_valor_percentagem",
+   "titulo": "Ajustes diretos (% do valor contratado)",
+   "categoria": "transparencia",
+   "unidade": "% do valor dos contratos",
+   "texto": "Parte do valor dos contratos assinados pela câmara no ano que foi por ajuste direto (a câmara convida uma só empresa a apresentar proposta, sem concurso). Conta só a câmara municipal (não as empresas municipais nem as juntas de freguesia) e só os contratos publicados no Portal BASE. Um só contrato grande pode mudar muito o valor de um ano.",
+   "palavras": "ajuste direto contratos públicos concurso contratação BASE",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "cálculo nosso: contratos das câmaras municipais no Portal BASE (IMPIC, ficheiros anuais em dados.gov.pt)",
+   "metodoGrupo": "razão das somas",
+   "origem": "base",
+   "linhas": [
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 11.3,
+       "var": null
+      },
+      {
+       "v": 12.1,
+       "var": null
+      },
+      {
+       "v": 20.2,
+       "var": null
+      },
+      {
+       "v": 13.9,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Trofa": 11.3,
+      "Santo Tirso": 22.3,
+      "Maia": 20.5,
+      "Vila do Conde": 10.8,
+      "Vila Nova de Famalicão": 15.9,
+      "Guimarães": 31.3,
+      "Vizela": 37,
+      "Fafe": 9.4
+     }
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 10.9,
+       "var": -3.5
+      },
+      {
+       "v": 19.4,
+       "var": 60.3
+      },
+      {
+       "v": 20,
+       "var": -1
+      },
+      {
+       "v": 17.2,
+       "var": 23.7
+      }
+     ],
+     "concelhos": {
+      "Trofa": 10.9,
+      "Santo Tirso": 12,
+      "Maia": 32.5,
+      "Vila do Conde": 27,
+      "Vila Nova de Famalicão": 20.4,
+      "Guimarães": 14.4,
+      "Vizela": 21.5,
+      "Fafe": 19.2
+     }
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 9.9,
+       "var": -9.2
+      },
+      {
+       "v": 14.7,
+       "var": -24.2
+      },
+      {
+       "v": 13.7,
+       "var": -31.5
+      },
+      {
+       "v": 14.6,
+       "var": -15.1
+      }
+     ],
+     "concelhos": {
+      "Trofa": 9.9,
+      "Santo Tirso": 13.1,
+      "Maia": 14.2,
+      "Vila do Conde": 16.4,
+      "Vila Nova de Famalicão": 18.5,
+      "Guimarães": 3.6,
+      "Vizela": 22,
+      "Fafe": 11.1
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 9.1,
+       "var": -8.1
+      },
+      {
+       "v": 10.8,
+       "var": -26.5
+      },
+      {
+       "v": 9.4,
+       "var": -31.4
+      },
+      {
+       "v": 10.5,
+       "var": -28.1
+      }
+     ],
+     "concelhos": {
+      "Trofa": 9.1,
+      "Santo Tirso": 7,
+      "Maia": 13.5,
+      "Vila do Conde": 12.2,
+      "Vila Nova de Famalicão": 6.1,
+      "Guimarães": 8.7,
+      "Vizela": 24.5,
+      "Fafe": 13.7
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 12.7,
+       "var": 39.6
+      },
+      {
+       "v": 8.8,
+       "var": -18.5
+      },
+      {
+       "v": 8.2,
+       "var": -12.8
+      },
+      {
+       "v": 11,
+       "var": 4.8
+      }
+     ],
+     "concelhos": {
+      "Trofa": 12.7,
+      "Santo Tirso": 5.1,
+      "Maia": 8.9,
+      "Vila do Conde": 17.2,
+      "Vila Nova de Famalicão": 9.9,
+      "Guimarães": 3.3,
+      "Vizela": 18.6,
+      "Fafe": 4.5
+     }
+    },
+    {
+     "periodo": "2026 (até novembro)",
+     "valores": [
+      {
+       "v": 18.5,
+       "var": 45.7
+      },
+      {
+       "v": 13.7,
+       "var": 55.7
+      },
+      {
+       "v": 11,
+       "var": 34.1
+      },
+      {
+       "v": 15.8,
+       "var": 43.6
+      }
+     ],
+     "concelhos": {
+      "Trofa": 18.5,
+      "Santo Tirso": 11.9,
+      "Maia": 5,
+      "Vila do Conde": 18,
+      "Vila Nova de Famalicão": 15.6,
+      "Guimarães": 9.3,
+      "Vizela": 13.6,
+      "Fafe": 13.5
+     }
+    }
+   ]
+  },
+  {
+   "slug": "ajustes_diretos_contratos_percentagem",
+   "titulo": "Ajustes diretos (% dos contratos)",
+   "categoria": "transparencia",
+   "unidade": "% dos contratos",
+   "texto": "Parte dos contratos assinados pela câmara no ano que foram por ajuste direto (a câmara convida uma só empresa a apresentar proposta, sem concurso). Conta-se o número de contratos, seja qual for o valor. Conta só a câmara municipal (não as empresas municipais nem as juntas de freguesia) e só os contratos publicados no Portal BASE.",
+   "palavras": "ajuste direto contratos públicos concurso contratação BASE",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "cálculo nosso: contratos das câmaras municipais no Portal BASE (IMPIC, ficheiros anuais em dados.gov.pt)",
+   "metodoGrupo": "razão das somas",
+   "origem": "base",
+   "linhas": [
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 75.8,
+       "var": null
+      },
+      {
+       "v": 53.6,
+       "var": null
+      },
+      {
+       "v": 54.3,
+       "var": null
+      },
+      {
+       "v": 50.7,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Trofa": 75.8,
+      "Santo Tirso": 52.6,
+      "Maia": 60.9,
+      "Vila do Conde": 49.4,
+      "Vila Nova de Famalicão": 44,
+      "Guimarães": 36.2,
+      "Vizela": 70.4,
+      "Fafe": 38.7
+     }
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 69.8,
+       "var": -7.9
+      },
+      {
+       "v": 58.1,
+       "var": 8.4
+      },
+      {
+       "v": 59.5,
+       "var": 9.6
+      },
+      {
+       "v": 55.1,
+       "var": 8.7
+      }
+     ],
+     "concelhos": {
+      "Trofa": 69.8,
+      "Santo Tirso": 55.1,
+      "Maia": 67.9,
+      "Vila do Conde": 63,
+      "Vila Nova de Famalicão": 49.1,
+      "Guimarães": 40.9,
+      "Vizela": 70,
+      "Fafe": 53
+     }
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 51.4,
+       "var": -26.4
+      },
+      {
+       "v": 49.8,
+       "var": -14.3
+      },
+      {
+       "v": 52.1,
+       "var": -12.4
+      },
+      {
+       "v": 50.3,
+       "var": -8.7
+      }
+     ],
+     "concelhos": {
+      "Trofa": 51.4,
+      "Santo Tirso": 51.9,
+      "Maia": 59.9,
+      "Vila do Conde": 44.3,
+      "Vila Nova de Famalicão": 58.9,
+      "Guimarães": 28.8,
+      "Vizela": 71.7,
+      "Fafe": 42.8
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 55.1,
+       "var": 7.2
+      },
+      {
+       "v": 47.2,
+       "var": -5.2
+      },
+      {
+       "v": 49,
+       "var": -6
+      },
+      {
+       "v": 48.2,
+       "var": -4.2
+      }
+     ],
+     "concelhos": {
+      "Trofa": 55.1,
+      "Santo Tirso": 46.1,
+      "Maia": 47.6,
+      "Vila do Conde": 48,
+      "Vila Nova de Famalicão": 49,
+      "Guimarães": 33.2,
+      "Vizela": 67.8,
+      "Fafe": 52.2
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 52.3,
+       "var": -5.1
+      },
+      {
+       "v": 47.7,
+       "var": 1.1
+      },
+      {
+       "v": 48.5,
+       "var": -1
+      },
+      {
+       "v": 47.9,
+       "var": -0.6
+      }
+     ],
+     "concelhos": {
+      "Trofa": 52.3,
+      "Santo Tirso": 45.8,
+      "Maia": 39.9,
+      "Vila do Conde": 54.9,
+      "Vila Nova de Famalicão": 49.2,
+      "Guimarães": 29.3,
+      "Vizela": 64.2,
+      "Fafe": 56
+     }
+    },
+    {
+     "periodo": "2026 (até novembro)",
+     "valores": [
+      {
+       "v": 51.4,
+       "var": -1.7
+      },
+      {
+       "v": 47.7,
+       "var": 0
+      },
+      {
+       "v": 49,
+       "var": 1
+      },
+      {
+       "v": 51.4,
+       "var": 7.3
+      }
+     ],
+     "concelhos": {
+      "Trofa": 51.4,
+      "Santo Tirso": 42.5,
+      "Maia": 27.7,
+      "Vila do Conde": 58.1,
+      "Vila Nova de Famalicão": 53.8,
+      "Guimarães": 38.6,
+      "Vizela": 62.8,
+      "Fafe": 56
+     }
+    }
+   ]
+  },
+  {
+   "slug": "base_dias_publicacao_mediana",
+   "titulo": "Dias até publicar os contratos no Portal BASE",
+   "categoria": "transparencia",
+   "unidade": "dias",
+   "texto": "Dias entre a assinatura de um contrato e a sua publicação no Portal BASE, no contrato do meio: metade dos contratos da câmara foi publicada mais depressa e metade mais devagar. Conta só a câmara municipal (não as empresas municipais nem as juntas de freguesia) e só os contratos publicados no Portal BASE. O ano em curso fica de fora, porque os contratos publicados com mais atraso ainda não aparecem.",
+   "palavras": "publicação contratos BASE prazo transparência",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "cálculo nosso: contratos das câmaras municipais no Portal BASE (IMPIC, ficheiros anuais em dados.gov.pt)",
+   "metodoGrupo": "mediana-contratos",
+   "origem": "base",
+   "linhas": [
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 1,
+       "var": null
+      },
+      {
+       "v": 6,
+       "var": null
+      },
+      {
+       "v": 5,
+       "var": null
+      },
+      {
+       "v": 6,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Trofa": 1,
+      "Santo Tirso": 7,
+      "Maia": 9,
+      "Vila do Conde": 28,
+      "Vila Nova de Famalicão": 1,
+      "Guimarães": 2,
+      "Vizela": 3,
+      "Fafe": 2
+     }
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 1,
+       "var": 0
+      },
+      {
+       "v": 5,
+       "var": -16.7
+      },
+      {
+       "v": 4,
+       "var": -20
+      },
+      {
+       "v": 4,
+       "var": -33.3
+      }
+     ],
+     "concelhos": {
+      "Trofa": 1,
+      "Santo Tirso": 10,
+      "Maia": 9,
+      "Vila do Conde": 20,
+      "Vila Nova de Famalicão": 1,
+      "Guimarães": 1,
+      "Vizela": 2,
+      "Fafe": 1
+     }
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 1,
+       "var": 0
+      },
+      {
+       "v": 5,
+       "var": 0
+      },
+      {
+       "v": 4,
+       "var": 0
+      },
+      {
+       "v": 4,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 1,
+      "Santo Tirso": 7,
+      "Maia": 9,
+      "Vila do Conde": 16,
+      "Vila Nova de Famalicão": 2,
+      "Guimarães": 1,
+      "Vizela": 2,
+      "Fafe": 1
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 2,
+       "var": 100
+      },
+      {
+       "v": 5,
+       "var": 0
+      },
+      {
+       "v": 5,
+       "var": 25
+      },
+      {
+       "v": 4,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 2,
+      "Santo Tirso": 10,
+      "Maia": 9,
+      "Vila do Conde": 14,
+      "Vila Nova de Famalicão": 1,
+      "Guimarães": 1,
+      "Vizela": 2,
+      "Fafe": 3
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 1,
+       "var": -50
+      },
+      {
+       "v": 3,
+       "var": -40
+      },
+      {
+       "v": 4,
+       "var": -20
+      },
+      {
+       "v": 3,
+       "var": -25
+      }
+     ],
+     "concelhos": {
+      "Trofa": 1,
+      "Santo Tirso": 7,
+      "Maia": 8,
+      "Vila do Conde": 14,
+      "Vila Nova de Famalicão": 2,
+      "Guimarães": 1,
+      "Vizela": 3,
+      "Fafe": 3
      }
     }
    ]

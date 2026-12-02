@@ -256,6 +256,18 @@ export const temas: Tema[] = [
     ],
   },
   {
+    id: "transparencia",
+    verTambem: [{ texto: "Ver também os ajustes diretos da Câmara", href: "/dados/contratos/ajustes-diretos" }],
+    titulo: "Transparência",
+    texto: "Ajustes diretos e rapidez a publicar os contratos no Portal BASE.",
+    principais: 3,
+    slugs: [
+      "ajustes_diretos_valor_percentagem",
+      "ajustes_diretos_contratos_percentagem",
+      "base_dias_publicacao_mediana",
+    ],
+  },
+  {
     id: "democracia",
     verTambem: [
       { texto: "Ver também como vota a Câmara", href: "/dados/camara" },

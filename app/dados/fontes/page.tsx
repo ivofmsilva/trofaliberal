@@ -4,7 +4,7 @@ import { atualizado, indicadores, ultimo } from "@/lib/dados/dados";
 export const metadata: Metadata = {
   title: "Fontes e método",
   description:
-    "De onde vêm os números dos Dados da Trofa (INE, IEFP, DGAL, DGEG, APA, Portal BASE, dados.gov.pt, Portugal 2020, PRR e o município) e como se calculam as comparações.",
+    "De onde vêm os números dos Dados da Trofa (INE, IEFP, SNS, E-REDES, DGAL, DGEG, APA, Portal BASE, dados.gov.pt, Portugal 2020, PRR e o município) e como se calculam as comparações.",
 };
 
 type Fonte = { nome: string; texto: string; ligacoes: { nome: string; url: string }[] };
@@ -61,12 +61,12 @@ export default function Fontes() {
     },
     {
       nome: "Portal de dados abertos da Iniciativa Liberal de Lousada",
-      texto: `A recolha de partida dos indicadores, dos contratos e dos fundos europeus vem de uma adaptação do portal de dados abertos da Iniciativa Liberal de Lousada ao município da Trofa. Hoje, ${conta(nossos)} são recolhidos diretamente do INE e do IEFP. Os outros ${doPortal} vêm desse portal, que também já usa estes 8 concelhos: os da DGAL, da DGEG e da APA, alguns calculados a partir de outros indicadores e os que ainda não recolhemos.`,
+      texto: `A recolha de partida dos indicadores, dos contratos e dos fundos europeus vem de uma adaptação do portal de dados abertos da Iniciativa Liberal de Lousada ao município da Trofa. Hoje, ${conta(nossos)} são recolhidos diretamente das fontes oficiais (INE, IEFP, SNS, E-REDES e Portal BASE). Os outros ${doPortal} vêm desse portal, que também já usa estes 8 concelhos: os da DGAL, da DGEG e da APA, alguns calculados a partir de outros indicadores e os que ainda não recolhemos.`,
       ligacoes: [],
     },
     {
       nome: "Portal BASE e dados.gov.pt",
-      texto: "Contratos públicos (IMPIC / Portal BASE), a partir dos ficheiros publicados em dados.gov.pt.",
+      texto: "Contratos públicos (IMPIC / Portal BASE), a partir dos ficheiros publicados em dados.gov.pt. Nos indicadores de transparência (ajustes diretos e dias até publicar) usamos os contratos das 308 câmaras municipais desde 2021, pelo NIF de cada câmara: só a câmara, sem as empresas municipais nem as juntas de freguesia; os contratos com mais de uma entidade a contratar (compras conjuntas) ficam de fora, porque não se sabe que parte é de cada uma.",
       ligacoes: [
         { nome: "base.gov.pt", url: "https://www.base.gov.pt/" },
         { nome: "dados.gov.pt", url: "https://dados.gov.pt/" },
