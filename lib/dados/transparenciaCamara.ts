@@ -38,8 +38,8 @@ export const itensTransparencia: ItemTransparencia[] = [
   },
   {
     titulo: "Reuniões da Câmara em direto",
-    estado: "nao-encontrado",
-    texto: "Nenhuma das notícias publicadas pela Câmara desde 2017 anuncia a transmissão das reuniões do executivo.",
+    estado: "nao",
+    texto: "As reuniões do executivo ainda não são transmitidas (nenhuma das notícias publicadas pela Câmara desde 2017 anuncia transmissões).",
   },
   {
     titulo: "Dados abertos",
