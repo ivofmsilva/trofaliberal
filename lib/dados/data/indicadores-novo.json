@@ -1,5 +1,5 @@
 {
- "juntado": "2026-11-30T11:39:54.807Z",
+ "juntado": "2026-12-02T11:09:44.208Z",
  "atualizado": "30/11/2026",
  "indicadores": [
   {
@@ -45804,6 +45804,859 @@
       "Fafe": 84.7,
       "Maia": 83.2,
       "Vila do Conde": 98.5
+     }
+    }
+   ]
+  },
+  {
+   "slug": "postos_carregamento_ve",
+   "titulo": "Postos de carregamento de carros elétricos",
+   "categoria": "energia",
+   "unidade": "pontos de ligação à rede",
+   "texto": "Pontos de ligação à rede elétrica de postos de carregamento de veículos elétricos. Cada ponto de ligação pode ter mais de um carregador. Valor no fim de cada ano; no ano em curso, o trimestre mais recente.",
+   "palavras": "carros elétricos carregadores carregamento mobilidade elétrica",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Continente"
+   ],
+   "notaColunas": "A E-REDES só publica o Continente (sem os Açores e a Madeira). Conta o que está ligado à rede da E-REDES, que distribui a eletricidade em quase todo o Continente (algumas freguesias são servidas por cooperativas elétricas locais).",
+   "fonte": "E-REDES, dados abertos: Pontos de ligação de postos de carregamento de veículos elétricos",
+   "metodoGrupo": "soma",
+   "origem": "e-redes",
+   "linhas": [
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 13,
+       "var": null
+      },
+      {
+       "v": 662,
+       "var": null
+      },
+      {
+       "v": 237,
+       "var": null
+      },
+      {
+       "v": 4442,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Maia": 55,
+      "Santo Tirso": 18,
+      "Vila do Conde": 18,
+      "Trofa": 13,
+      "Vila Nova de Famalicão": 30,
+      "Guimarães": 82,
+      "Vizela": 11,
+      "Fafe": 10
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 16,
+       "var": 23.1
+      },
+      {
+       "v": 1010,
+       "var": 52.6
+      },
+      {
+       "v": 343,
+       "var": 44.7
+      },
+      {
+       "v": 6349,
+       "var": 42.9
+      }
+     ],
+     "concelhos": {
+      "Maia": 86,
+      "Santo Tirso": 27,
+      "Vila do Conde": 39,
+      "Trofa": 16,
+      "Vila Nova de Famalicão": 44,
+      "Guimarães": 104,
+      "Vizela": 13,
+      "Fafe": 14
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 27,
+       "var": 68.8
+      },
+      {
+       "v": 1389,
+       "var": 37.5
+      },
+      {
+       "v": 490,
+       "var": 42.9
+      },
+      {
+       "v": 8803,
+       "var": 38.7
+      }
+     ],
+     "concelhos": {
+      "Maia": 129,
+      "Santo Tirso": 47,
+      "Vila do Conde": 63,
+      "Trofa": 27,
+      "Vila Nova de Famalicão": 57,
+      "Guimarães": 136,
+      "Vizela": 13,
+      "Fafe": 18
+     }
+    },
+    {
+     "periodo": "2026 (3.º trimestre)",
+     "valores": [
+      {
+       "v": 31,
+       "var": 14.8
+      },
+      {
+       "v": 1557,
+       "var": 12.1
+      },
+      {
+       "v": 550,
+       "var": 12.2
+      },
+      {
+       "v": 10121,
+       "var": 15
+      }
+     ],
+     "concelhos": {
+      "Maia": 144,
+      "Santo Tirso": 48,
+      "Vila do Conde": 78,
+      "Trofa": 31,
+      "Vila Nova de Famalicão": 66,
+      "Guimarães": 149,
+      "Vizela": 16,
+      "Fafe": 18
+     }
+    }
+   ]
+  },
+  {
+   "slug": "postos_carregamento_ve_por_10000_habitantes",
+   "titulo": "Postos de carregamento de carros elétricos por 10 000 habitantes",
+   "categoria": "energia",
+   "unidade": "pontos de ligação por 10 000 habitantes",
+   "texto": "Pontos de ligação à rede de postos de carregamento de veículos elétricos a dividir pela população média do ano, por cada 10 000 residentes. Cada ponto de ligação pode ter mais de um carregador. Valor no fim de cada ano; no ano em curso, o trimestre mais recente.",
+   "palavras": "carros elétricos carregadores carregamento mobilidade elétrica",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Continente"
+   ],
+   "notaColunas": "A E-REDES só publica o Continente (sem os Açores e a Madeira). Conta o que está ligado à rede da E-REDES, que distribui a eletricidade em quase todo o Continente (algumas freguesias são servidas por cooperativas elétricas locais). Em 2026 usa-se a população de 2025, a última publicada pelo INE.",
+   "fonte": "cálculo nosso: pontos de ligação de postos de carregamento de veículos elétricos (E-REDES) ÷ população média residente (INE)",
+   "metodoGrupo": "razão das somas",
+   "origem": "e-redes",
+   "linhas": [
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 3.2,
+       "var": null
+      },
+      {
+       "v": 3.6,
+       "var": null
+      },
+      {
+       "v": 3.3,
+       "var": null
+      },
+      {
+       "v": 4.2,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Maia": 3.9,
+      "Santo Tirso": 2.6,
+      "Vila do Conde": 2.1,
+      "Trofa": 3.2,
+      "Vila Nova de Famalicão": 2.2,
+      "Guimarães": 5,
+      "Vizela": 4.4,
+      "Fafe": 2
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 3.9,
+       "var": 21.9
+      },
+      {
+       "v": 5.5,
+       "var": 52.8
+      },
+      {
+       "v": 4.8,
+       "var": 45.5
+      },
+      {
+       "v": 5.9,
+       "var": 40.5
+      }
+     ],
+     "concelhos": {
+      "Maia": 6.1,
+      "Santo Tirso": 3.9,
+      "Vila do Conde": 4.6,
+      "Trofa": 3.9,
+      "Vila Nova de Famalicão": 3.1,
+      "Guimarães": 6.3,
+      "Vizela": 5.2,
+      "Fafe": 2.8
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 6.5,
+       "var": 66.7
+      },
+      {
+       "v": 7.5,
+       "var": 36.4
+      },
+      {
+       "v": 6.8,
+       "var": 41.7
+      },
+      {
+       "v": 8.1,
+       "var": 37.3
+      }
+     ],
+     "concelhos": {
+      "Maia": 9.1,
+      "Santo Tirso": 6.7,
+      "Vila do Conde": 7.3,
+      "Trofa": 6.5,
+      "Vila Nova de Famalicão": 4,
+      "Guimarães": 8.2,
+      "Vizela": 5.1,
+      "Fafe": 3.6
+     }
+    },
+    {
+     "periodo": "2026 (3.º trimestre)",
+     "valores": [
+      {
+       "v": 7.5,
+       "var": 15.4
+      },
+      {
+       "v": 8.4,
+       "var": 12
+      },
+      {
+       "v": 7.6,
+       "var": 11.8
+      },
+      {
+       "v": 9.3,
+       "var": 14.8
+      }
+     ],
+     "concelhos": {
+      "Maia": 10.1,
+      "Santo Tirso": 6.9,
+      "Vila do Conde": 9.1,
+      "Trofa": 7.5,
+      "Vila Nova de Famalicão": 4.6,
+      "Guimarães": 9,
+      "Vizela": 6.3,
+      "Fafe": 3.6
+     }
+    }
+   ]
+  },
+  {
+   "slug": "autoconsumo_instalacoes_por_1000_habitantes",
+   "titulo": "Instalações de autoconsumo por 1000 habitantes",
+   "categoria": "energia",
+   "unidade": "instalações por 1000 habitantes",
+   "texto": "Instalações que produzem eletricidade para gastar no próprio local (unidades de produção para autoconsumo, quase todas com painéis solares) a dividir pela população, por cada 1000 residentes. Entram as das casas e as das empresas. Valor no fim de cada ano; no ano em curso, o mês mais recente.",
+   "palavras": "painéis solares fotovoltaico autoconsumo UPAC energia solar",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Continente"
+   ],
+   "notaColunas": "A E-REDES só publica o Continente (sem os Açores e a Madeira). Conta o que está ligado à rede da E-REDES, que distribui a eletricidade em quase todo o Continente (algumas freguesias são servidas por cooperativas elétricas locais). Em 2026 usa-se a população de 2025, a última publicada pelo INE.",
+   "fonte": "cálculo nosso: unidades de produção para autoconsumo ligadas à rede (E-REDES) ÷ população média residente (INE)",
+   "metodoGrupo": "razão das somas",
+   "origem": "e-redes",
+   "linhas": [
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 20.7,
+       "var": null
+      },
+      {
+       "v": 13.2,
+       "var": null
+      },
+      {
+       "v": 25.1,
+       "var": null
+      },
+      {
+       "v": 18.2,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Maia": 14.1,
+      "Santo Tirso": 30.2,
+      "Vila do Conde": 19.3,
+      "Trofa": 20.7,
+      "Vila Nova de Famalicão": 30.3,
+      "Guimarães": 30.3,
+      "Vizela": 30.5,
+      "Fafe": 28
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 24.3,
+       "var": 17.4
+      },
+      {
+       "v": 15.9,
+       "var": 20.5
+      },
+      {
+       "v": 29.1,
+       "var": 15.9
+      },
+      {
+       "v": 22,
+       "var": 20.9
+      }
+     ],
+     "concelhos": {
+      "Maia": 16.7,
+      "Santo Tirso": 34.3,
+      "Vila do Conde": 23.9,
+      "Trofa": 24.3,
+      "Vila Nova de Famalicão": 34.2,
+      "Guimarães": 34.8,
+      "Vizela": 35.3,
+      "Fafe": 33.5
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 27.5,
+       "var": 13.2
+      },
+      {
+       "v": 18.2,
+       "var": 14.5
+      },
+      {
+       "v": 32.7,
+       "var": 12.4
+      },
+      {
+       "v": 25,
+       "var": 13.6
+      }
+     ],
+     "concelhos": {
+      "Maia": 19.6,
+      "Santo Tirso": 38.8,
+      "Vila do Conde": 27.2,
+      "Trofa": 27.5,
+      "Vila Nova de Famalicão": 38.2,
+      "Guimarães": 38.2,
+      "Vizela": 38.7,
+      "Fafe": 38.5
+     }
+    },
+    {
+     "periodo": "2026 (outubro)",
+     "valores": [
+      {
+       "v": 31.1,
+       "var": 13.1
+      },
+      {
+       "v": 20,
+       "var": 9.9
+      },
+      {
+       "v": 35.3,
+       "var": 8
+      },
+      {
+       "v": 27.4,
+       "var": 9.6
+      }
+     ],
+     "concelhos": {
+      "Maia": 21.6,
+      "Santo Tirso": 41.6,
+      "Vila do Conde": 29.7,
+      "Trofa": 31.1,
+      "Vila Nova de Famalicão": 41.1,
+      "Guimarães": 40.2,
+      "Vizela": 41.9,
+      "Fafe": 41.8
+     }
+    }
+   ]
+  },
+  {
+   "slug": "autoconsumo_potencia_por_habitante",
+   "titulo": "Potência de autoconsumo por habitante",
+   "categoria": "energia",
+   "unidade": "watts por habitante",
+   "texto": "Potência instalada nas unidades de produção para autoconsumo (quase todas com painéis solares) a dividir pela população. Junta as casas e as empresas: um concelho com fábricas com grandes coberturas de painéis tem um valor alto mesmo que poucas casas os tenham. Valor no fim de cada ano; no ano em curso, o mês mais recente.",
+   "palavras": "painéis solares fotovoltaico autoconsumo UPAC energia solar potência",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Continente"
+   ],
+   "notaColunas": "A E-REDES só publica o Continente (sem os Açores e a Madeira). Conta o que está ligado à rede da E-REDES, que distribui a eletricidade em quase todo o Continente (algumas freguesias são servidas por cooperativas elétricas locais). Em 2026 usa-se a população de 2025, a última publicada pelo INE.",
+   "fonte": "cálculo nosso: potência instalada nas unidades de produção para autoconsumo (E-REDES) ÷ população média residente (INE)",
+   "metodoGrupo": "razão das somas",
+   "origem": "e-redes",
+   "linhas": [
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 213,
+       "var": null
+      },
+      {
+       "v": 106,
+       "var": null
+      },
+      {
+       "v": 195,
+       "var": null
+      },
+      {
+       "v": 122,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Maia": 136,
+      "Santo Tirso": 280,
+      "Vila do Conde": 140,
+      "Trofa": 213,
+      "Vila Nova de Famalicão": 224,
+      "Guimarães": 243,
+      "Vizela": 133,
+      "Fafe": 117
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 321,
+       "var": 50.7
+      },
+      {
+       "v": 151,
+       "var": 42.5
+      },
+      {
+       "v": 267,
+       "var": 36.9
+      },
+      {
+       "v": 171,
+       "var": 40.2
+      }
+     ],
+     "concelhos": {
+      "Maia": 171,
+      "Santo Tirso": 353,
+      "Vila do Conde": 202,
+      "Trofa": 321,
+      "Vila Nova de Famalicão": 337,
+      "Guimarães": 312,
+      "Vizela": 177,
+      "Fafe": 181
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 370,
+       "var": 15.3
+      },
+      {
+       "v": 182,
+       "var": 20.5
+      },
+      {
+       "v": 318,
+       "var": 19.1
+      },
+      {
+       "v": 205,
+       "var": 19.9
+      }
+     ],
+     "concelhos": {
+      "Maia": 198,
+      "Santo Tirso": 409,
+      "Vila do Conde": 233,
+      "Trofa": 370,
+      "Vila Nova de Famalicão": 419,
+      "Guimarães": 371,
+      "Vizela": 217,
+      "Fafe": 216
+     }
+    },
+    {
+     "periodo": "2026 (outubro)",
+     "valores": [
+      {
+       "v": 438,
+       "var": 18.4
+      },
+      {
+       "v": 203,
+       "var": 11.5
+      },
+      {
+       "v": 356,
+       "var": 11.9
+      },
+      {
+       "v": 237,
+       "var": 15.6
+      }
+     ],
+     "concelhos": {
+      "Maia": 216,
+      "Santo Tirso": 437,
+      "Vila do Conde": 269,
+      "Trofa": 438,
+      "Vila Nova de Famalicão": 471,
+      "Guimarães": 391,
+      "Vizela": 300,
+      "Fafe": 299
+     }
+    }
+   ]
+  },
+  {
+   "slug": "comunidades_energia",
+   "titulo": "Autoconsumo coletivo e comunidades de energia",
+   "categoria": "energia",
+   "unidade": "número",
+   "texto": "Autoconsumos coletivos (por exemplo, um prédio ou um grupo de vizinhos que partilha a eletricidade de painéis solares) e comunidades de energia renovável ativos na rede. Mostram-se desde 2024: antes havia muito poucos no país. Valor no fim de cada ano; no ano em curso, o mês mais recente.",
+   "palavras": "comunidades de energia autoconsumo coletivo partilha painéis solares",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Continente"
+   ],
+   "notaColunas": "A E-REDES só publica o Continente (sem os Açores e a Madeira). Conta o que está ligado à rede da E-REDES, que distribui a eletricidade em quase todo o Continente (algumas freguesias são servidas por cooperativas elétricas locais).",
+   "fonte": "E-REDES, dados abertos: Comunidades de energia (autoconsumo coletivo e comunidades de energia renovável)",
+   "metodoGrupo": "soma",
+   "origem": "e-redes",
+   "linhas": [
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 1,
+       "var": null
+      },
+      {
+       "v": 60,
+       "var": null
+      },
+      {
+       "v": 43,
+       "var": null
+      },
+      {
+       "v": 332,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Maia": 4,
+      "Santo Tirso": 3,
+      "Vila do Conde": 7,
+      "Trofa": 1,
+      "Vila Nova de Famalicão": 8,
+      "Guimarães": 18,
+      "Vizela": 0,
+      "Fafe": 2
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 4,
+       "var": 300
+      },
+      {
+       "v": 196,
+       "var": 226.7
+      },
+      {
+       "v": 102,
+       "var": 137.2
+      },
+      {
+       "v": 1007,
+       "var": 203.3
+      }
+     ],
+     "concelhos": {
+      "Maia": 23,
+      "Santo Tirso": 7,
+      "Vila do Conde": 14,
+      "Trofa": 4,
+      "Vila Nova de Famalicão": 15,
+      "Guimarães": 29,
+      "Vizela": 3,
+      "Fafe": 7
+     }
+    },
+    {
+     "periodo": "2026 (outubro)",
+     "valores": [
+      {
+       "v": 10,
+       "var": 150
+      },
+      {
+       "v": 394,
+       "var": 101
+      },
+      {
+       "v": 220,
+       "var": 115.7
+      },
+      {
+       "v": 2340,
+       "var": 132.4
+      }
+     ],
+     "concelhos": {
+      "Maia": 50,
+      "Santo Tirso": 15,
+      "Vila do Conde": 30,
+      "Trofa": 10,
+      "Vila Nova de Famalicão": 37,
+      "Guimarães": 59,
+      "Vizela": 4,
+      "Fafe": 15
+     }
+    }
+   ]
+  },
+  {
+   "slug": "comunidades_energia_por_10000_habitantes",
+   "titulo": "Autoconsumo coletivo e comunidades de energia por 10 000 habitantes",
+   "categoria": "energia",
+   "unidade": "por 10 000 habitantes",
+   "texto": "Autoconsumos coletivos e comunidades de energia renovável ativos na rede a dividir pela população, por cada 10 000 residentes. Valor no fim de cada ano; no ano em curso, o mês mais recente.",
+   "palavras": "comunidades de energia autoconsumo coletivo partilha painéis solares",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Continente"
+   ],
+   "notaColunas": "A E-REDES só publica o Continente (sem os Açores e a Madeira). Conta o que está ligado à rede da E-REDES, que distribui a eletricidade em quase todo o Continente (algumas freguesias são servidas por cooperativas elétricas locais). Em 2026 usa-se a população de 2025, a última publicada pelo INE.",
+   "fonte": "cálculo nosso: autoconsumos coletivos e comunidades de energia renovável (E-REDES) ÷ população média residente (INE)",
+   "metodoGrupo": "razão das somas",
+   "origem": "e-redes",
+   "linhas": [
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 0.2,
+       "var": null
+      },
+      {
+       "v": 0.3,
+       "var": null
+      },
+      {
+       "v": 0.6,
+       "var": null
+      },
+      {
+       "v": 0.3,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.3,
+      "Santo Tirso": 0.4,
+      "Vila do Conde": 0.8,
+      "Trofa": 0.2,
+      "Vila Nova de Famalicão": 0.6,
+      "Guimarães": 1.1,
+      "Vizela": 0,
+      "Fafe": 0.4
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 1,
+       "var": 400
+      },
+      {
+       "v": 1.1,
+       "var": 266.7
+      },
+      {
+       "v": 1.4,
+       "var": 133.3
+      },
+      {
+       "v": 0.9,
+       "var": 200
+      }
+     ],
+     "concelhos": {
+      "Maia": 1.6,
+      "Santo Tirso": 1,
+      "Vila do Conde": 1.6,
+      "Trofa": 1,
+      "Vila Nova de Famalicão": 1,
+      "Guimarães": 1.8,
+      "Vizela": 1.2,
+      "Fafe": 1.4
+     }
+    },
+    {
+     "periodo": "2026 (outubro)",
+     "valores": [
+      {
+       "v": 2.4,
+       "var": 140
+      },
+      {
+       "v": 2.1,
+       "var": 90.9
+      },
+      {
+       "v": 3,
+       "var": 114.3
+      },
+      {
+       "v": 2.1,
+       "var": 133.3
+      }
+     ],
+     "concelhos": {
+      "Maia": 3.5,
+      "Santo Tirso": 2.2,
+      "Vila do Conde": 3.5,
+      "Trofa": 2.4,
+      "Vila Nova de Famalicão": 2.6,
+      "Guimarães": 3.6,
+      "Vizela": 1.6,
+      "Fafe": 3
+     }
+    }
+   ]
+  },
+  {
+   "slug": "iluminacao_publica_led_percentagem",
+   "titulo": "Iluminação pública com LED",
+   "categoria": "energia",
+   "unidade": "% das luminárias",
+   "texto": "Percentagem das luminárias da iluminação pública com lâmpadas LED, que gastam menos eletricidade do que as de sódio ou de mercúrio. A E-REDES só publica o retrato do mês mais recente: a série começa em novembro de 2026 e cresce a cada atualização.",
+   "palavras": "candeeiros LED iluminação ruas eficiência energética",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Continente"
+   ],
+   "notaColunas": "A E-REDES só publica o Continente (sem os Açores e a Madeira). Conta o que está ligado à rede da E-REDES, que distribui a eletricidade em quase todo o Continente (algumas freguesias são servidas por cooperativas elétricas locais).",
+   "fonte": "E-REDES, dados abertos: Caracterização das luminárias de iluminação pública",
+   "metodoGrupo": "razão das somas",
+   "origem": "e-redes",
+   "linhas": [
+    {
+     "periodo": "2026 (novembro)",
+     "valores": [
+      {
+       "v": 84.7,
+       "var": null
+      },
+      {
+       "v": 75.1,
+       "var": null
+      },
+      {
+       "v": 75,
+       "var": null
+      },
+      {
+       "v": 77.6,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Maia": 49.7,
+      "Santo Tirso": 78.8,
+      "Vila do Conde": 94.3,
+      "Trofa": 84.7,
+      "Vila Nova de Famalicão": 70.4,
+      "Guimarães": 74.2,
+      "Vizela": 84.5,
+      "Fafe": 84.1
      }
     }
    ]

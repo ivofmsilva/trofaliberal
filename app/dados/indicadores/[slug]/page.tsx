@@ -27,6 +27,7 @@ function ligacaoFonte(i: { ine?: string; fonte: string }): { nome: string; url: 
   if (i.fonte.startsWith("IEFP")) return { nome: "Ver no IEFP", url: "https://www.iefp.pt/estatisticas" };
   if (i.fonte.startsWith("DGAL")) return { nome: "Ver no Portal Autárquico", url: "https://portalautarquico.dgal.gov.pt/" };
   if (i.fonte.startsWith("DGEG")) return { nome: "Ver na DGEG", url: "https://www.dgeg.gov.pt/" };
+  if (i.fonte.includes("E-REDES")) return { nome: "Ver na E-REDES", url: "https://e-redes.opendatasoft.com/" };
   if (i.fonte.startsWith("APA")) return { nome: "Ver na APA", url: "https://apambiente.pt/" };
   return null;
 }

@@ -44,6 +44,12 @@ export default function Fontes() {
       ligacoes: [{ nome: "transparencia.sns.gov.pt", url: "https://transparencia.sns.gov.pt/" }],
     },
     {
+      nome: "E-REDES — dados abertos",
+      texto:
+        "Postos de carregamento de carros elétricos (pontos de ligação à rede), instalações de autoconsumo (quase todas com painéis solares), autoconsumo coletivo e comunidades de energia, e iluminação pública com LED. A E-REDES só publica o Continente, por isso nestes indicadores a última coluna é o Continente; e só conta o que está ligado à sua rede (algumas freguesias do país são servidas por cooperativas elétricas locais). Usamos o fim de cada ano e, no ano em curso, o mês ou o trimestre mais recente. Nos valores por habitante, a população é a do INE; nos anos que o INE ainda não publicou, a do último ano.",
+      ligacoes: [{ nome: "e-redes.opendatasoft.com", url: "https://e-redes.opendatasoft.com/" }],
+    },
+    {
       nome: "DGAL, DGEG e APA",
       texto:
         "Dívida, limite da dívida e prazo médio de pagamentos do município (Direção-Geral das Autarquias Locais, Portal Autárquico), consumo de eletricidade (Direção-Geral de Energia e Geologia) e emissões de poluentes e de gases com efeito de estufa por concelho (Agência Portuguesa do Ambiente).",
