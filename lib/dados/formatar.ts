@@ -56,12 +56,17 @@ export function variacao(v: number | null): Variacao | null {
 }
 
 // Quando o indicador já é uma percentagem, a variação mostra-se em pontos percentuais (de 37,7% para 32% são 5,7 p.p.),
-// para não se ler uma percentagem de uma percentagem.
+// para não se ler uma percentagem de uma percentagem. Com tantas casas como os próprios valores (1 ou 2): a taxa do IMI
+// de 0,41% para 0,39% são 0,02 p.p., e não "0,0 p.p., ficou igual". O sinal sai dos valores, não do arredondamento.
+const casasDe = (x: number) => (Math.abs(Math.round(x * 10) - x * 10) < 1e-6 ? 1 : 2);
 export function variacaoPP(atual: number | null, anterior: number | null): Variacao | null {
   if (atual === null || anterior === null) return null;
-  const d = Math.round((atual - anterior) * 10) / 10;
-  const abs = Math.abs(d).toLocaleString("pt-PT", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-  return { texto: `${abs}${NBSP}p.p.`, sinal: d > 0 ? "sobe" : d < 0 ? "desce" : "igual" };
+  const casas = Math.max(casasDe(atual), casasDe(anterior));
+  const f = 10 ** casas;
+  const d = Math.round((atual - anterior) * f) / f;
+  const fmt = (x: number) => x.toLocaleString("pt-PT", { minimumFractionDigits: casas, maximumFractionDigits: casas });
+  if (d === 0 && atual !== anterior) return { texto: `menos de ${fmt(1 / f)}${NBSP}p.p.`, sinal: atual > anterior ? "sobe" : "desce" };
+  return { texto: `${fmt(Math.abs(d))}${NBSP}p.p.`, sinal: d > 0 ? "sobe" : d < 0 ? "desce" : "igual" };
 }
 
 // Data curta: "2026-10-28" → "28/10/2026".

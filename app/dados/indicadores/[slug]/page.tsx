@@ -30,6 +30,9 @@ function ligacaoFonte(i: { ine?: string; fonte: string }): { nome: string; url: 
   if (i.fonte.includes("E-REDES")) return { nome: "Ver na E-REDES", url: "https://e-redes.opendatasoft.com/" };
   if (i.fonte.includes("Portal BASE")) return { nome: "Ver no Portal BASE", url: "https://www.base.gov.pt/" };
   if (i.fonte.startsWith("APA")) return { nome: "Ver na APA", url: "https://apambiente.pt/" };
+  // taxas do IMI: a consulta pública por município e ano; derrama: a lista das instruções administrativas (os ofícios)
+  if (i.fonte.includes("Autoridade Tributária") && i.fonte.includes("IMI")) return { nome: "Ver no Portal das Finanças", url: "https://www.portaldasfinancas.gov.pt/pt/main.jsp?body=/imi/consultarTaxasIMIForm.jsp" };
+  if (i.fonte.includes("Autoridade Tributária")) return { nome: "Ver no Portal das Finanças", url: "https://info.portaldasfinancas.gov.pt/pt/atualidades/instrucoesadmin/Paginas/default.aspx" };
   return null;
 }
 
@@ -55,6 +58,8 @@ function comoGrupo(i: { slug: string; metodoGrupo?: string }): string {
       return "Aqui, o valor dos 8 concelhos próximos é a mediana de todos os contratos das 8 câmaras juntos (e o mesmo na Área Metropolitana e em Portugal).";
     case "uls":
       return "Aqui não há valor para os 8 concelhos próximos: o SNS publica estes dados por ULS (Unidade Local de Saúde), e as ULS destes concelhos não coincidem com o grupo.";
+    case "media-taxas":
+      return "Aqui, o valor dos 8 concelhos próximos é a média simples das taxas fixadas pelas 8 câmaras (e o mesmo na Área Metropolitana, com as 17 câmaras, e em Portugal, com as 308).";
     default:
       return "";
   }

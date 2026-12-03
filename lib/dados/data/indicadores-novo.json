@@ -1,6 +1,6 @@
 {
- "juntado": "2026-12-02T12:00:50.239Z",
- "atualizado": "30/11/2026",
+ "juntado": "2026-12-03T10:04:03.740Z",
+ "atualizado": "02/12/2026",
  "indicadores": [
   {
    "slug": "populacao_residente",
@@ -41284,6 +41284,1389 @@
    ]
   },
   {
+   "slug": "residuos_aterro_percentagem",
+   "titulo": "Resíduos urbanos depositados em aterro",
+   "categoria": "ambiente",
+   "unidade": "% dos resíduos urbanos",
+   "texto": "Parte dos resíduos urbanos do concelho que acabou num aterro, em vez de ser reciclada, aproveitada para fazer composto ou energia, ou tratada de outra forma. Depende sobretudo do destino que o sistema de gestão de resíduos que serve o concelho dá ao lixo indiferenciado, por isso pode mudar muito de um ano para o outro.",
+   "palavras": "lixo aterro reciclagem resíduos",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "INE - Estatísticas dos resíduos urbanos",
+   "ine": "0012768",
+   "ineAntigo": "0008978",
+   "metodoGrupo": "ponderada",
+   "unidadeINE": "Percentagem (%)",
+   "origem": "ine-proprio",
+   "linhas": [
+    {
+     "periodo": "2011",
+     "valores": [
+      {
+       "v": 64.9,
+       "var": null
+      },
+      {
+       "v": 35.4,
+       "var": null
+      },
+      {
+       "v": 39.3,
+       "var": null
+      },
+      {
+       "v": 58.9,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Fafe": 88.1,
+      "Guimarães": 63.4,
+      "Vila Nova de Famalicão": 26.5,
+      "Vizela": 55.7,
+      "Trofa": 64.9,
+      "Santo Tirso": 55,
+      "Maia": 5.6,
+      "Vila do Conde": 7.8
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2012",
+     "valores": [
+      {
+       "v": 92.1,
+       "var": 41.9
+      },
+      {
+       "v": 30.8,
+       "var": -13
+      },
+      {
+       "v": 39,
+       "var": -0.8
+      },
+      {
+       "v": 54.4,
+       "var": -7.6
+      }
+     ],
+     "concelhos": {
+      "Fafe": 88.5,
+      "Guimarães": 63.5,
+      "Vila Nova de Famalicão": 2.4,
+      "Vizela": 89.3,
+      "Trofa": 92.1,
+      "Santo Tirso": 91,
+      "Maia": 0,
+      "Vila do Conde": 0
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2013",
+     "valores": [
+      {
+       "v": 91.5,
+       "var": -0.7
+      },
+      {
+       "v": 30.2,
+       "var": -1.9
+      },
+      {
+       "v": 35.1,
+       "var": -10
+      },
+      {
+       "v": 50.5,
+       "var": -7.2
+      }
+     ],
+     "concelhos": {
+      "Fafe": 87.2,
+      "Guimarães": 41.8,
+      "Vila Nova de Famalicão": 25.4,
+      "Vizela": 44,
+      "Trofa": 91.5,
+      "Santo Tirso": 74.8,
+      "Maia": 0,
+      "Vila do Conde": 0
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2014",
+     "valores": [
+      {
+       "v": 76.2,
+       "var": -16.7
+      },
+      {
+       "v": 29.9,
+       "var": -1
+      },
+      {
+       "v": 28.7,
+       "var": -18.2
+      },
+      {
+       "v": 49,
+       "var": -3
+      }
+     ],
+     "concelhos": {
+      "Fafe": 87.6,
+      "Guimarães": 28.1,
+      "Vila Nova de Famalicão": 27.1,
+      "Vizela": 30.4,
+      "Trofa": 76.2,
+      "Santo Tirso": 37.7,
+      "Maia": 4.6,
+      "Vila do Conde": 5.6
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2015",
+     "valores": [
+      {
+       "v": 92.2,
+       "var": 21
+      },
+      {
+       "v": 27,
+       "var": -9.7
+      },
+      {
+       "v": 17,
+       "var": -40.8
+      },
+      {
+       "v": 47.3,
+       "var": -3.5
+      }
+     ],
+     "concelhos": {
+      "Fafe": 29.3,
+      "Guimarães": 15.9,
+      "Vila Nova de Famalicão": 16.4,
+      "Vizela": 14.2,
+      "Trofa": 92.2,
+      "Santo Tirso": 23.9,
+      "Maia": 0,
+      "Vila do Conde": 0
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": 63.8,
+       "var": -30.8
+      },
+      {
+       "v": 25.7,
+       "var": -4.8
+      },
+      {
+       "v": 12.7,
+       "var": -25.3
+      },
+      {
+       "v": 46.1,
+       "var": -2.5
+      }
+     ],
+     "concelhos": {
+      "Fafe": 13.9,
+      "Guimarães": 13.8,
+      "Vila Nova de Famalicão": 13.8,
+      "Vizela": 12.2,
+      "Trofa": 63.8,
+      "Santo Tirso": 13.8,
+      "Maia": 1.2,
+      "Vila do Conde": 1.6
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": 9.3,
+       "var": -85.4
+      },
+      {
+       "v": 25.3,
+       "var": -1.6
+      },
+      {
+       "v": 13.3,
+       "var": 4.7
+      },
+      {
+       "v": 48.4,
+       "var": 5
+      }
+     ],
+     "concelhos": {
+      "Fafe": 74.1,
+      "Guimarães": 11.5,
+      "Vila Nova de Famalicão": 11.5,
+      "Vizela": 9.9,
+      "Trofa": 9.3,
+      "Santo Tirso": 10.3,
+      "Maia": 3.3,
+      "Vila do Conde": 4.7
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 22.1,
+       "var": 137.6
+      },
+      {
+       "v": 27.9,
+       "var": 10.3
+      },
+      {
+       "v": 21.7,
+       "var": 63.2
+      },
+      {
+       "v": 50.3,
+       "var": 3.9
+      }
+     ],
+     "concelhos": {
+      "Fafe": 88,
+      "Guimarães": 23.7,
+      "Vila Nova de Famalicão": 23,
+      "Vizela": 21.9,
+      "Trofa": 22.1,
+      "Santo Tirso": 23.1,
+      "Maia": 3.6,
+      "Vila do Conde": 4.6
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 22.7,
+       "var": 2.7
+      },
+      {
+       "v": 28.3,
+       "var": 1.4
+      },
+      {
+       "v": 22.3,
+       "var": 2.8
+      },
+      {
+       "v": 49.8,
+       "var": -1
+      }
+     ],
+     "concelhos": {
+      "Fafe": 74.5,
+      "Guimarães": 25.1,
+      "Vila Nova de Famalicão": 23.9,
+      "Vizela": 22.7,
+      "Trofa": 22.7,
+      "Santo Tirso": 24.1,
+      "Maia": 7.1,
+      "Vila do Conde": 6.7
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 48.1,
+       "var": 111.9
+      },
+      {
+       "v": 30.1,
+       "var": 6.4
+      },
+      {
+       "v": 34.1,
+       "var": 52.9
+      },
+      {
+       "v": 53.5,
+       "var": 7.4
+      }
+     ],
+     "concelhos": {
+      "Fafe": 64.6,
+      "Guimarães": 48.6,
+      "Vila Nova de Famalicão": 40.1,
+      "Vizela": 47.2,
+      "Trofa": 48.1,
+      "Santo Tirso": 50.2,
+      "Maia": 4,
+      "Vila do Conde": 3.9
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 54.2,
+       "var": 12.7
+      },
+      {
+       "v": 30.1,
+       "var": 0
+      },
+      {
+       "v": 36.7,
+       "var": 7.6
+      },
+      {
+       "v": 49.5,
+       "var": -7.5
+      }
+     ],
+     "concelhos": {
+      "Fafe": 49.7,
+      "Guimarães": 53.4,
+      "Vila Nova de Famalicão": 51.6,
+      "Vizela": 51.4,
+      "Trofa": 54.2,
+      "Santo Tirso": 52.4,
+      "Maia": 2.8,
+      "Vila do Conde": 3.1
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 56.2,
+       "var": 3.7
+      },
+      {
+       "v": 30,
+       "var": -0.3
+      },
+      {
+       "v": 37.5,
+       "var": 2.2
+      },
+      {
+       "v": 52.2,
+       "var": 5.5
+      }
+     ],
+     "concelhos": {
+      "Fafe": 50.1,
+      "Guimarães": 54.3,
+      "Vila Nova de Famalicão": 53.2,
+      "Vizela": 53.1,
+      "Trofa": 56.2,
+      "Santo Tirso": 54.9,
+      "Maia": 2.3,
+      "Vila do Conde": 2.7
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 58.9,
+       "var": 4.8
+      },
+      {
+       "v": 31.2,
+       "var": 4
+      },
+      {
+       "v": 38,
+       "var": 1.3
+      },
+      {
+       "v": 53.7,
+       "var": 2.9
+      }
+     ],
+     "concelhos": {
+      "Fafe": 43.9,
+      "Guimarães": 50.7,
+      "Vila Nova de Famalicão": 55.7,
+      "Vizela": 56.5,
+      "Trofa": 58.9,
+      "Santo Tirso": 57.5,
+      "Maia": 4.6,
+      "Vila do Conde": 4.9
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 52.9,
+       "var": -10.2
+      },
+      {
+       "v": 32.1,
+       "var": 2.9
+      },
+      {
+       "v": 37.6,
+       "var": -1.1
+      },
+      {
+       "v": 48.7,
+       "var": -9.3
+      }
+     ],
+     "concelhos": {
+      "Fafe": 46.2,
+      "Guimarães": 48,
+      "Vila Nova de Famalicão": 52,
+      "Vizela": 58.9,
+      "Trofa": 52.9,
+      "Santo Tirso": 55,
+      "Maia": 8.4,
+      "Vila do Conde": 8.7
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 58.5,
+       "var": 10.6
+      },
+      {
+       "v": 31,
+       "var": -3.4
+      },
+      {
+       "v": 39,
+       "var": 3.7
+      },
+      {
+       "v": 49.1,
+       "var": 0.8
+      }
+     ],
+     "concelhos": {
+      "Fafe": 47,
+      "Guimarães": 52.2,
+      "Vila Nova de Famalicão": 57.5,
+      "Vizela": 64,
+      "Trofa": 58.5,
+      "Santo Tirso": 61.1,
+      "Maia": 2.9,
+      "Vila do Conde": 2.9
+     },
+     "pesoGrupo": "população"
+    }
+   ]
+  },
+  {
+   "slug": "espetaculos_sessoes",
+   "titulo": "Sessões de espetáculos ao vivo",
+   "categoria": "cultura",
+   "unidade": "sessões",
+   "texto": "Sessões de espetáculos ao vivo (teatro, música, dança, circo, folclore e outros) no concelho, segundo o Inquérito aos Espetáculos ao Vivo do INE, feito às entidades que promovem espetáculos. Nos anos sem valor da Trofa, o INE não o publica (dado confidencial).",
+   "palavras": "concertos teatro espetáculos música cultura",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "INE - Inquérito aos espetáculos ao vivo",
+   "ine": "0013451",
+   "ineAntigo": "0008619",
+   "metodoGrupo": "soma",
+   "unidadeINE": "Número (N.º)",
+   "origem": "ine-proprio",
+   "linhas": [
+    {
+     "periodo": "2011",
+     "valores": [
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 4288,
+       "var": null
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 25871,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Fafe": 39,
+      "Guimarães": 147,
+      "Vila Nova de Famalicão": null,
+      "Vizela": 0,
+      "Trofa": null,
+      "Santo Tirso": 68,
+      "Maia": 29,
+      "Vila do Conde": 81
+     }
+    },
+    {
+     "periodo": "2012",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 4453,
+       "var": 3.8
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 27566,
+       "var": 6.6
+      }
+     ],
+     "concelhos": {
+      "Fafe": null,
+      "Guimarães": 190,
+      "Vila Nova de Famalicão": 82,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 0,
+      "Maia": 61,
+      "Vila do Conde": 84
+     }
+    },
+    {
+     "periodo": "2013",
+     "valores": [
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 4458,
+       "var": 0.1
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 29385,
+       "var": 6.6
+      }
+     ],
+     "concelhos": {
+      "Fafe": 62,
+      "Guimarães": 166,
+      "Vila Nova de Famalicão": 93,
+      "Vizela": null,
+      "Trofa": null,
+      "Santo Tirso": 38,
+      "Maia": 102,
+      "Vila do Conde": 44
+     }
+    },
+    {
+     "periodo": "2014",
+     "valores": [
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 5417,
+       "var": 21.5
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 29666,
+       "var": 1
+      }
+     ],
+     "concelhos": {
+      "Fafe": 102,
+      "Guimarães": 191,
+      "Vila Nova de Famalicão": 218,
+      "Vizela": 0,
+      "Trofa": null,
+      "Santo Tirso": 33,
+      "Maia": 127,
+      "Vila do Conde": 78
+     }
+    },
+    {
+     "periodo": "2015",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 4847,
+       "var": -10.5
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 28466,
+       "var": -4
+      }
+     ],
+     "concelhos": {
+      "Fafe": null,
+      "Guimarães": 165,
+      "Vila Nova de Famalicão": 76,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 36,
+      "Maia": 144,
+      "Vila do Conde": 19
+     }
+    },
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 4988,
+       "var": 2.9
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 32182,
+       "var": 13.1
+      }
+     ],
+     "concelhos": {
+      "Fafe": null,
+      "Guimarães": 233,
+      "Vila Nova de Famalicão": 101,
+      "Vizela": 0,
+      "Trofa": null,
+      "Santo Tirso": 37,
+      "Maia": 143,
+      "Vila do Conde": 91
+     }
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 4944,
+       "var": -0.9
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 33404,
+       "var": 3.8
+      }
+     ],
+     "concelhos": {
+      "Fafe": null,
+      "Guimarães": 182,
+      "Vila Nova de Famalicão": 200,
+      "Vizela": 0,
+      "Trofa": null,
+      "Santo Tirso": 77,
+      "Maia": 113,
+      "Vila do Conde": 85
+     }
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 5451,
+       "var": 10.3
+      },
+      {
+       "v": null,
+       "var": null
+      },
+      {
+       "v": 36620,
+       "var": 9.6
+      }
+     ],
+     "concelhos": {
+      "Fafe": 86,
+      "Guimarães": 372,
+      "Vila Nova de Famalicão": 252,
+      "Vizela": 19,
+      "Trofa": null,
+      "Santo Tirso": 83,
+      "Maia": 113,
+      "Vila do Conde": 95
+     }
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 5781,
+       "var": 6.1
+      },
+      {
+       "v": 1051,
+       "var": null
+      },
+      {
+       "v": 37049,
+       "var": 1.2
+      }
+     ],
+     "concelhos": {
+      "Fafe": 40,
+      "Guimarães": 380,
+      "Vila Nova de Famalicão": 288,
+      "Vizela": 13,
+      "Trofa": 0,
+      "Santo Tirso": 75,
+      "Maia": 169,
+      "Vila do Conde": 86
+     }
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 2348,
+       "var": -59.4
+      },
+      {
+       "v": 381,
+       "var": -63.7
+      },
+      {
+       "v": 14951,
+       "var": -59.6
+      }
+     ],
+     "concelhos": {
+      "Fafe": 26,
+      "Guimarães": 113,
+      "Vila Nova de Famalicão": 76,
+      "Vizela": 1,
+      "Trofa": 0,
+      "Santo Tirso": 20,
+      "Maia": 100,
+      "Vila do Conde": 45
+     }
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 6,
+       "var": null
+      },
+      {
+       "v": 3281,
+       "var": 39.7
+      },
+      {
+       "v": 894,
+       "var": 134.6
+      },
+      {
+       "v": 24469,
+       "var": 63.7
+      }
+     ],
+     "concelhos": {
+      "Fafe": 42,
+      "Guimarães": 397,
+      "Vila Nova de Famalicão": 140,
+      "Vizela": 16,
+      "Trofa": 6,
+      "Santo Tirso": 97,
+      "Maia": 147,
+      "Vila do Conde": 49
+     }
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 4,
+       "var": -33.3
+      },
+      {
+       "v": 7559,
+       "var": 130.4
+      },
+      {
+       "v": 1064,
+       "var": 19
+      },
+      {
+       "v": 41388,
+       "var": 69.1
+      }
+     ],
+     "concelhos": {
+      "Fafe": 94,
+      "Guimarães": 318,
+      "Vila Nova de Famalicão": 267,
+      "Vizela": 13,
+      "Trofa": 4,
+      "Santo Tirso": 124,
+      "Maia": 129,
+      "Vila do Conde": 115
+     }
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 18,
+       "var": 350
+      },
+      {
+       "v": 7752,
+       "var": 2.6
+      },
+      {
+       "v": 1262,
+       "var": 18.6
+      },
+      {
+       "v": 42792,
+       "var": 3.4
+      }
+     ],
+     "concelhos": {
+      "Fafe": 126,
+      "Guimarães": 355,
+      "Vila Nova de Famalicão": 331,
+      "Vizela": 15,
+      "Trofa": 18,
+      "Santo Tirso": 143,
+      "Maia": 174,
+      "Vila do Conde": 100
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 5,
+       "var": -72.2
+      },
+      {
+       "v": 8040,
+       "var": 3.7
+      },
+      {
+       "v": 1279,
+       "var": 1.3
+      },
+      {
+       "v": 44941,
+       "var": 5
+      }
+     ],
+     "concelhos": {
+      "Fafe": 115,
+      "Guimarães": 357,
+      "Vila Nova de Famalicão": 327,
+      "Vizela": 16,
+      "Trofa": 5,
+      "Santo Tirso": 123,
+      "Maia": 221,
+      "Vila do Conde": 115
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 6,
+       "var": 20
+      },
+      {
+       "v": 8582,
+       "var": 6.7
+      },
+      {
+       "v": 1435,
+       "var": 12.2
+      },
+      {
+       "v": 47812,
+       "var": 6.4
+      }
+     ],
+     "concelhos": {
+      "Fafe": 48,
+      "Guimarães": 393,
+      "Vila Nova de Famalicão": 455,
+      "Vizela": 17,
+      "Trofa": 6,
+      "Santo Tirso": 134,
+      "Maia": 272,
+      "Vila do Conde": 110
+     }
+    }
+   ]
+  },
+  {
+   "slug": "museus",
+   "titulo": "Museus em atividade",
+   "categoria": "cultura",
+   "unidade": "museus",
+   "texto": "Museus em atividade no concelho, segundo o Inquérito aos Museus do INE.",
+   "palavras": "museu cultura património",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "INE - Inquérito aos museus",
+   "ine": "0013327",
+   "ineAntigo": "0010327",
+   "metodoGrupo": "soma",
+   "unidadeINE": "Número (N.º)",
+   "origem": "ine-proprio",
+   "linhas": [
+    {
+     "periodo": "2014",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 56,
+       "var": null
+      },
+      {
+       "v": 26,
+       "var": null
+      },
+      {
+       "v": 674,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Fafe": 4,
+      "Guimarães": 9,
+      "Vila Nova de Famalicão": 7,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 1,
+      "Maia": 1,
+      "Vila do Conde": 4
+     }
+    },
+    {
+     "periodo": "2015",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 52,
+       "var": -7.1
+      },
+      {
+       "v": 22,
+       "var": -15.4
+      },
+      {
+       "v": 669,
+       "var": -0.7
+      }
+     ],
+     "concelhos": {
+      "Fafe": 4,
+      "Guimarães": 8,
+      "Vila Nova de Famalicão": 7,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 0,
+      "Maia": 1,
+      "Vila do Conde": 2
+     }
+    },
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 56,
+       "var": 7.7
+      },
+      {
+       "v": 23,
+       "var": 4.5
+      },
+      {
+       "v": 683,
+       "var": 2.1
+      }
+     ],
+     "concelhos": {
+      "Fafe": 3,
+      "Guimarães": 8,
+      "Vila Nova de Famalicão": 7,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 1,
+      "Maia": 1,
+      "Vila do Conde": 3
+     }
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 56,
+       "var": 0
+      },
+      {
+       "v": 23,
+       "var": 0
+      },
+      {
+       "v": 680,
+       "var": -0.4
+      }
+     ],
+     "concelhos": {
+      "Fafe": 3,
+      "Guimarães": 8,
+      "Vila Nova de Famalicão": 7,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 1,
+      "Maia": 1,
+      "Vila do Conde": 3
+     }
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 51,
+       "var": -8.9
+      },
+      {
+       "v": 22,
+       "var": -4.3
+      },
+      {
+       "v": 680,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Fafe": 3,
+      "Guimarães": 7,
+      "Vila Nova de Famalicão": 7,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 1,
+      "Maia": 1,
+      "Vila do Conde": 3
+     }
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 50,
+       "var": -2
+      },
+      {
+       "v": 22,
+       "var": 0
+      },
+      {
+       "v": 662,
+       "var": -2.6
+      }
+     ],
+     "concelhos": {
+      "Fafe": 3,
+      "Guimarães": 7,
+      "Vila Nova de Famalicão": 7,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 1,
+      "Maia": 1,
+      "Vila do Conde": 3
+     }
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 47,
+       "var": -6
+      },
+      {
+       "v": 22,
+       "var": 0
+      },
+      {
+       "v": 668,
+       "var": 0.9
+      }
+     ],
+     "concelhos": {
+      "Fafe": 3,
+      "Guimarães": 7,
+      "Vila Nova de Famalicão": 8,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 1,
+      "Maia": 1,
+      "Vila do Conde": 2
+     }
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 47,
+       "var": 0
+      },
+      {
+       "v": 19,
+       "var": -13.6
+      },
+      {
+       "v": 642,
+       "var": -3.9
+      }
+     ],
+     "concelhos": {
+      "Fafe": 3,
+      "Guimarães": 6,
+      "Vila Nova de Famalicão": 7,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 1,
+      "Maia": 1,
+      "Vila do Conde": 1
+     }
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 50,
+       "var": 6.4
+      },
+      {
+       "v": 19,
+       "var": 0
+      },
+      {
+       "v": 658,
+       "var": 2.5
+      }
+     ],
+     "concelhos": {
+      "Fafe": 3,
+      "Guimarães": 6,
+      "Vila Nova de Famalicão": 7,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 1,
+      "Maia": 1,
+      "Vila do Conde": 1
+     }
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 49,
+       "var": -2
+      },
+      {
+       "v": 20,
+       "var": 5.3
+      },
+      {
+       "v": 644,
+       "var": -2.1
+      }
+     ],
+     "concelhos": {
+      "Fafe": 3,
+      "Guimarães": 7,
+      "Vila Nova de Famalicão": 7,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 1,
+      "Maia": 1,
+      "Vila do Conde": 1
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 51,
+       "var": 4.1
+      },
+      {
+       "v": 20,
+       "var": 0
+      },
+      {
+       "v": 690,
+       "var": 7.1
+      }
+     ],
+     "concelhos": {
+      "Fafe": 3,
+      "Guimarães": 7,
+      "Vila Nova de Famalicão": 7,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 1,
+      "Maia": 1,
+      "Vila do Conde": 1
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 0,
+       "var": null
+      },
+      {
+       "v": 53,
+       "var": 3.9
+      },
+      {
+       "v": 22,
+       "var": 10
+      },
+      {
+       "v": 703,
+       "var": 1.9
+      }
+     ],
+     "concelhos": {
+      "Fafe": 3,
+      "Guimarães": 7,
+      "Vila Nova de Famalicão": 7,
+      "Vizela": 0,
+      "Trofa": 0,
+      "Santo Tirso": 1,
+      "Maia": 1,
+      "Vila do Conde": 3
+     }
+    }
+   ]
+  },
+  {
    "slug": "agregados_fiscais_menos_10mil_percentagem",
    "titulo": "Agregados fiscais com rendimento abaixo de 10 mil €",
    "categoria": "economia",
@@ -43286,6 +44669,1013 @@
       "Guimarães": 1.11,
       "Vizela": 0.91,
       "Fafe": 1.08
+     }
+    }
+   ]
+  },
+  {
+   "slug": "empresas_por_1000_habitantes",
+   "titulo": "Empresas por 1000 habitantes",
+   "categoria": "economia",
+   "unidade": "empresas por 1000 habitantes",
+   "texto": "Empresas com sede no concelho a dividir pela população média do ano, por cada 1000 habitantes. Contam-se as sociedades e as empresas individuais (empresários em nome individual e trabalhadores independentes), como no número de empresas do INE.",
+   "palavras": "empresas negócios empreendedorismo",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "cálculo nosso: empresas (INE, Sistema de contas integradas das empresas) ÷ população média residente (INE)",
+   "metodoGrupo": "razão das somas",
+   "componentes": [
+    "empresas",
+    "populacao_media_residente"
+   ],
+   "origem": "calculado-proprio",
+   "linhas": [
+    {
+     "periodo": "2011",
+     "valores": [
+      {
+       "v": 99.2,
+       "var": null
+      },
+      {
+       "v": 105.9,
+       "var": null
+      },
+      {
+       "v": 93.4,
+       "var": null
+      },
+      {
+       "v": 105.3,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Trofa": 99.2,
+      "Santo Tirso": 83.6,
+      "Maia": 107.9,
+      "Vila do Conde": 97.8,
+      "Vila Nova de Famalicão": 91.3,
+      "Guimarães": 89.1,
+      "Vizela": 75.9,
+      "Fafe": 84.7
+     }
+    },
+    {
+     "periodo": "2012",
+     "valores": [
+      {
+       "v": 97.8,
+       "var": -1.4
+      },
+      {
+       "v": 102.4,
+       "var": -3.3
+      },
+      {
+       "v": 91.3,
+       "var": -2.2
+      },
+      {
+       "v": 101.1,
+       "var": -4
+      }
+     ],
+     "concelhos": {
+      "Trofa": 97.8,
+      "Santo Tirso": 81.1,
+      "Maia": 103.7,
+      "Vila do Conde": 95.3,
+      "Vila Nova de Famalicão": 89.8,
+      "Guimarães": 88.3,
+      "Vizela": 74.4,
+      "Fafe": 83.1
+     }
+    },
+    {
+     "periodo": "2013",
+     "valores": [
+      {
+       "v": 98,
+       "var": 0.2
+      },
+      {
+       "v": 102.9,
+       "var": 0.5
+      },
+      {
+       "v": 92.1,
+       "var": 0.9
+      },
+      {
+       "v": 104.9,
+       "var": 3.8
+      }
+     ],
+     "concelhos": {
+      "Trofa": 98,
+      "Santo Tirso": 80.5,
+      "Maia": 105.1,
+      "Vila do Conde": 96,
+      "Vila Nova de Famalicão": 90.3,
+      "Guimarães": 89.8,
+      "Vizela": 71.9,
+      "Fafe": 84.5
+     }
+    },
+    {
+     "periodo": "2014",
+     "valores": [
+      {
+       "v": 100.2,
+       "var": 2.2
+      },
+      {
+       "v": 105,
+       "var": 2
+      },
+      {
+       "v": 94,
+       "var": 2.1
+      },
+      {
+       "v": 108.3,
+       "var": 3.2
+      }
+     ],
+     "concelhos": {
+      "Trofa": 100.2,
+      "Santo Tirso": 82.1,
+      "Maia": 106.2,
+      "Vila do Conde": 97,
+      "Vila Nova de Famalicão": 92,
+      "Guimarães": 91.9,
+      "Vizela": 75.5,
+      "Fafe": 88.2
+     }
+    },
+    {
+     "periodo": "2015",
+     "valores": [
+      {
+       "v": 100.8,
+       "var": 0.6
+      },
+      {
+       "v": 108.1,
+       "var": 3
+      },
+      {
+       "v": 97,
+       "var": 3.2
+      },
+      {
+       "v": 112,
+       "var": 3.4
+      }
+     ],
+     "concelhos": {
+      "Trofa": 100.8,
+      "Santo Tirso": 85.7,
+      "Maia": 109.6,
+      "Vila do Conde": 99.7,
+      "Vila Nova de Famalicão": 95.2,
+      "Guimarães": 93.8,
+      "Vizela": 83.4,
+      "Fafe": 93.1
+     }
+    },
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": 104,
+       "var": 3.2
+      },
+      {
+       "v": 111.3,
+       "var": 3
+      },
+      {
+       "v": 99.9,
+       "var": 3
+      },
+      {
+       "v": 115.5,
+       "var": 3.1
+      }
+     ],
+     "concelhos": {
+      "Trofa": 104,
+      "Santo Tirso": 88.3,
+      "Maia": 113.1,
+      "Vila do Conde": 101.7,
+      "Vila Nova de Famalicão": 98.3,
+      "Guimarães": 96.9,
+      "Vizela": 85.1,
+      "Fafe": 95.3
+     }
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": 106.8,
+       "var": 2.7
+      },
+      {
+       "v": 115.8,
+       "var": 4
+      },
+      {
+       "v": 102.9,
+       "var": 3
+      },
+      {
+       "v": 120.2,
+       "var": 4.1
+      }
+     ],
+     "concelhos": {
+      "Trofa": 106.8,
+      "Santo Tirso": 91.4,
+      "Maia": 116.5,
+      "Vila do Conde": 104.9,
+      "Vila Nova de Famalicão": 101.6,
+      "Guimarães": 98.8,
+      "Vizela": 88.5,
+      "Fafe": 98.6
+     }
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 108.7,
+       "var": 1.8
+      },
+      {
+       "v": 118.2,
+       "var": 2.1
+      },
+      {
+       "v": 104.6,
+       "var": 1.7
+      },
+      {
+       "v": 123.7,
+       "var": 2.9
+      }
+     ],
+     "concelhos": {
+      "Trofa": 108.7,
+      "Santo Tirso": 91.8,
+      "Maia": 119,
+      "Vila do Conde": 106.6,
+      "Vila Nova de Famalicão": 103.7,
+      "Guimarães": 99.9,
+      "Vizela": 90.4,
+      "Fafe": 100.4
+     }
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 112.3,
+       "var": 3.3
+      },
+      {
+       "v": 124.1,
+       "var": 5
+      },
+      {
+       "v": 106.9,
+       "var": 2.2
+      },
+      {
+       "v": 127.3,
+       "var": 2.9
+      }
+     ],
+     "concelhos": {
+      "Trofa": 112.3,
+      "Santo Tirso": 93.8,
+      "Maia": 122,
+      "Vila do Conde": 110.5,
+      "Vila Nova de Famalicão": 106.5,
+      "Guimarães": 101,
+      "Vizela": 90.7,
+      "Fafe": 101.5
+     }
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 111.9,
+       "var": -0.4
+      },
+      {
+       "v": 124.6,
+       "var": 0.4
+      },
+      {
+       "v": 106.9,
+       "var": 0
+      },
+      {
+       "v": 125.3,
+       "var": -1.6
+      }
+     ],
+     "concelhos": {
+      "Trofa": 111.9,
+      "Santo Tirso": 95.2,
+      "Maia": 120.5,
+      "Vila do Conde": 110.4,
+      "Vila Nova de Famalicão": 107.5,
+      "Guimarães": 100.7,
+      "Vizela": 91.8,
+      "Fafe": 101.1
+     }
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 114.9,
+       "var": 2.7
+      },
+      {
+       "v": 125.7,
+       "var": 0.9
+      },
+      {
+       "v": 109.9,
+       "var": 2.8
+      },
+      {
+       "v": 127.1,
+       "var": 1.4
+      }
+     ],
+     "concelhos": {
+      "Trofa": 114.9,
+      "Santo Tirso": 96.6,
+      "Maia": 123.3,
+      "Vila do Conde": 113.3,
+      "Vila Nova de Famalicão": 111,
+      "Guimarães": 103.9,
+      "Vizela": 93,
+      "Fafe": 105.9
+     }
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 120.2,
+       "var": 4.6
+      },
+      {
+       "v": 134.6,
+       "var": 7.1
+      },
+      {
+       "v": 114.5,
+       "var": 4.2
+      },
+      {
+       "v": 133.5,
+       "var": 5
+      }
+     ],
+     "concelhos": {
+      "Trofa": 120.2,
+      "Santo Tirso": 101.3,
+      "Maia": 129.5,
+      "Vila do Conde": 119.1,
+      "Vila Nova de Famalicão": 115,
+      "Guimarães": 107.5,
+      "Vizela": 94.9,
+      "Fafe": 109.5
+     }
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 121.6,
+       "var": 1.2
+      },
+      {
+       "v": 138.3,
+       "var": 2.7
+      },
+      {
+       "v": 116.6,
+       "var": 1.8
+      },
+      {
+       "v": 136.5,
+       "var": 2.2
+      }
+     ],
+     "concelhos": {
+      "Trofa": 121.6,
+      "Santo Tirso": 103.2,
+      "Maia": 132.1,
+      "Vila do Conde": 122.1,
+      "Vila Nova de Famalicão": 117,
+      "Guimarães": 109.9,
+      "Vizela": 94.8,
+      "Fafe": 110.5
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 124.7,
+       "var": 2.5
+      },
+      {
+       "v": 142.5,
+       "var": 3
+      },
+      {
+       "v": 119.5,
+       "var": 2.5
+      },
+      {
+       "v": 139.6,
+       "var": 2.3
+      }
+     ],
+     "concelhos": {
+      "Trofa": 124.7,
+      "Santo Tirso": 105.6,
+      "Maia": 135.7,
+      "Vila do Conde": 124.7,
+      "Vila Nova de Famalicão": 119.5,
+      "Guimarães": 112.5,
+      "Vizela": 96.9,
+      "Fafe": 113.5
+     }
+    }
+   ]
+  },
+  {
+   "slug": "pessoal_por_empresa",
+   "titulo": "Pessoal ao serviço por empresa",
+   "categoria": "economia",
+   "unidade": "pessoas por empresa",
+   "texto": "Pessoas que trabalham nas empresas com sede no concelho a dividir pelo número dessas empresas: o tamanho médio das empresas. Conta-se pela sede da empresa e não pelo local de trabalho. Como as empresas individuais também contam, a média é baixa em todo o lado.",
+   "palavras": "empresas emprego dimensão trabalhadores",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "fonte": "cálculo nosso: pessoal ao serviço nas empresas ÷ número de empresas (INE, Sistema de contas integradas das empresas)",
+   "metodoGrupo": "razão das somas",
+   "componentes": [
+    "pessoal_ao_servico",
+    "empresas"
+   ],
+   "origem": "calculado-proprio",
+   "linhas": [
+    {
+     "periodo": "2008",
+     "valores": [
+      {
+       "v": 4,
+       "var": null
+      },
+      {
+       "v": 3.4,
+       "var": null
+      },
+      {
+       "v": 4.1,
+       "var": null
+      },
+      {
+       "v": 3.2,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4,
+      "Santo Tirso": 3.8,
+      "Maia": 4,
+      "Vila do Conde": 3.6,
+      "Vila Nova de Famalicão": 4.3,
+      "Guimarães": 4.4,
+      "Vizela": 4.6,
+      "Fafe": 3.3
+     }
+    },
+    {
+     "periodo": "2009",
+     "valores": [
+      {
+       "v": 4,
+       "var": 0
+      },
+      {
+       "v": 3.3,
+       "var": -2.9
+      },
+      {
+       "v": 4,
+       "var": -2.4
+      },
+      {
+       "v": 3.2,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4,
+      "Santo Tirso": 3.7,
+      "Maia": 4,
+      "Vila do Conde": 3.4,
+      "Vila Nova de Famalicão": 4.2,
+      "Guimarães": 4.3,
+      "Vizela": 4.5,
+      "Fafe": 3.2
+     }
+    },
+    {
+     "periodo": "2010",
+     "valores": [
+      {
+       "v": 4,
+       "var": 0
+      },
+      {
+       "v": 3.4,
+       "var": 3
+      },
+      {
+       "v": 4,
+       "var": 0
+      },
+      {
+       "v": 3.3,
+       "var": 3.1
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4,
+      "Santo Tirso": 3.6,
+      "Maia": 4.2,
+      "Vila do Conde": 3.3,
+      "Vila Nova de Famalicão": 4.2,
+      "Guimarães": 4.3,
+      "Vizela": 4.6,
+      "Fafe": 3.4
+     }
+    },
+    {
+     "periodo": "2011",
+     "valores": [
+      {
+       "v": 4.1,
+       "var": 2.5
+      },
+      {
+       "v": 3.4,
+       "var": 0
+      },
+      {
+       "v": 4,
+       "var": 0
+      },
+      {
+       "v": 3.3,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.1,
+      "Santo Tirso": 3.7,
+      "Maia": 4.2,
+      "Vila do Conde": 3.3,
+      "Vila Nova de Famalicão": 4.2,
+      "Guimarães": 4.3,
+      "Vizela": 4.5,
+      "Fafe": 3.3
+     }
+    },
+    {
+     "periodo": "2012",
+     "valores": [
+      {
+       "v": 4.1,
+       "var": 0
+      },
+      {
+       "v": 3.3,
+       "var": -2.9
+      },
+      {
+       "v": 3.9,
+       "var": -2.5
+      },
+      {
+       "v": 3.2,
+       "var": -3
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.1,
+      "Santo Tirso": 3.6,
+      "Maia": 4.2,
+      "Vila do Conde": 3.2,
+      "Vila Nova de Famalicão": 4.1,
+      "Guimarães": 4.2,
+      "Vizela": 4.5,
+      "Fafe": 3.3
+     }
+    },
+    {
+     "periodo": "2013",
+     "valores": [
+      {
+       "v": 4,
+       "var": -2.4
+      },
+      {
+       "v": 3.3,
+       "var": 0
+      },
+      {
+       "v": 3.9,
+       "var": 0
+      },
+      {
+       "v": 3.1,
+       "var": -3.1
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4,
+      "Santo Tirso": 3.6,
+      "Maia": 4,
+      "Vila do Conde": 3.2,
+      "Vila Nova de Famalicão": 4,
+      "Guimarães": 4.2,
+      "Vizela": 4.6,
+      "Fafe": 3.3
+     }
+    },
+    {
+     "periodo": "2014",
+     "valores": [
+      {
+       "v": 4.1,
+       "var": 2.5
+      },
+      {
+       "v": 3.3,
+       "var": 0
+      },
+      {
+       "v": 3.9,
+       "var": 0
+      },
+      {
+       "v": 3.1,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.1,
+      "Santo Tirso": 3.6,
+      "Maia": 4.1,
+      "Vila do Conde": 3.3,
+      "Vila Nova de Famalicão": 4.1,
+      "Guimarães": 4.2,
+      "Vizela": 4.7,
+      "Fafe": 3.2
+     }
+    },
+    {
+     "periodo": "2015",
+     "valores": [
+      {
+       "v": 4.4,
+       "var": 7.3
+      },
+      {
+       "v": 3.3,
+       "var": 0
+      },
+      {
+       "v": 4,
+       "var": 2.6
+      },
+      {
+       "v": 3.1,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.4,
+      "Santo Tirso": 3.7,
+      "Maia": 4.1,
+      "Vila do Conde": 3.3,
+      "Vila Nova de Famalicão": 4.1,
+      "Guimarães": 4.4,
+      "Vizela": 4.5,
+      "Fafe": 3.3
+     }
+    },
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": 4.4,
+       "var": 0
+      },
+      {
+       "v": 3.3,
+       "var": 0
+      },
+      {
+       "v": 4,
+       "var": 0
+      },
+      {
+       "v": 3.1,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.4,
+      "Santo Tirso": 3.7,
+      "Maia": 4.1,
+      "Vila do Conde": 3.3,
+      "Vila Nova de Famalicão": 4.1,
+      "Guimarães": 4.4,
+      "Vizela": 4.5,
+      "Fafe": 3.3
+     }
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": 4.4,
+       "var": 0
+      },
+      {
+       "v": 3.4,
+       "var": 3
+      },
+      {
+       "v": 4,
+       "var": 0
+      },
+      {
+       "v": 3.1,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.4,
+      "Santo Tirso": 3.7,
+      "Maia": 4.2,
+      "Vila do Conde": 3.3,
+      "Vila Nova de Famalicão": 4,
+      "Guimarães": 4.5,
+      "Vizela": 4.5,
+      "Fafe": 3.3
+     }
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 4.5,
+       "var": 2.3
+      },
+      {
+       "v": 3.4,
+       "var": 0
+      },
+      {
+       "v": 4.1,
+       "var": 2.5
+      },
+      {
+       "v": 3.2,
+       "var": 3.2
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.5,
+      "Santo Tirso": 3.8,
+      "Maia": 4.3,
+      "Vila do Conde": 3.3,
+      "Vila Nova de Famalicão": 4.2,
+      "Guimarães": 4.5,
+      "Vizela": 4.5,
+      "Fafe": 3.3
+     }
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 4.6,
+       "var": 2.2
+      },
+      {
+       "v": 3.4,
+       "var": 0
+      },
+      {
+       "v": 4.1,
+       "var": 0
+      },
+      {
+       "v": 3.2,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.6,
+      "Santo Tirso": 3.7,
+      "Maia": 4.3,
+      "Vila do Conde": 3.3,
+      "Vila Nova de Famalicão": 4.1,
+      "Guimarães": 4.4,
+      "Vizela": 4.3,
+      "Fafe": 3.3
+     }
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 4.7,
+       "var": 2.2
+      },
+      {
+       "v": 3.3,
+       "var": -2.9
+      },
+      {
+       "v": 4,
+       "var": -2.4
+      },
+      {
+       "v": 3.2,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.7,
+      "Santo Tirso": 3.6,
+      "Maia": 4.2,
+      "Vila do Conde": 3.2,
+      "Vila Nova de Famalicão": 4,
+      "Guimarães": 4.3,
+      "Vizela": 4.1,
+      "Fafe": 3.2
+     }
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 4.8,
+       "var": 2.1
+      },
+      {
+       "v": 3.3,
+       "var": 0
+      },
+      {
+       "v": 3.9,
+       "var": -2.5
+      },
+      {
+       "v": 3.2,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.8,
+      "Santo Tirso": 3.7,
+      "Maia": 4.1,
+      "Vila do Conde": 3.3,
+      "Vila Nova de Famalicão": 4,
+      "Guimarães": 4.2,
+      "Vizela": 4,
+      "Fafe": 3.2
+     }
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 4.8,
+       "var": 0
+      },
+      {
+       "v": 3.3,
+       "var": 0
+      },
+      {
+       "v": 3.9,
+       "var": 0
+      },
+      {
+       "v": 3.1,
+       "var": -3.1
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.8,
+      "Santo Tirso": 3.6,
+      "Maia": 4,
+      "Vila do Conde": 3.2,
+      "Vila Nova de Famalicão": 3.9,
+      "Guimarães": 4.2,
+      "Vizela": 4,
+      "Fafe": 3.2
+     }
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 4.8,
+       "var": 0
+      },
+      {
+       "v": 3.3,
+       "var": 0
+      },
+      {
+       "v": 3.9,
+       "var": 0
+      },
+      {
+       "v": 3.1,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.8,
+      "Santo Tirso": 3.6,
+      "Maia": 4,
+      "Vila do Conde": 3.2,
+      "Vila Nova de Famalicão": 3.9,
+      "Guimarães": 4.1,
+      "Vizela": 3.9,
+      "Fafe": 3.2
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 4.8,
+       "var": 0
+      },
+      {
+       "v": 3.3,
+       "var": 0
+      },
+      {
+       "v": 3.9,
+       "var": 0
+      },
+      {
+       "v": 3.1,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Trofa": 4.8,
+      "Santo Tirso": 3.7,
+      "Maia": 4.3,
+      "Vila do Conde": 3.2,
+      "Vila Nova de Famalicão": 3.8,
+      "Guimarães": 3.9,
+      "Vizela": 3.7,
+      "Fafe": 3.1
      }
     }
    ]
@@ -47241,6 +49631,728 @@
       "Guimarães": 1,
       "Vizela": 3,
       "Fafe": 3
+     }
+    }
+   ]
+  },
+  {
+   "slug": "taxa_imi_urbanos",
+   "titulo": "Taxa do IMI (prédios urbanos)",
+   "categoria": "financas",
+   "unidade": "%",
+   "texto": "Taxa do IMI que a Câmara fixa todos os anos para as casas e outros prédios urbanos, aplicada ao valor patrimonial. A lei permite hoje entre 0,3% e 0,45%. Cada ano é o ano em que o imposto se paga: a taxa de 2026 é a do IMI de 2025, que as Finanças apresentam como taxa de 2025. Não inclui a redução do IMI familiar para quem tem filhos.",
+   "palavras": "impostos IMI casa imóveis taxa",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "notaColunas": "Na Área Metropolitana do Porto, nos 8 concelhos próximos e em Portugal: média simples das taxas das câmaras (17, 8 e 308). Ficam fora das médias os concelhos com taxas diferentes por freguesia (em 2026, 8 no país, entre eles Espinho e Gondomar, da Área Metropolitana).",
+   "fonte": "Autoridade Tributária e Aduaneira (Portal das Finanças), taxas do IMI por município; médias calculadas por nós",
+   "metodoGrupo": "media-taxas",
+   "origem": "at",
+   "linhas": [
+    {
+     "periodo": "2011",
+     "valores": [
+      {
+       "v": 0.4,
+       "var": null
+      },
+      {
+       "v": 0.388,
+       "var": null
+      },
+      {
+       "v": 0.394,
+       "var": null
+      },
+      {
+       "v": 0.341,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.4,
+      "Santo Tirso": 0.4,
+      "Vila do Conde": 0.4,
+      "Trofa": 0.4,
+      "Vila Nova de Famalicão": 0.4,
+      "Guimarães": 0.4,
+      "Vizela": 0.35,
+      "Fafe": 0.4
+     }
+    },
+    {
+     "periodo": "2012",
+     "valores": [
+      {
+       "v": 0.4,
+       "var": 0
+      },
+      {
+       "v": 0.391,
+       "var": 0.8
+      },
+      {
+       "v": 0.394,
+       "var": 0
+      },
+      {
+       "v": 0.343,
+       "var": 0.6
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.4,
+      "Santo Tirso": 0.4,
+      "Vila do Conde": 0.4,
+      "Trofa": 0.4,
+      "Vila Nova de Famalicão": 0.4,
+      "Guimarães": 0.4,
+      "Vizela": 0.35,
+      "Fafe": 0.4
+     }
+    },
+    {
+     "periodo": "2013",
+     "valores": [
+      {
+       "v": 0.5,
+       "var": 25
+      },
+      {
+       "v": 0.406,
+       "var": 3.8
+      },
+      {
+       "v": 0.416,
+       "var": 5.6
+      },
+      {
+       "v": 0.357,
+       "var": 4.1
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.4,
+      "Santo Tirso": 0.4,
+      "Vila do Conde": 0.5,
+      "Trofa": 0.5,
+      "Vila Nova de Famalicão": 0.35,
+      "Guimarães": 0.375,
+      "Vizela": 0.4,
+      "Fafe": 0.4
+     }
+    },
+    {
+     "periodo": "2014",
+     "valores": [
+      {
+       "v": 0.5,
+       "var": 0
+      },
+      {
+       "v": 0.394,
+       "var": -3
+      },
+      {
+       "v": 0.413,
+       "var": -0.7
+      },
+      {
+       "v": 0.354,
+       "var": -0.8
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.4,
+      "Santo Tirso": 0.375,
+      "Vila do Conde": 0.5,
+      "Trofa": 0.5,
+      "Vila Nova de Famalicão": 0.35,
+      "Guimarães": 0.375,
+      "Vizela": 0.5,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2015",
+     "valores": [
+      {
+       "v": 0.5,
+       "var": 0
+      },
+      {
+       "v": 0.406,
+       "var": 3
+      },
+      {
+       "v": 0.412,
+       "var": -0.2
+      },
+      {
+       "v": 0.357,
+       "var": 0.8
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.395,
+      "Santo Tirso": 0.375,
+      "Vila do Conde": 0.5,
+      "Trofa": 0.5,
+      "Vila Nova de Famalicão": 0.35,
+      "Guimarães": 0.375,
+      "Vizela": 0.5,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2016",
+     "valores": [
+      {
+       "v": 0.5,
+       "var": 0
+      },
+      {
+       "v": 0.408,
+       "var": 0.5
+      },
+      {
+       "v": 0.405,
+       "var": -1.7
+      },
+      {
+       "v": 0.354,
+       "var": -0.8
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.39,
+      "Santo Tirso": 0.375,
+      "Vila do Conde": 0.45,
+      "Trofa": 0.5,
+      "Vila Nova de Famalicão": 0.35,
+      "Guimarães": 0.375,
+      "Vizela": 0.5,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2017",
+     "valores": [
+      {
+       "v": 0.45,
+       "var": -10
+      },
+      {
+       "v": 0.386,
+       "var": -5.4
+      },
+      {
+       "v": 0.386,
+       "var": -4.7
+      },
+      {
+       "v": 0.345,
+       "var": -2.5
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.385,
+      "Santo Tirso": 0.375,
+      "Vila do Conde": 0.43,
+      "Trofa": 0.45,
+      "Vila Nova de Famalicão": 0.35,
+      "Guimarães": 0.35,
+      "Vizela": 0.45,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2018",
+     "valores": [
+      {
+       "v": 0.45,
+       "var": 0
+      },
+      {
+       "v": 0.379,
+       "var": -1.8
+      },
+      {
+       "v": 0.375,
+       "var": -2.8
+      },
+      {
+       "v": 0.341,
+       "var": -1.2
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.385,
+      "Santo Tirso": 0.375,
+      "Vila do Conde": 0.39,
+      "Trofa": 0.45,
+      "Vila Nova de Famalicão": 0.35,
+      "Guimarães": 0.35,
+      "Vizela": 0.398,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2019",
+     "valores": [
+      {
+       "v": 0.45,
+       "var": 0
+      },
+      {
+       "v": 0.37,
+       "var": -2.4
+      },
+      {
+       "v": 0.37,
+       "var": -1.3
+      },
+      {
+       "v": 0.339,
+       "var": -0.6
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.38,
+      "Santo Tirso": 0.375,
+      "Vila do Conde": 0.36,
+      "Trofa": 0.45,
+      "Vila Nova de Famalicão": 0.35,
+      "Guimarães": 0.35,
+      "Vizela": 0.398,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2020",
+     "valores": [
+      {
+       "v": 0.44,
+       "var": -2.2
+      },
+      {
+       "v": 0.358,
+       "var": -3.2
+      },
+      {
+       "v": 0.366,
+       "var": -1.1
+      },
+      {
+       "v": 0.336,
+       "var": -0.9
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.375,
+      "Santo Tirso": 0.375,
+      "Vila do Conde": 0.34,
+      "Trofa": 0.44,
+      "Vila Nova de Famalicão": 0.35,
+      "Guimarães": 0.35,
+      "Vizela": 0.398,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 0.44,
+       "var": 0
+      },
+      {
+       "v": 0.346,
+       "var": -3.4
+      },
+      {
+       "v": 0.358,
+       "var": -2.2
+      },
+      {
+       "v": 0.33,
+       "var": -1.8
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.37,
+      "Santo Tirso": 0.375,
+      "Vila do Conde": 0.32,
+      "Trofa": 0.44,
+      "Vila Nova de Famalicão": 0.35,
+      "Guimarães": 0.33,
+      "Vizela": 0.375,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 0.44,
+       "var": 0
+      },
+      {
+       "v": 0.343,
+       "var": -0.9
+      },
+      {
+       "v": 0.354,
+       "var": -1.1
+      },
+      {
+       "v": 0.329,
+       "var": -0.3
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.365,
+      "Santo Tirso": 0.375,
+      "Vila do Conde": 0.3,
+      "Trofa": 0.44,
+      "Vila Nova de Famalicão": 0.35,
+      "Guimarães": 0.33,
+      "Vizela": 0.375,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 0.43,
+       "var": -2.3
+      },
+      {
+       "v": 0.341,
+       "var": -0.6
+      },
+      {
+       "v": 0.351,
+       "var": -0.8
+      },
+      {
+       "v": 0.326,
+       "var": -0.9
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.36,
+      "Santo Tirso": 0.375,
+      "Vila do Conde": 0.3,
+      "Trofa": 0.43,
+      "Vila Nova de Famalicão": 0.34,
+      "Guimarães": 0.33,
+      "Vizela": 0.375,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 0.41,
+       "var": -4.7
+      },
+      {
+       "v": 0.332,
+       "var": -2.6
+      },
+      {
+       "v": 0.337,
+       "var": -4
+      },
+      {
+       "v": 0.323,
+       "var": -0.9
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.355,
+      "Santo Tirso": 0.3,
+      "Vila do Conde": 0.3,
+      "Trofa": 0.41,
+      "Vila Nova de Famalicão": 0.34,
+      "Guimarães": 0.32,
+      "Vizela": 0.375,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 0.39,
+       "var": -4.9
+      },
+      {
+       "v": 0.329,
+       "var": -0.9
+      },
+      {
+       "v": 0.331,
+       "var": -1.8
+      },
+      {
+       "v": 0.321,
+       "var": -0.6
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.35,
+      "Santo Tirso": 0.3,
+      "Vila do Conde": 0.3,
+      "Trofa": 0.39,
+      "Vila Nova de Famalicão": 0.335,
+      "Guimarães": 0.32,
+      "Vizela": 0.35,
+      "Fafe": 0.3
+     }
+    },
+    {
+     "periodo": "2026",
+     "valores": [
+      {
+       "v": 0.39,
+       "var": 0
+      },
+      {
+       "v": 0.33,
+       "var": 0.3
+      },
+      {
+       "v": 0.329,
+       "var": -0.6
+      },
+      {
+       "v": 0.321,
+       "var": 0
+      }
+     ],
+     "concelhos": {
+      "Maia": 0.345,
+      "Santo Tirso": 0.3,
+      "Vila do Conde": 0.3,
+      "Trofa": 0.39,
+      "Vila Nova de Famalicão": 0.335,
+      "Guimarães": 0.31,
+      "Vizela": 0.35,
+      "Fafe": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "slug": "taxa_derrama",
+   "titulo": "Taxa de derrama",
+   "categoria": "financas",
+   "unidade": "% do lucro tributável",
+   "texto": "Taxa geral da derrama, o imposto municipal sobre o lucro tributável das empresas, que a Câmara propõe e a Assembleia Municipal aprova todos os anos, até 1,5%. Muitas câmaras têm taxas mais baixas ou isenções para empresas pequenas ou que criam emprego; aqui conta só a taxa geral. Cada ano é o ano em que se paga: a taxa de 2026 incide sobre os lucros de 2025. Em 2021 (lucros de 2020), a tabela da Autoridade Tributária tem 0,75% como taxa geral da Trofa, mas a Assembleia Municipal aprovou 1,5% (e 0,75% só para empresas com volume de negócios até 150 000 €).",
+   "palavras": "impostos derrama empresas IRC lucros",
+   "colunas": [
+    "Trofa",
+    "Área Metropolitana do Porto",
+    "Ave e concelhos vizinhos",
+    "Portugal"
+   ],
+   "notaColunas": "Na Área Metropolitana do Porto, nos 8 concelhos próximos e em Portugal: média simples das taxas das câmaras (17, 8 e 308). As câmaras que não lançaram derrama contam com 0%.",
+   "fonte": "Autoridade Tributária e Aduaneira, ofícios-circulados com as taxas de derrama municipal; médias calculadas por nós",
+   "metodoGrupo": "media-taxas",
+   "origem": "at",
+   "linhas": [
+    {
+     "periodo": "2021",
+     "valores": [
+      {
+       "v": 0.75,
+       "var": null
+      },
+      {
+       "v": 1.247,
+       "var": null
+      },
+      {
+       "v": 1.269,
+       "var": null
+      },
+      {
+       "v": 0.866,
+       "var": null
+      }
+     ],
+     "concelhos": {
+      "Maia": 1.5,
+      "Santo Tirso": 1.5,
+      "Vila do Conde": 1.5,
+      "Trofa": 0.75,
+      "Vila Nova de Famalicão": 1.2,
+      "Guimarães": 1.5,
+      "Vizela": 1,
+      "Fafe": 1.2
+     }
+    },
+    {
+     "periodo": "2022",
+     "valores": [
+      {
+       "v": 1.5,
+       "var": 100
+      },
+      {
+       "v": 1.291,
+       "var": 3.5
+      },
+      {
+       "v": 1.362,
+       "var": 7.3
+      },
+      {
+       "v": 0.871,
+       "var": 0.6
+      }
+     ],
+     "concelhos": {
+      "Maia": 1.5,
+      "Santo Tirso": 1.5,
+      "Vila do Conde": 1.5,
+      "Trofa": 1.5,
+      "Vila Nova de Famalicão": 1.2,
+      "Guimarães": 1.5,
+      "Vizela": 1,
+      "Fafe": 1.2
+     }
+    },
+    {
+     "periodo": "2023",
+     "valores": [
+      {
+       "v": 1.5,
+       "var": 0
+      },
+      {
+       "v": 1.291,
+       "var": 0
+      },
+      {
+       "v": 1.362,
+       "var": 0
+      },
+      {
+       "v": 0.885,
+       "var": 1.6
+      }
+     ],
+     "concelhos": {
+      "Maia": 1.5,
+      "Santo Tirso": 1.5,
+      "Vila do Conde": 1.5,
+      "Trofa": 1.5,
+      "Vila Nova de Famalicão": 1.2,
+      "Guimarães": 1.5,
+      "Vizela": 1,
+      "Fafe": 1.2
+     }
+    },
+    {
+     "periodo": "2024",
+     "valores": [
+      {
+       "v": 1.5,
+       "var": 0
+      },
+      {
+       "v": 1.274,
+       "var": -1.3
+      },
+      {
+       "v": 1.325,
+       "var": -2.7
+      },
+      {
+       "v": 0.905,
+       "var": 2.3
+      }
+     ],
+     "concelhos": {
+      "Maia": 1.5,
+      "Santo Tirso": 1.2,
+      "Vila do Conde": 1.5,
+      "Trofa": 1.5,
+      "Vila Nova de Famalicão": 1.2,
+      "Guimarães": 1.5,
+      "Vizela": 1,
+      "Fafe": 1.2
+     }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 1.5,
+       "var": 0
+      },
+      {
+       "v": 1.274,
+       "var": 0
+      },
+      {
+       "v": 1.325,
+       "var": 0
+      },
+      {
+       "v": 0.919,
+       "var": 1.5
+      }
+     ],
+     "concelhos": {
+      "Maia": 1.5,
+      "Santo Tirso": 1.2,
+      "Vila do Conde": 1.5,
+      "Trofa": 1.5,
+      "Vila Nova de Famalicão": 1.2,
+      "Guimarães": 1.5,
+      "Vizela": 1,
+      "Fafe": 1.2
+     }
+    },
+    {
+     "periodo": "2026",
+     "valores": [
+      {
+       "v": 1.5,
+       "var": 0
+      },
+      {
+       "v": 1.274,
+       "var": 0
+      },
+      {
+       "v": 1.325,
+       "var": 0
+      },
+      {
+       "v": 0.922,
+       "var": 0.3
+      }
+     ],
+     "concelhos": {
+      "Maia": 1.5,
+      "Santo Tirso": 1.2,
+      "Vila do Conde": 1.5,
+      "Trofa": 1.5,
+      "Vila Nova de Famalicão": 1.2,
+      "Guimarães": 1.5,
+      "Vizela": 1,
+      "Fafe": 1.2
      }
     }
    ]
