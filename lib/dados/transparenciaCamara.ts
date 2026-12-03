@@ -21,7 +21,7 @@ export const itensTransparencia: ItemTransparencia[] = [
       "Aprovado pela Câmara a 25 de janeiro de 2024 (publicado no Diário da República a 2 de abril de 2024, Aviso n.º 7132/2024) e de novo a 16 de julho de 2026. Não o encontrámos no site da Câmara: procurámos nos regulamentos, na página do plano de prevenção de riscos, na página de transparência e no canal de denúncias.",
     ligacao: {
       nome: "Deliberações da reunião de 16/07/2026 (ponto 5)",
-      url: "https://mun-trofa.pt/upload_files/1/1/Munic%C3%ADpio/C%C3%A2mara%20Municipal/Reuni%C3%B5es%20de%20C%C3%A2mara/deliberacoes/2026/Delibera%C3%A7%C3%B5es%20Ata%2018_2026%2C%2030%20de%20Julho.pdf",
+      url: "https://mun-trofa.pt/upload_files/1/1/Munic%C3%ADpio/C%C3%A2mara%20Municipal/Reuni%C3%B5es%20de%20C%C3%A2mara/deliberacoes/2026/Delibera%C3%A7%C3%B5es%20Ata%2017_2026%2C%2016%20de%20Julho.pdf",
     },
   },
   {
