@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Artigos from "./Artigos";
 import { CIFRADO } from "./cifrado";
+import { CIFRADO as CIFRADO_2 } from "./cifrado-2";
+
+const CIFRADOS = [CIFRADO, CIFRADO_2];
 
 // Página escondida para o núcleo rever artigos de opinião antes de saírem (pedido do Ivo, 26/11/2026). Só existe na
 // pré-visualização (ramo rever-artigos): não vai para o site publicado, não está no menu nem no mapa do site, e o
@@ -17,7 +20,7 @@ export default function ReverArtigos() {
       <h1 className="font-display mt-2 text-4xl font-bold text-navy">Artigos de opinião para rever</h1>
       <p className="mt-3 text-lg text-ink/80">Os artigos antes de saírem. Lê e diz o que achas.</p>
       <div className="mt-8">
-        <Artigos cifrado={CIFRADO} />
+        <Artigos cifrados={CIFRADOS} />
       </div>
     </section>
   );

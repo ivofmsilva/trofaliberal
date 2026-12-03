@@ -5,7 +5,8 @@ import { useEffect, useState } from "react";
 // Mostra os artigos para rever. O texto está cifrado no site (cifrado.ts) e a chave vem no fim do link (#k=...),
 // que o navegador nunca envia ao servidor: sem o link certo, a página não mostra nada.
 // Cada artigo tem o texto original e, à parte, as sugestões de revisão (versão revista, o que muda e porquê, o que confirmar).
-type Bloco = { p: string } | { h: string } | { tabela: string[][] } | { fontes: [string, string][] };
+// Pode haver vários textos cifrados, cada um com a sua chave: o link só abre os artigos da chave que leva.
+type Bloco = { p: string } | { h: string } | { tabela: string[][] } | { fontes: [string, string][] } | { img: string; alt: string };
 type Sugestao = { original: string; proposta: string; porque: string };
 type Artigo = {
   tema: string;
@@ -14,13 +15,15 @@ type Artigo = {
   proposta?: { titulos?: string[]; blocos: Bloco[] };
   sugestoes?: Sugestao[];
   confirmar?: string[];
-  final?: { blocos: Bloco[]; confirmar?: string[] }; // a versão que o autor fechou; abre primeiro
+  final?: { blocos: Bloco[]; confirmar?: string[]; nome?: string }; // a versão que o autor fechou; abre primeiro
+  nomeOriginal?: string; // nome do separador do texto original, quando há versão final
 };
+type Cifrado = { iv: string; dados: string };
 type Vista = "final" | "original" | "sugestoes";
 
 const base64 = (s: string) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
 
-async function decifrar(cifrado: { iv: string; dados: string }, chave: string): Promise<Artigo[]> {
+async function decifrar(cifrado: Cifrado, chave: string): Promise<Artigo[]> {
   const k = await crypto.subtle.importKey("raw", base64(chave), "AES-GCM", false, ["decrypt"]);
   const texto = await crypto.subtle.decrypt({ name: "AES-GCM", iv: base64(cifrado.iv) }, k, base64(cifrado.dados));
   return JSON.parse(new TextDecoder().decode(texto));
@@ -58,6 +61,11 @@ function Blocos({ blocos }: { blocos: Bloco[] }) {
             <h3 key={j} className="font-display pt-3 text-2xl font-bold text-navy">
               {b.h}
             </h3>
+          );
+        if ("img" in b)
+          return (
+            // eslint-disable-next-line @next/next/no-img-element -- imagem dentro do texto cifrado (data:)
+            <img key={j} src={b.img} alt={b.alt} className="w-full max-w-sm rounded-2xl shadow-lg" />
           );
         if ("tabela" in b)
           return (
@@ -181,7 +189,7 @@ function Final({ f }: { f: NonNullable<Artigo["final"]> }) {
   );
 }
 
-export default function Artigos({ cifrado }: { cifrado: { iv: string; dados: string } }) {
+export default function Artigos({ cifrados }: { cifrados: Cifrado[] }) {
   const [artigos, setArtigos] = useState<Artigo[] | null>(null);
   const [erro, setErro] = useState(false);
   const [vista, setVista] = useState<Record<number, Vista>>({});
@@ -197,8 +205,13 @@ export default function Artigos({ cifrado }: { cifrado: { iv: string; dados: str
       setErro(true);
       return;
     }
-    decifrar(cifrado, chave).then(setArtigos, () => setErro(true));
-  }, [cifrado]);
+    const k = chave;
+    Promise.allSettled(cifrados.map((c) => decifrar(c, k))).then((r) => {
+      const ok = r.flatMap((x) => (x.status === "fulfilled" ? x.value : []));
+      if (ok.length) setArtigos(ok);
+      else setErro(true);
+    });
+  }, [cifrados]);
 
   if (erro)
     return <p className="text-lg text-ink/80">Este link não tem a chave dos artigos. Abre o link completo que te enviaram.</p>;
@@ -228,8 +241,8 @@ export default function Artigos({ cifrado }: { cifrado: { iv: string; dados: str
       {artigos.map((a, i) => {
         const temSugestoes = !!(a.proposta || a.sugestoes || a.confirmar);
         const separadores: [Vista, string][] = [
-          ...(a.final ? ([["final", "Versão final"]] as [Vista, string][]) : []),
-          ["original", a.final ? "Primeira versão" : "Texto original"],
+          ...(a.final ? ([["final", a.final.nome ?? "Versão final"]] as [Vista, string][]) : []),
+          ["original", a.final ? (a.nomeOriginal ?? "Primeira versão") : "Texto original"],
           ...(temSugestoes ? ([["sugestoes", "Sugestões"]] as [Vista, string][]) : []),
         ];
         const v = vista[i] ?? (a.final ? "final" : "original");
