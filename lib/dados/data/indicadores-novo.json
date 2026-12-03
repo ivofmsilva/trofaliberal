@@ -1,6 +1,6 @@
 {
- "juntado": "2026-12-03T10:17:19.737Z",
- "atualizado": "02/12/2026",
+ "juntado": "2026-12-03T12:13:18.012Z",
+ "atualizado": "03/12/2026",
  "indicadores": [
   {
    "slug": "populacao_residente",
@@ -9107,6 +9107,37 @@
       "Maia": 23235,
       "Vila do Conde": 13470
      }
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 4360,
+       "var": 11
+      },
+      {
+       "v": 206033,
+       "var": 3.2
+      },
+      {
+       "v": 88831,
+       "var": 5.7
+      },
+      {
+       "v": 1231373,
+       "var": 6
+      }
+     ],
+     "concelhos": {
+      "Fafe": 4224,
+      "Guimarães": 19915,
+      "Vila Nova de Famalicão": 14972,
+      "Vizela": 2008,
+      "Trofa": 4360,
+      "Santo Tirso": 4998,
+      "Maia": 24246,
+      "Vila do Conde": 14108
+     }
     }
    ]
   },
@@ -9358,6 +9389,38 @@
       "Santo Tirso": 498,
       "Maia": 435,
       "Vila do Conde": 582
+     },
+     "pesoGrupo": "população"
+    },
+    {
+     "periodo": "2025",
+     "valores": [
+      {
+       "v": 539,
+       "var": 2.1
+      },
+      {
+       "v": 489,
+       "var": 1
+      },
+      {
+       "v": 470,
+       "var": 2
+      },
+      {
+       "v": 497,
+       "var": 1.6
+      }
+     ],
+     "concelhos": {
+      "Fafe": 402,
+      "Guimarães": 454,
+      "Vila Nova de Famalicão": 430,
+      "Vizela": 460,
+      "Trofa": 539,
+      "Santo Tirso": 512,
+      "Maia": 439,
+      "Vila do Conde": 592
      },
      "pesoGrupo": "população"
     }
