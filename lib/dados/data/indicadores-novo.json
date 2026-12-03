@@ -1,5 +1,5 @@
 {
- "juntado": "2026-12-03T10:04:03.740Z",
+ "juntado": "2026-12-03T10:17:19.737Z",
  "atualizado": "02/12/2026",
  "indicadores": [
   {
@@ -45155,123 +45155,123 @@
      "periodo": "2008",
      "valores": [
       {
-       "v": 4,
+       "v": 4.04,
        "var": null
       },
       {
-       "v": 3.4,
+       "v": 3.36,
        "var": null
       },
       {
-       "v": 4.1,
+       "v": 4.05,
        "var": null
       },
       {
-       "v": 3.2,
+       "v": 3.21,
        "var": null
       }
      ],
      "concelhos": {
-      "Trofa": 4,
-      "Santo Tirso": 3.8,
-      "Maia": 4,
-      "Vila do Conde": 3.6,
-      "Vila Nova de Famalicão": 4.3,
-      "Guimarães": 4.4,
-      "Vizela": 4.6,
-      "Fafe": 3.3
+      "Trofa": 4.04,
+      "Santo Tirso": 3.81,
+      "Maia": 4.02,
+      "Vila do Conde": 3.63,
+      "Vila Nova de Famalicão": 4.34,
+      "Guimarães": 4.36,
+      "Vizela": 4.63,
+      "Fafe": 3.27
      }
     },
     {
      "periodo": "2009",
      "valores": [
       {
-       "v": 4,
-       "var": 0
+       "v": 3.97,
+       "var": -1.7
       },
       {
-       "v": 3.3,
-       "var": -2.9
+       "v": 3.34,
+       "var": -0.6
       },
       {
-       "v": 4,
-       "var": -2.4
+       "v": 3.97,
+       "var": -2
       },
       {
        "v": 3.2,
-       "var": 0
+       "var": -0.3
       }
      ],
      "concelhos": {
-      "Trofa": 4,
-      "Santo Tirso": 3.7,
-      "Maia": 4,
-      "Vila do Conde": 3.4,
+      "Trofa": 3.97,
+      "Santo Tirso": 3.69,
+      "Maia": 4.04,
+      "Vila do Conde": 3.45,
       "Vila Nova de Famalicão": 4.2,
-      "Guimarães": 4.3,
-      "Vizela": 4.5,
-      "Fafe": 3.2
+      "Guimarães": 4.29,
+      "Vizela": 4.49,
+      "Fafe": 3.23
      }
     },
     {
      "periodo": "2010",
      "valores": [
       {
-       "v": 4,
-       "var": 0
+       "v": 4.03,
+       "var": 1.5
       },
       {
-       "v": 3.4,
-       "var": 3
+       "v": 3.39,
+       "var": 1.5
       },
       {
-       "v": 4,
-       "var": 0
+       "v": 4.02,
+       "var": 1.3
       },
       {
-       "v": 3.3,
-       "var": 3.1
+       "v": 3.26,
+       "var": 1.9
       }
      ],
      "concelhos": {
-      "Trofa": 4,
-      "Santo Tirso": 3.6,
-      "Maia": 4.2,
-      "Vila do Conde": 3.3,
-      "Vila Nova de Famalicão": 4.2,
-      "Guimarães": 4.3,
-      "Vizela": 4.6,
-      "Fafe": 3.4
+      "Trofa": 4.03,
+      "Santo Tirso": 3.64,
+      "Maia": 4.21,
+      "Vila do Conde": 3.34,
+      "Vila Nova de Famalicão": 4.19,
+      "Guimarães": 4.31,
+      "Vizela": 4.55,
+      "Fafe": 3.39
      }
     },
     {
      "periodo": "2011",
      "valores": [
       {
-       "v": 4.1,
-       "var": 2.5
+       "v": 4.15,
+       "var": 3
       },
       {
-       "v": 3.4,
-       "var": 0
+       "v": 3.38,
+       "var": -0.3
       },
       {
-       "v": 4,
-       "var": 0
+       "v": 4.01,
+       "var": -0.2
       },
       {
-       "v": 3.3,
+       "v": 3.26,
        "var": 0
       }
      ],
      "concelhos": {
-      "Trofa": 4.1,
-      "Santo Tirso": 3.7,
+      "Trofa": 4.15,
+      "Santo Tirso": 3.72,
       "Maia": 4.2,
-      "Vila do Conde": 3.3,
-      "Vila Nova de Famalicão": 4.2,
-      "Guimarães": 4.3,
-      "Vizela": 4.5,
+      "Vila do Conde": 3.33,
+      "Vila Nova de Famalicão": 4.16,
+      "Guimarães": 4.31,
+      "Vizela": 4.53,
       "Fafe": 3.3
      }
     },
@@ -45280,246 +45280,246 @@
      "valores": [
       {
        "v": 4.1,
-       "var": 0
+       "var": -1.2
       },
       {
-       "v": 3.3,
-       "var": -2.9
+       "v": 3.32,
+       "var": -1.8
       },
       {
-       "v": 3.9,
-       "var": -2.5
+       "v": 3.94,
+       "var": -1.7
       },
       {
        "v": 3.2,
-       "var": -3
+       "var": -1.8
       }
      ],
      "concelhos": {
       "Trofa": 4.1,
       "Santo Tirso": 3.6,
-      "Maia": 4.2,
-      "Vila do Conde": 3.2,
-      "Vila Nova de Famalicão": 4.1,
-      "Guimarães": 4.2,
-      "Vizela": 4.5,
-      "Fafe": 3.3
+      "Maia": 4.16,
+      "Vila do Conde": 3.25,
+      "Vila Nova de Famalicão": 4.06,
+      "Guimarães": 4.19,
+      "Vizela": 4.47,
+      "Fafe": 3.33
      }
     },
     {
      "periodo": "2013",
      "valores": [
       {
-       "v": 4,
-       "var": -2.4
+       "v": 4.02,
+       "var": -2
       },
       {
-       "v": 3.3,
-       "var": 0
+       "v": 3.27,
+       "var": -1.5
       },
       {
        "v": 3.9,
-       "var": 0
+       "var": -1
       },
       {
-       "v": 3.1,
-       "var": -3.1
+       "v": 3.07,
+       "var": -4.1
       }
      ],
      "concelhos": {
-      "Trofa": 4,
-      "Santo Tirso": 3.6,
-      "Maia": 4,
-      "Vila do Conde": 3.2,
-      "Vila Nova de Famalicão": 4,
+      "Trofa": 4.02,
+      "Santo Tirso": 3.61,
+      "Maia": 4.03,
+      "Vila do Conde": 3.22,
+      "Vila Nova de Famalicão": 4.03,
       "Guimarães": 4.2,
-      "Vizela": 4.6,
-      "Fafe": 3.3
+      "Vizela": 4.63,
+      "Fafe": 3.33
      }
     },
     {
      "periodo": "2014",
      "valores": [
       {
-       "v": 4.1,
-       "var": 2.5
+       "v": 4.13,
+       "var": 2.7
       },
       {
-       "v": 3.3,
+       "v": 3.27,
        "var": 0
       },
       {
-       "v": 3.9,
-       "var": 0
+       "v": 3.94,
+       "var": 1
       },
       {
-       "v": 3.1,
-       "var": 0
+       "v": 3.06,
+       "var": -0.3
       }
      ],
      "concelhos": {
-      "Trofa": 4.1,
-      "Santo Tirso": 3.6,
-      "Maia": 4.1,
-      "Vila do Conde": 3.3,
-      "Vila Nova de Famalicão": 4.1,
-      "Guimarães": 4.2,
-      "Vizela": 4.7,
-      "Fafe": 3.2
+      "Trofa": 4.13,
+      "Santo Tirso": 3.61,
+      "Maia": 4.06,
+      "Vila do Conde": 3.26,
+      "Vila Nova de Famalicão": 4.11,
+      "Guimarães": 4.25,
+      "Vizela": 4.66,
+      "Fafe": 3.24
      }
     },
     {
      "periodo": "2015",
      "valores": [
       {
-       "v": 4.4,
-       "var": 7.3
+       "v": 4.36,
+       "var": 5.6
       },
       {
        "v": 3.3,
-       "var": 0
+       "var": 0.9
       },
       {
-       "v": 4,
-       "var": 2.6
+       "v": 3.99,
+       "var": 1.3
       },
       {
-       "v": 3.1,
-       "var": 0
+       "v": 3.08,
+       "var": 0.7
       }
      ],
      "concelhos": {
-      "Trofa": 4.4,
-      "Santo Tirso": 3.7,
-      "Maia": 4.1,
-      "Vila do Conde": 3.3,
-      "Vila Nova de Famalicão": 4.1,
-      "Guimarães": 4.4,
-      "Vizela": 4.5,
-      "Fafe": 3.3
+      "Trofa": 4.36,
+      "Santo Tirso": 3.69,
+      "Maia": 4.09,
+      "Vila do Conde": 3.29,
+      "Vila Nova de Famalicão": 4.11,
+      "Guimarães": 4.36,
+      "Vizela": 4.52,
+      "Fafe": 3.25
      }
     },
     {
      "periodo": "2016",
      "valores": [
       {
-       "v": 4.4,
+       "v": 4.36,
        "var": 0
       },
       {
-       "v": 3.3,
-       "var": 0
+       "v": 3.35,
+       "var": 1.5
       },
       {
        "v": 4,
-       "var": 0
+       "var": 0.3
       },
       {
        "v": 3.1,
-       "var": 0
+       "var": 0.6
       }
      ],
      "concelhos": {
-      "Trofa": 4.4,
-      "Santo Tirso": 3.7,
-      "Maia": 4.1,
-      "Vila do Conde": 3.3,
-      "Vila Nova de Famalicão": 4.1,
-      "Guimarães": 4.4,
-      "Vizela": 4.5,
-      "Fafe": 3.3
+      "Trofa": 4.36,
+      "Santo Tirso": 3.69,
+      "Maia": 4.07,
+      "Vila do Conde": 3.34,
+      "Vila Nova de Famalicão": 4.09,
+      "Guimarães": 4.37,
+      "Vizela": 4.55,
+      "Fafe": 3.26
      }
     },
     {
      "periodo": "2017",
      "valores": [
       {
-       "v": 4.4,
-       "var": 0
+       "v": 4.43,
+       "var": 1.6
       },
       {
-       "v": 3.4,
-       "var": 3
+       "v": 3.37,
+       "var": 0.6
       },
       {
-       "v": 4,
-       "var": 0
+       "v": 4.04,
+       "var": 1
       },
       {
-       "v": 3.1,
-       "var": 0
+       "v": 3.13,
+       "var": 1
       }
      ],
      "concelhos": {
-      "Trofa": 4.4,
-      "Santo Tirso": 3.7,
+      "Trofa": 4.43,
+      "Santo Tirso": 3.66,
       "Maia": 4.2,
-      "Vila do Conde": 3.3,
-      "Vila Nova de Famalicão": 4,
-      "Guimarães": 4.5,
+      "Vila do Conde": 3.31,
+      "Vila Nova de Famalicão": 4.04,
+      "Guimarães": 4.47,
       "Vizela": 4.5,
-      "Fafe": 3.3
+      "Fafe": 3.29
      }
     },
     {
      "periodo": "2018",
      "valores": [
       {
-       "v": 4.5,
+       "v": 4.53,
        "var": 2.3
       },
       {
-       "v": 3.4,
-       "var": 0
+       "v": 3.44,
+       "var": 2.1
       },
       {
        "v": 4.1,
-       "var": 2.5
+       "var": 1.5
       },
       {
-       "v": 3.2,
-       "var": 3.2
+       "v": 3.18,
+       "var": 1.6
       }
      ],
      "concelhos": {
-      "Trofa": 4.5,
-      "Santo Tirso": 3.8,
-      "Maia": 4.3,
-      "Vila do Conde": 3.3,
-      "Vila Nova de Famalicão": 4.2,
-      "Guimarães": 4.5,
-      "Vizela": 4.5,
-      "Fafe": 3.3
+      "Trofa": 4.53,
+      "Santo Tirso": 3.77,
+      "Maia": 4.26,
+      "Vila do Conde": 3.29,
+      "Vila Nova de Famalicão": 4.19,
+      "Guimarães": 4.48,
+      "Vizela": 4.49,
+      "Fafe": 3.32
      }
     },
     {
      "periodo": "2019",
      "valores": [
       {
-       "v": 4.6,
-       "var": 2.2
+       "v": 4.62,
+       "var": 2
       },
       {
-       "v": 3.4,
-       "var": 0
+       "v": 3.41,
+       "var": -0.9
       },
       {
-       "v": 4.1,
-       "var": 0
+       "v": 4.06,
+       "var": -1
       },
       {
-       "v": 3.2,
-       "var": 0
+       "v": 3.21,
+       "var": 0.9
       }
      ],
      "concelhos": {
-      "Trofa": 4.6,
+      "Trofa": 4.62,
       "Santo Tirso": 3.7,
-      "Maia": 4.3,
-      "Vila do Conde": 3.3,
-      "Vila Nova de Famalicão": 4.1,
-      "Guimarães": 4.4,
-      "Vizela": 4.3,
+      "Maia": 4.28,
+      "Vila do Conde": 3.27,
+      "Vila Nova de Famalicão": 4.09,
+      "Guimarães": 4.43,
+      "Vizela": 4.27,
       "Fafe": 3.3
      }
     },
@@ -45527,155 +45527,155 @@
      "periodo": "2020",
      "valores": [
       {
-       "v": 4.7,
-       "var": 2.2
+       "v": 4.71,
+       "var": 1.9
       },
       {
-       "v": 3.3,
-       "var": -2.9
+       "v": 3.33,
+       "var": -2.3
       },
       {
-       "v": 4,
-       "var": -2.4
+       "v": 3.97,
+       "var": -2.2
       },
       {
-       "v": 3.2,
-       "var": 0
+       "v": 3.18,
+       "var": -0.9
       }
      ],
      "concelhos": {
-      "Trofa": 4.7,
-      "Santo Tirso": 3.6,
-      "Maia": 4.2,
+      "Trofa": 4.71,
+      "Santo Tirso": 3.64,
+      "Maia": 4.15,
       "Vila do Conde": 3.2,
-      "Vila Nova de Famalicão": 4,
-      "Guimarães": 4.3,
-      "Vizela": 4.1,
-      "Fafe": 3.2
+      "Vila Nova de Famalicão": 4.01,
+      "Guimarães": 4.33,
+      "Vizela": 4.07,
+      "Fafe": 3.24
      }
     },
     {
      "periodo": "2021",
      "valores": [
       {
-       "v": 4.8,
+       "v": 4.81,
        "var": 2.1
       },
       {
-       "v": 3.3,
-       "var": 0
+       "v": 3.35,
+       "var": 0.6
       },
       {
-       "v": 3.9,
-       "var": -2.5
+       "v": 3.93,
+       "var": -1
       },
       {
-       "v": 3.2,
-       "var": 0
+       "v": 3.16,
+       "var": -0.6
       }
      ],
      "concelhos": {
-      "Trofa": 4.8,
-      "Santo Tirso": 3.7,
-      "Maia": 4.1,
-      "Vila do Conde": 3.3,
-      "Vila Nova de Famalicão": 4,
-      "Guimarães": 4.2,
-      "Vizela": 4,
-      "Fafe": 3.2
+      "Trofa": 4.81,
+      "Santo Tirso": 3.71,
+      "Maia": 4.06,
+      "Vila do Conde": 3.26,
+      "Vila Nova de Famalicão": 3.96,
+      "Guimarães": 4.21,
+      "Vizela": 4.03,
+      "Fafe": 3.22
      }
     },
     {
      "periodo": "2022",
      "valores": [
       {
-       "v": 4.8,
+       "v": 4.81,
        "var": 0
       },
       {
-       "v": 3.3,
-       "var": 0
+       "v": 3.29,
+       "var": -1.8
       },
       {
-       "v": 3.9,
-       "var": 0
+       "v": 3.89,
+       "var": -1
       },
       {
-       "v": 3.1,
-       "var": -3.1
+       "v": 3.12,
+       "var": -1.3
       }
      ],
      "concelhos": {
-      "Trofa": 4.8,
-      "Santo Tirso": 3.6,
+      "Trofa": 4.81,
+      "Santo Tirso": 3.61,
       "Maia": 4,
-      "Vila do Conde": 3.2,
-      "Vila Nova de Famalicão": 3.9,
-      "Guimarães": 4.2,
-      "Vizela": 4,
-      "Fafe": 3.2
+      "Vila do Conde": 3.22,
+      "Vila Nova de Famalicão": 3.92,
+      "Guimarães": 4.19,
+      "Vizela": 4.01,
+      "Fafe": 3.16
      }
     },
     {
      "periodo": "2023",
      "valores": [
       {
-       "v": 4.8,
-       "var": 0
+       "v": 4.79,
+       "var": -0.4
       },
       {
-       "v": 3.3,
-       "var": 0
+       "v": 3.31,
+       "var": 0.6
       },
       {
-       "v": 3.9,
-       "var": 0
+       "v": 3.85,
+       "var": -1
       },
       {
-       "v": 3.1,
-       "var": 0
+       "v": 3.14,
+       "var": 0.6
       }
      ],
      "concelhos": {
-      "Trofa": 4.8,
-      "Santo Tirso": 3.6,
-      "Maia": 4,
-      "Vila do Conde": 3.2,
+      "Trofa": 4.79,
+      "Santo Tirso": 3.62,
+      "Maia": 4.01,
+      "Vila do Conde": 3.18,
       "Vila Nova de Famalicão": 3.9,
-      "Guimarães": 4.1,
-      "Vizela": 3.9,
-      "Fafe": 3.2
+      "Guimarães": 4.09,
+      "Vizela": 3.89,
+      "Fafe": 3.16
      }
     },
     {
      "periodo": "2024",
      "valores": [
       {
-       "v": 4.8,
-       "var": 0
+       "v": 4.75,
+       "var": -0.8
       },
       {
-       "v": 3.3,
-       "var": 0
+       "v": 3.28,
+       "var": -0.9
       },
       {
-       "v": 3.9,
-       "var": 0
+       "v": 3.88,
+       "var": 0.8
       },
       {
-       "v": 3.1,
+       "v": 3.14,
        "var": 0
       }
      ],
      "concelhos": {
-      "Trofa": 4.8,
-      "Santo Tirso": 3.7,
-      "Maia": 4.3,
-      "Vila do Conde": 3.2,
-      "Vila Nova de Famalicão": 3.8,
-      "Guimarães": 3.9,
-      "Vizela": 3.7,
-      "Fafe": 3.1
+      "Trofa": 4.75,
+      "Santo Tirso": 3.69,
+      "Maia": 4.29,
+      "Vila do Conde": 3.22,
+      "Vila Nova de Famalicão": 3.84,
+      "Guimarães": 3.94,
+      "Vizela": 3.73,
+      "Fafe": 3.12
      }
     }
    ]
