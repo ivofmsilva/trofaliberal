@@ -55,8 +55,8 @@ export const marcos: Marco[] = [
     texto:
       "Listas à Câmara e à Assembleia Municipal da Trofa e às juntas de freguesia de Bougado e Alvarelhos. A IL trouxe uma nova forma de fazer política às eleições.",
     foto: {
-      src: "/images/geral/sobre-acao-camisolas.jpg",
-      alt: "Liberais trofenses de t-shirt azul numa ação da campanha autárquica",
+      src: "/images/geral/campanha-2025-rua.webp",
+      alt: "Diamantino Costa, candidato à Câmara, e Ivo Silva com liberais trofenses e bandeiras da Iniciativa Liberal na rua, na campanha das autárquicas de 2025",
     },
   },
   {

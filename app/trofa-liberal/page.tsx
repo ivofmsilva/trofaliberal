@@ -75,6 +75,19 @@ export default function Sobre() {
           <h2 className="font-display text-3xl font-bold text-navy md:text-4xl">
             Somos um Grupo de Cidadãos com Iniciativa!
           </h2>
+          {/* Foto da rua na campanha de 2025 (pedido do Ivo, 3/12/2026: mostra que somos muitos). Recortada da 4.ª imagem
+              da publicação do 4.º aniversário no Instagram (DaBM8mWiAwO). Também é a foto do marco de 2025. */}
+          <figure className="mt-8">
+            <Image
+              src="/images/geral/campanha-2025-rua.webp"
+              alt="Diamantino Costa, candidato à Câmara, e Ivo Silva com liberais trofenses e bandeiras da Iniciativa Liberal na rua, na campanha das autárquicas de 2025"
+              width={1322}
+              height={524}
+              sizes="(min-width: 1280px) 592px, (min-width: 768px) 46vw, 100vw"
+              className="w-full rounded-2xl shadow-lg"
+            />
+            <figcaption className="mt-2 text-sm text-ink/70">Na rua, na campanha das autárquicas de 2025.</figcaption>
+          </figure>
         </div>
         <div className="space-y-5 text-lg text-ink/85">
           <p>
