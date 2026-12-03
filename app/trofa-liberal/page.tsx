@@ -76,7 +76,7 @@ export default function Sobre() {
             Somos um Grupo de Cidadãos com Iniciativa!
           </h2>
           {/* Foto da rua na campanha de 2025 (pedido do Ivo, 3/12/2026: mostra que somos muitos). Recortada da 4.ª imagem
-              da publicação do 4.º aniversário no Instagram (DaBM8mWiAwO). Também é a foto do marco de 2025. */}
+              da publicação do 4.º aniversário no Instagram (DaBM8mWiAwO). O marco de 2025 fica com a sua foto (decisão do Ivo). */}
           <figure className="mt-8">
             <Image
               src="/images/geral/campanha-2025-rua.webp"
