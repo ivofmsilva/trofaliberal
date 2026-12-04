@@ -214,7 +214,7 @@ export const itens: Record<Categoria, Item[]> = {
         {
           paragrafos: [
             "Na passada sexta-feira, dia 27 de novembro, assisti à Assembleia Municipal da Trofa, onde foi aprovado, por unanimidade, o orçamento municipal para 2027.",
-            "Antes de mais, quero reconhecer o excelente trabalho que o atual executivo municipal tem vindo a desenvolver. Mas reconhecer o mérito de quem governa não significa abdicar do espírito crítico.",
+            "Antes de mais, quero reconhecer o bom trabalho que o atual executivo municipal tem vindo a desenvolver. Mas reconhecer o mérito de quem governa não significa abdicar do espírito crítico.",
             "O que me surpreendeu naquela Assembleia Municipal não foi a aprovação do orçamento por unanimidade. Foi o silêncio que a antecedeu. Nenhuma questão, nenhuma observação, nenhuma proposta alternativa por parte das forças políticas representadas na Assembleia Municipal.",
             "Mas vamos por partes.",
           ],
@@ -223,7 +223,7 @@ export const itens: Record<Categoria, Item[]> = {
           titulo: "PS-A — O original",
           paragrafos: [
             "O Partido Socialista integra o acordo de governação com o PSD e, como tal, é compreensível que não assuma uma postura de oposição.",
-            "Reconheço, inclusivamente, que a criação de um pelouro dedicado à dinamização do comércio local foi uma ideia muito boa. O trabalho desenvolvido por Amadeu Dias está ainda numa fase inicial, mas apresentará resultados promissores a confirmar-se o potencial.",
+            "Reconheço, inclusivamente, que a criação de um pelouro dedicado à dinamização do comércio local foi uma boa ideia. Reunir os comerciantes de todas as freguesias para discutir o comércio local foi uma iniciativa meritória, mas a verdade é que ao fim de um ano ainda não temos resultados palpáveis.",
             "Analisando o programa eleitoral socialista, é facilmente percetível que várias das suas propostas estão contempladas no orçamento municipal. Contudo, muitas outras parecem, para já, não ter tradução nas opções do executivo.",
             "Recordo-me da promessa de criação de uma rede de creches municipais, do cheque-bebé de 500 euros, do reforço de 20 polícias municipais, dos licenciamentos em 90 dias, do cheque-dentista municipal e da criação de um SASU/urgência até às 23 horas.",
             "Quais destas propostas foram integradas no acordo de governação? Quais ficaram de fora? De quais abdicou o Partido Socialista e quais pretende ainda concretizar?",
@@ -232,7 +232,7 @@ export const itens: Record<Categoria, Item[]> = {
             "Referiu ainda que o PS não interfere na vida interna dos outros partidos e que, como tal, também não serão esses partidos a interferir na vida interna do PS.",
             "Permito-me discordar.",
             "Um acordo de governação municipal não é exclusivamente um assunto da vida interna dos partidos que o celebraram. É um entendimento político que condiciona as opções de governação de todo um concelho.",
-            "Não questiono a palavra dada entre Amadeu Dias e o presidente da Câmara Municipal. Questiono por que razão os trofenses não podem conhecer os compromissos assumidos entre ambos.",
+            "Não questiono a palavra dada entre Amadeu Dias e o presidente da Câmara Municipal. Questiono por que razão os trofenses não podem conhecer os compromissos assumidos entre ambos. Serão assim tão complexos que os trofenses possam não perceber, ou assim tão simples que exista vergonha de que sejam públicos?",
             "A transparência dos resultados não substitui a transparência dos compromissos.",
           ],
         },
@@ -241,7 +241,7 @@ export const itens: Record<Categoria, Item[]> = {
           paragrafos: [
             "Poderia chamar-lhe PSD-B, atendendo à sua origem, mas estragava a estética do título.",
             "O movimento apresentou-se aos trofenses como uma alternativa independente, com uma visão própria para o futuro do concelho.",
-            "Recordo-me das primeiras assembleias municipais e da sua postura contestatária, chegando um dos seus deputados municipais a acusar o executivo de abrir vagas para os seus «boys» e de uma outra intervenção bastante crítica de um dos seus deputados municipais relativamente à Carta Educativa Municipal, que considerou insuficiente e cuja apresentação entendeu ser tardia.",
+            "Recordo-me das primeiras assembleias municipais e da sua postura contestatária, chegando um dos seus deputados municipais a acusar o executivo de abrir vagas para os seus «boys» e de uma outra intervenção bastante crítica de um dos seus deputados municipais relativamente à Carta Educativa Municipal, que considerou insuficiente e com medidas desatualizadas.",
             "Essa postura interventiva contrasta com o silêncio a que assisti durante a discussão do orçamento municipal.",
             "Analisando o programa eleitoral do TDT, também consigo identificar várias propostas contempladas no orçamento municipal.",
             "Contudo, recordo-me de alguns compromissos bastante concretos: a redução do IMI para 0,30% até 2029, a aquisição de 150 habitações para arrendamento acessível, a criação de 200 novas vagas em creches, a duplicação do número de famílias beneficiárias de apoio ao arrendamento, a implementação da recolha de resíduos porta a porta no Coronado, a construção do Complexo Desportivo Bougadense, a criação de um Polo Universitário e o início das obras do Metro até à Trofa.",
@@ -260,14 +260,14 @@ export const itens: Record<Categoria, Item[]> = {
             "Estão estas medidas asseguradas? Foram negociadas com o executivo? Existem compromissos para a sua concretização ao longo do mandato?",
             "Gostaria de ter ouvido as respostas durante a discussão do orçamento municipal.",
             "Mais uma vez, não questiono o sentido de voto. Questiono a ausência de discussão e de esclarecimentos sobre os compromissos assumidos perante os eleitores.",
-            "Afinal, também os eleitores do Chega têm o direito de conhecer as razões que fundamentaram o sentido de voto dos seus representantes.",
+            "Afinal, também os eleitores do Chega e os restantes trofenses têm o direito de conhecer as razões que fundamentaram o sentido de voto dos seus representantes.",
           ],
         },
         {
           titulo: "PSD — A máquina de consensos",
           paragrafos: [
             "Tiro o chapéu ao presidente da Câmara Municipal, e digo-o sem qualquer sarcasmo.",
-            "Conheço-o há longos anos, sempre o respeitei enquanto pessoa e considero que, enquanto presidente da Câmara, está a desenvolver um trabalho excecional.",
+            "Conheço-o há longos anos, sempre o respeitei enquanto pessoa e considero que, enquanto presidente da Câmara, está a desenvolver um bom trabalho, apesar de vários pontos onde melhorar. Uma baixa de impostos fraca tendo em conta os aumentos de receitas recebidas e a leviandade com que aceitou a decisão da Metro do Porto com a solução metrobus são alguns dos exemplos.",
             "Mas conseguir reunir o consenso de forças políticas com origens, ideologias e programas eleitorais tão distintos é, seguramente, um feito digno de reconhecimento.",
             "Há pouco mais de um ano, o PS, o TDT e o Chega apresentaram aos trofenses projetos políticos distintos daquele que era defendido pelo PSD.",
             "Hoje, perante o documento que define as prioridades políticas e financeiras do município para o próximo ano, nenhuma destas forças políticas apresentou publicamente uma proposta de melhoria durante a discussão do orçamento.",
