@@ -4,12 +4,16 @@ import { preencher, valoresDe, type Comemoracao, type Img } from "@/lib/comemora
 import { dataProxima } from "@/lib/datasAnuais";
 import type { Festa } from "@/lib/festas";
 import type { Aviso } from "@/lib/avisos";
+import { fotosDatas as F } from "@/lib/fotosDatas";
+import type { Item } from "@/lib/imprensa";
 import type { MomentoComBanner } from "@/lib/historiaIL";
 
 // Banners das datas que celebramos e das festas das freguesias: só entram no carrossel da página inicial à volta
 // do dia (app/page.tsx e lib/datasAnuais.ts). Mesmo desenho do banner do 25 de Novembro.
 
-function Banner({ href, etiqueta, titulo, frase, imagem, botao }: { href: string; etiqueta: string; titulo: string; frase: string; imagem: Img; botao: string }) {
+// `inteira`: a imagem aparece toda (cartazes ao alto, como as imagens dos artigos), sobre ela própria desfocada.
+// `tituloLongo`: letra do título um pouco mais pequena.
+function Banner({ href, etiqueta, titulo, frase, imagem, botao, inteira, tituloLongo }: { href: string; etiqueta: string; titulo: string; frase: string; imagem: Img; botao: string; inteira?: boolean; tituloLongo?: boolean }) {
   return (
     <section className="mx-auto max-w-7xl px-4 sm:px-6">
       <Link
@@ -21,13 +25,20 @@ function Banner({ href, etiqueta, titulo, frase, imagem, botao }: { href: string
           <span className="-skew-x-12 bg-pink px-6 py-1.5">
             <span className="block skew-x-12 text-lg font-black uppercase italic tracking-[0.2em] text-sun">{etiqueta}</span>
           </span>
-          <p className="font-display text-4xl font-black leading-[0.95] tracking-tight sm:text-5xl lg:text-6xl">{titulo}</p>
+          <p className={`font-display font-black leading-[0.95] tracking-tight ${tituloLongo ? "text-4xl sm:text-5xl" : "text-4xl sm:text-5xl lg:text-6xl"}`}>{titulo}</p>
           <p className="max-w-md text-lg font-bold leading-snug sm:text-xl md:text-2xl">{frase}</p>
           <span className="mt-auto rounded-full bg-sun px-6 py-3 font-bold text-navy transition group-hover:bg-white">{botao} →</span>
         </div>
-        <div className="relative order-first aspect-[5/3] bg-[#cfe0f3] md:order-none md:aspect-auto md:min-h-80">
-          <Image src={imagem.src} alt={imagem.alt} fill sizes="(min-width: 768px) 700px, 100vw" className="object-cover" />
-        </div>
+        {inteira ? (
+          <div className="relative order-first aspect-[4/3] overflow-hidden bg-[#0070cb] md:order-none md:aspect-auto md:min-h-96">
+            <Image src={imagem.src} alt="" aria-hidden fill sizes="(min-width: 768px) 700px, 100vw" className="scale-110 object-cover opacity-60 blur-2xl" />
+            <Image src={imagem.src} alt={imagem.alt} fill sizes="(min-width: 768px) 420px, 80vw" className="object-contain p-4 drop-shadow-2xl transition duration-500 group-hover:scale-[1.03] md:p-6" />
+          </div>
+        ) : (
+          <div className="relative order-first aspect-[5/3] bg-[#cfe0f3] md:order-none md:aspect-auto md:min-h-80">
+            <Image src={imagem.src} alt={imagem.alt} fill sizes="(min-width: 768px) 700px, 100vw" className="object-cover" />
+          </div>
+        )}
       </Link>
     </section>
   );
@@ -76,4 +87,21 @@ export function BannerFesta({ f, imagem, agora }: { f: Festa; imagem: Img; agora
 // Avisos de um dia só (lib/avisos.ts), com link para fora.
 export function BannerAviso({ a }: { a: Aviso }) {
   return <Banner href={a.href} etiqueta={a.etiqueta} titulo={a.titulo} frase={a.frase} imagem={a.imagem} botao={a.botao} />;
+}
+
+// Artigo de opinião novo (lib/imprensa.ts, artigosNovos): no dia em que sai e no dia seguinte, com a imagem do artigo.
+export function BannerArtigo({ a }: { a: Item }) {
+  const capa = a.imagens?.[0];
+  return (
+    <Banner
+      href={a.href}
+      etiqueta="Novo artigo"
+      titulo={a.titulo}
+      frase={a.autor ? `Opinião de ${a.autor}.` : "Artigo de opinião."}
+      imagem={capa ?? F["trofa-vista"]}
+      botao="Ler o artigo"
+      inteira={!!capa}
+      tituloLongo={a.titulo.length > 24}
+    />
+  );
 }

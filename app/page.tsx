@@ -14,12 +14,13 @@ import BannerMetro from "@/components/BannerMetro";
 import BannerNatal from "@/components/BannerNatal";
 import InstagramImage from "@/components/InstagramImage";
 import PedirConvite from "@/components/PedirConvite";
-import { BannerAviso, BannerComemoracao, BannerFesta, BannerMomento } from "@/components/BannerComemoracao";
+import { BannerArtigo, BannerAviso, BannerComemoracao, BannerFesta, BannerMomento } from "@/components/BannerComemoracao";
 import { avisosDeHoje } from "@/lib/avisos";
 import { comemoracoes } from "@/lib/comemoracoes";
 import { ativasPorOrdem, diaDoConcelho, vinteCincoNovembro } from "@/lib/datasAnuais";
 import { festas, fotoDasFestas } from "@/lib/festas";
 import { comBanner } from "@/lib/historiaIL";
+import { artigosNovos } from "@/lib/imprensa";
 import { links } from "@/lib/site";
 import { ultimasPublicacoes } from "@/lib/publicacoes";
 
@@ -79,6 +80,8 @@ export default function Home() {
   ]);
   // Avisos de um dia só (lib/avisos.ts), antes de tudo.
   const avisos = avisosDeHoje();
+  // Artigos de opinião novos (lib/imprensa.ts): no dia em que saem e no seguinte, logo a seguir aos avisos.
+  const novos = artigosNovos();
   return (
     <>
       <section className="relative overflow-hidden bg-gradient-to-br from-[#0088dc] via-[#0070cb] to-[#0056ae] text-white">
@@ -135,6 +138,7 @@ export default function Home() {
         <CarrosselBanners
           titulos={[
             ...avisos.map((a) => a.titulo),
+            ...novos.map((a) => `Novo artigo: ${a.titulo}`),
             ...datas.map((d) => d.titulo),
             "Metro para a Trofa",
             "Trofa no topo da Educação",
@@ -147,6 +151,7 @@ export default function Home() {
         >
           {[
             ...avisos.map((a) => <BannerAviso key={a.id} a={a} />),
+            ...novos.map((a) => <BannerArtigo key={a.href} a={a} />),
             ...datas.map((d) => d.banner),
             <BannerMetro key="metro" />,
             <BannerEducacao key="educacao" />,

@@ -1,3 +1,5 @@
+import { hojeEmLisboa } from "@/lib/datasAnuais";
+
 export type Categoria = "noticias" | "artigos" | "comunicados";
 
 export type Bloco = { titulo?: string; paragrafos: string[] };
@@ -890,4 +892,17 @@ export function formatarData(iso?: string): string | null {
     year: "numeric",
     timeZone: "UTC",
   }).format(new Date(iso));
+}
+
+// Artigos de opinião novos: banner na página inicial no dia em que saem e no dia seguinte (data de Lisboa; pedido do
+// Ivo, 04/12/2026). A página inicial volta a ser gerada de hora a hora, por isso o banner entra e sai sozinho.
+export function artigosNovos(agora?: Date): Item[] {
+  const h = hojeEmLisboa(agora);
+  const hoje = Date.UTC(h.ano, h.mes - 1, h.dia);
+  return ordenados("artigos").filter((a) => {
+    if (!a.data) return false;
+    const [ano, mes, dia] = a.data.split("-").map(Number);
+    const dias = Math.round((hoje - Date.UTC(ano, mes - 1, dia)) / 86_400_000);
+    return dias === 0 || dias === 1;
+  });
 }
