@@ -1,3 +1,5 @@
+import { hojeEmLisboa } from "@/lib/datasAnuais";
+
 export type Evento = {
   titulo: string;
   data: string; // texto livre, ex.: "17 de dezembro, 16h"
@@ -11,6 +13,8 @@ export type Evento = {
   imagem?: string;
   // Opcional: uma ação dentro do site (ex.: reservar → contactos).
   acao?: { texto: string; href: string };
+  // Opcional: só aparece a partir deste dia (AAAA-MM-DD, hora de Lisboa), ex.: o seguinte depois de um evento acabar.
+  desde?: string;
 };
 
 // COMO ADICIONAR UM EVENTO: acrescenta um bloco igual ao exemplo abaixo (entre as
@@ -41,12 +45,21 @@ export const proximos: Evento[] = [
     data: "Dezembro · data a anunciar",
     texto: "Pão de ló e vinho do Porto para celebrar o Natal com o núcleo. Não falha desde 2021.",
   },
+  {
+    // Pedido do Ivo (05/12/2026): entra quando o Jantar de Natal sai, à meia-noite.
+    titulo: "Fino Liberal",
+    data: "Janeiro · data a anunciar",
+    texto: "Um encontro informal para falar de política com descontração.",
+    desde: "2026-12-06",
+  },
 ];
 
-// Os próximos que ainda não passaram (um evento com "inicio" sai sozinho no dia seguinte).
-export function agendados(): Evento[] {
-  const agora = Date.now();
-  return proximos.filter((e) => !e.inicio || new Date(e.inicio).getTime() + 24 * 3600 * 1000 > agora);
+// Os próximos que ainda não passaram: um evento com "inicio" sai sozinho à meia-noite (hora de Lisboa) do dia em que
+// acontece; um evento com "desde" só aparece a partir desse dia. As páginas voltam a ser geradas de hora a hora.
+const diaIso = (d: { ano: number; mes: number; dia: number }) => `${d.ano}-${String(d.mes).padStart(2, "0")}-${String(d.dia).padStart(2, "0")}`;
+export function agendados(agora?: Date): Evento[] {
+  const hoje = diaIso(hojeEmLisboa(agora));
+  return proximos.filter((e) => (!e.inicio || diaIso(hojeEmLisboa(new Date(e.inicio))) >= hoje) && (!e.desde || e.desde <= hoje));
 }
 
 export const outros = [

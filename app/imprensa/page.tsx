@@ -11,6 +11,9 @@ import { agendados, outros } from "@/lib/eventos";
 import { categorias, ordenados, type Categoria } from "@/lib/imprensa";
 import { links } from "@/lib/site";
 
+// A agenda (lib/eventos.ts) muda sozinha com o dia: a página volta a ser gerada de hora a hora.
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: "Imprensa e Eventos — Iniciativa Liberal Trofa",
   description: "Eventos, notícias, comunicados e artigos de opinião da Iniciativa Liberal Trofa, e o que a imprensa escreve sobre o núcleo.",
