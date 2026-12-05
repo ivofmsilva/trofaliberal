@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FOTOS_AUTORES, autoresDe, ordenados } from "@/lib/imprensa";
 
-// Banner fixo dos artigos de opinião, o último do carrossel da página inicial (pedido do Ivo, 05/12/2026): leva à
+// Banner fixo dos artigos de opinião, no carrossel da página inicial logo antes do Metro (pedido do Ivo, 05/12/2026): leva à
 // lista dos artigos, com as caras de quem escreve e o título do mais recente. Mesmo desenho do banner do coordenador.
 export default function BannerArtigos() {
   const artigos = ordenados("artigos");

@@ -4,7 +4,6 @@ import Link from "next/link";
 import Banner25Novembro from "@/components/Banner25Novembro";
 import BannerArtigos from "@/components/BannerArtigos";
 import BannerConcelho from "@/components/BannerConcelho";
-import BannerCoordenador from "@/components/BannerCoordenador";
 import BannerDados from "@/components/BannerDados";
 import BannerEducacao from "@/components/BannerEducacao";
 import AgendaInicio from "@/components/AgendaInicio";
@@ -141,28 +140,26 @@ export default function Home() {
             ...avisos.map((a) => a.titulo),
             ...datas.map((d) => d.titulo),
             ...novos.map((a) => `Novo artigo: ${a.titulo}`),
+            "Opiniões liberais",
             "Metro para a Trofa",
             "Trofa no topo da Educação",
             "Construir para o futuro",
-            "Novo coordenador",
             "Dados da Trofa",
             "Impostos na Trofa",
             "Packs de Natal",
-            "Opiniões liberais",
           ]}
         >
           {[
             ...avisos.map((a) => <BannerAviso key={a.id} a={a} />),
             ...datas.map((d) => d.banner),
             ...novos.map((a) => <BannerArtigo key={a.href} a={a} />),
+            <BannerArtigos key="artigos" />,
             <BannerMetro key="metro" />,
             <BannerEducacao key="educacao" />,
             <BannerHabitacao key="habitacao" />,
-            <BannerCoordenador key="coordenador" />,
             <BannerDados key="dados" />,
             <BannerImpostos key="impostos" />,
             <BannerNatal key="natal" />,
-            <BannerArtigos key="artigos" />,
           ]}
         </CarrosselBanners>
       </div>
