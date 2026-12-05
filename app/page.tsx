@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import Banner25Novembro from "@/components/Banner25Novembro";
+import BannerArtigos from "@/components/BannerArtigos";
 import BannerConcelho from "@/components/BannerConcelho";
 import BannerCoordenador from "@/components/BannerCoordenador";
 import BannerDados from "@/components/BannerDados";
@@ -147,6 +148,7 @@ export default function Home() {
             "Dados da Trofa",
             "Impostos na Trofa",
             "Packs de Natal",
+            "Opiniões liberais",
           ]}
         >
           {[
@@ -160,6 +162,7 @@ export default function Home() {
             <BannerDados key="dados" />,
             <BannerImpostos key="impostos" />,
             <BannerNatal key="natal" />,
+            <BannerArtigos key="artigos" />,
           ]}
         </CarrosselBanners>
       </div>
