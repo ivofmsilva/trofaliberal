@@ -933,3 +933,13 @@ export const FOTOS_AUTORES: Record<string, string> = {
 export function slugAutor(nome: string) {
   return nome.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
+
+// Autores de uma lista de artigos, do que tem mais artigos para o que tem menos (empate: nome).
+export function autoresDe(lista: Item[]) {
+  const n = new Map<string, number>();
+  for (const i of lista) {
+    const a = autorDe(i);
+    if (a) n.set(a, (n.get(a) ?? 0) + 1);
+  }
+  return [...n.entries()].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], "pt")).map(([nome, total]) => ({ nome, n: total, slug: slugAutor(nome) }));
+}

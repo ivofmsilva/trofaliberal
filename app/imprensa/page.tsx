@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Suspense } from "react";
+import AutoresArtigos from "@/components/AutoresArtigos";
 import CartaoEvento from "@/components/CartaoEvento";
 import { DadosEventos } from "@/components/DadosEstruturados";
 import ItemCard from "@/components/ItemCard";
@@ -58,6 +59,7 @@ function PainelImprensa({ cat, primeiro = true }: { cat: Categoria; primeiro?: b
       >
         {c.verTodos} ({todos.length})
       </Link>
+      {cat === "artigos" && <AutoresArtigos />}
       {c.nota && <p className="mt-6 max-w-3xl text-sm text-ink/70">{c.nota}</p>}
     </div>
   );

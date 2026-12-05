@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import ItemCard from "@/components/ItemCard";
-import { FOTOS_AUTORES, TEMAS, autorDe, slugAutor, type Item, type Tema } from "@/lib/imprensa";
+import { FOTOS_AUTORES, TEMAS, autorDe, autoresDe, slugAutor, type Item, type Tema } from "@/lib/imprensa";
 
 // Lista dos artigos de opinião com botões discretos por tema e, por baixo, as caras dos autores. O tema e o autor
 // escolhidos vão no endereço (/imprensa/artigos?tema=impostos&autor=diamantino-costa) para se poder partilhar a
@@ -14,13 +14,7 @@ export default function FiltroTemas({ lista }: { lista: Item[] }) {
   const inicial = params.get("tema") as Tema | null;
   const [tema, setTema] = useState<Tema | null>(inicial && inicial in TEMAS ? inicial : null);
 
-  // Autores por número de artigos (empate: nome).
-  const porAutor = new Map<string, number>();
-  for (const i of lista) {
-    const a = autorDe(i);
-    if (a) porAutor.set(a, (porAutor.get(a) ?? 0) + 1);
-  }
-  const autores = [...porAutor.entries()].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], "pt")).map(([nome, n]) => ({ nome, n, slug: slugAutor(nome) }));
+  const autores = autoresDe(lista);
   const autorInicial = params.get("autor");
   const [autor, setAutor] = useState<string | null>(autores.find((a) => a.slug === autorInicial)?.nome ?? null);
 
