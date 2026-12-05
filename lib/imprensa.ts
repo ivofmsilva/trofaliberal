@@ -914,3 +914,22 @@ export function artigosNovos(agora?: Date): Item[] {
     return dias === 0 || dias === 1;
   });
 }
+
+// Autores dos artigos de opinião (filtro com as caras em /imprensa/artigos). O autor é o campo `autor` ou, nos
+// artigos de fora, a primeira parte da fonte ("Diamantino Costa · O Notícias da Trofa" → "Diamantino Costa").
+export function autorDe(i: Item): string | undefined {
+  return i.autor ?? i.fonte?.split(" · ")[0];
+}
+
+// Caras dos autores: redondas, fundo azul #009de0 (como as da equipa). Quem escrever pela primeira vez entra no
+// filtro sozinho; juntar aqui a foto dele (sem foto aparecem as iniciais).
+export const FOTOS_AUTORES: Record<string, string> = {
+  "Diamantino Costa": "/images/autores/diamantino-costa.webp",
+  "Bruno Magalhães": "/images/equipa/bruno-magalhaes.png",
+  "Ivo Silva": "/images/equipa/ivo-silva.png",
+};
+
+// "Bruno Magalhães" → "bruno-magalhaes" (vai no endereço: /imprensa/artigos?autor=bruno-magalhaes).
+export function slugAutor(nome: string) {
+  return nome.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
