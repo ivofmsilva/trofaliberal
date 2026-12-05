@@ -80,7 +80,7 @@ export default function Home() {
   ]);
   // Avisos de um dia só (lib/avisos.ts), antes de tudo.
   const avisos = avisosDeHoje();
-  // Artigos de opinião novos (lib/imprensa.ts): no dia em que saem e no seguinte, logo a seguir aos avisos.
+  // Artigos de opinião novos (lib/imprensa.ts): no dia em que saem e no seguinte, sempre depois das datas (regra do Ivo, 05/12/2026).
   const novos = artigosNovos();
   return (
     <>
@@ -138,8 +138,8 @@ export default function Home() {
         <CarrosselBanners
           titulos={[
             ...avisos.map((a) => a.titulo),
-            ...novos.map((a) => `Novo artigo: ${a.titulo}`),
             ...datas.map((d) => d.titulo),
+            ...novos.map((a) => `Novo artigo: ${a.titulo}`),
             "Metro para a Trofa",
             "Trofa no topo da Educação",
             "Construir para o futuro",
@@ -151,8 +151,8 @@ export default function Home() {
         >
           {[
             ...avisos.map((a) => <BannerAviso key={a.id} a={a} />),
-            ...novos.map((a) => <BannerArtigo key={a.href} a={a} />),
             ...datas.map((d) => d.banner),
+            ...novos.map((a) => <BannerArtigo key={a.href} a={a} />),
             <BannerMetro key="metro" />,
             <BannerEducacao key="educacao" />,
             <BannerHabitacao key="habitacao" />,

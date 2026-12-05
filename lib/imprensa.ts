@@ -318,6 +318,13 @@ export const itens: Record<Categoria, Item[]> = {
       ],
     },
     {
+      titulo: "Como acreditar num Estado que não cumpre a sua palavra?",
+      temas: ["impostos", "habitacao"],
+      fonte: "Diamantino Costa · O Notícias da Trofa",
+      data: "2026-12-04",
+      href: "https://www.onoticiasdatrofa.pt/como-acreditar-num-estado-que-nao-cumpre-a-sua-palavra/",
+    },
+    {
       titulo: "Habitação: as boas intenções não chegam",
       temas: ["habitacao"],
       fonte: "Diamantino Costa · O Notícias da Trofa",
@@ -895,12 +902,13 @@ export function formatarData(iso?: string): string | null {
 }
 
 // Artigos de opinião novos: banner na página inicial no dia em que saem e no dia seguinte (data de Lisboa; pedido do
-// Ivo, 04/12/2026). A página inicial volta a ser gerada de hora a hora, por isso o banner entra e sai sozinho.
+// Ivo, 04/12/2026). Só os que têm página própria no site: os do Diamantino n'O Notícias da Trofa não levam banner
+// (05/12/2026). A página inicial volta a ser gerada de hora a hora, por isso o banner entra e sai sozinho.
 export function artigosNovos(agora?: Date): Item[] {
   const h = hojeEmLisboa(agora);
   const hoje = Date.UTC(h.ano, h.mes - 1, h.dia);
   return ordenados("artigos").filter((a) => {
-    if (!a.data) return false;
+    if (!a.data || !a.slug) return false;
     const [ano, mes, dia] = a.data.split("-").map(Number);
     const dias = Math.round((hoje - Date.UTC(ano, mes - 1, dia)) / 86_400_000);
     return dias === 0 || dias === 1;
