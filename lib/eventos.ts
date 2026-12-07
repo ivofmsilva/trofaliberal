@@ -41,9 +41,12 @@ export const proximos: Evento[] = [
     imagem: "/images/eventos/jantar-natal-2026.webp",
   },
   {
-    titulo: "Porto Liberal",
-    data: "Dezembro · data a anunciar",
-    texto: "Pão de ló e vinho do Porto para celebrar o Natal com o núcleo. Não falha desde 2021.",
+    titulo: "Porto Liberal · 6.ª edição",
+    data: "23 de dezembro, quarta-feira, 18h30",
+    inicio: "2026-12-23T18:30:00+00:00",
+    local: "Parque Nossa Senhora das Dores, Trofa",
+    texto: "Um brinde de Natal com pão de ló e vinho do Porto, como fazemos desde 2021. Este ano, todos os núcleos que se queiram fazer representar são bem-vindos.",
+    imagem: "/images/eventos/porto-liberal-2026.webp",
   },
   {
     // Pedido do Ivo (05/12/2026): entra quando o Jantar de Natal sai, à meia-noite.

@@ -125,7 +125,7 @@ da comissão de festas ou da Junta.
 - Ano Novo sem resumo do ano (mostrava pouco).
 - A passagem a vila (16 mai 1984) não tem página própria: fica referida na da cidade (pedido do Ivo).
 - Novas datas pedidas pelo Ivo: Dia do Estudante (24 mar) e Dia Mundial do Ambiente (5 jun).
-- Porto Liberal: costuma ser a 22 ou 23 de dezembro; a data de 2026 ainda não está marcada.
+- Porto Liberal: costuma ser a 22 ou 23 de dezembro. Em 2026 (6.ª edição): 23 de dezembro, 18h30, Parque Nossa Senhora das Dores (anunciado a 07/12).
 
 ## Fontes
 
