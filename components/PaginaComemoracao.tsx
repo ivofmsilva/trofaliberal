@@ -7,7 +7,7 @@ import PartilharHistoria from "@/components/PartilharHistoria";
 import { preencher, valoresDe, type Bloco, type Comemoracao, type Img } from "@/lib/comemoracoes";
 import { marcos } from "@/lib/nucleo";
 
-// Página de uma data que celebramos (texto em lib/comemoracoes.ts). Igual para todas: título, foto, texto,
+// Página de uma data que lembramos (texto em lib/comemoracoes.ts). Igual para todas: título, foto, texto,
 // partilhar e o convite para entrar no núcleo. As fotos de fora levam o autor e a licença por baixo.
 
 function Credito({ img }: { img: Img }) {
@@ -151,7 +151,7 @@ export default function PaginaComemoracao({ c }: { c: Comemoracao }) {
           )}
           <p className={`${c.semConvite ? "" : "mt-6 "}text-sm ${temMarcos ? "text-ink/70" : "text-white/90"}`}>
             <Link href="/datas" className="font-bold underline hover:text-sun">
-              Outras datas que celebramos
+              Outras datas que lembramos
             </Link>
           </p>
         </div>

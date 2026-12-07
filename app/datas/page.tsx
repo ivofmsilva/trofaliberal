@@ -6,11 +6,11 @@ import { diaDoConcelho, MESES, proximaVez, vinteCincoNovembro, type DataAnual } 
 import { noCalendario } from "@/lib/historiaIL";
 import { festas } from "@/lib/festas";
 
-// Calendário das datas que celebramos, a começar em hoje (os próximos 12 meses).
+// Calendário das datas que lembramos, a começar em hoje (os próximos 12 meses).
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "Datas que celebramos — Iniciativa Liberal Trofa",
+  title: "Datas que lembramos — Iniciativa Liberal Trofa",
   description: "O calendário das datas que a IL Trofa assinala ao longo do ano: datas nacionais, da Trofa, do partido e as festas das freguesias.",
 };
 
@@ -37,7 +37,7 @@ export default function Datas() {
 
   return (
     <>
-      <PageHero eyebrow="Ao longo do ano" title="Datas que celebramos">
+      <PageHero eyebrow="Ao longo do ano" title="Datas que lembramos">
         <p>
           Às datas de sensibilização juntamos as datas nacionais, as da Trofa, as mais importantes do partido e as festas das
           freguesias, a começar no dia de hoje.

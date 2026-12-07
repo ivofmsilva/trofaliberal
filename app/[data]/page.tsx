@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import PaginaComemoracao from "@/components/PaginaComemoracao";
 import { comemoracaoDe, comPaginaPropria, preencher, valoresDe } from "@/lib/comemoracoes";
 
-// Uma página para cada data que celebramos (/restauracao-da-independencia, /natal...). Textos em lib/comemoracoes.ts.
+// Uma página para cada data que lembramos (/restauracao-da-independencia, /natal...). Textos em lib/comemoracoes.ts.
 // Só existem as datas da lista: qualquer outro endereço dá "página não encontrada".
 // Os anos e as datas mudam sozinhos: a página volta a ser gerada de hora a hora.
 export const dynamicParams = false;

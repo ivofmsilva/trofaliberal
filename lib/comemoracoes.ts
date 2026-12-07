@@ -1,4 +1,4 @@
-// Textos das datas que celebramos: uma página curta por data (/<slug>) e um banner na página inicial à volta do dia.
+// Textos das datas que lembramos: uma página curta por data (/<slug>) e um banner na página inicial à volta do dia.
 // O Dia do Concelho e o 25 de Novembro têm páginas próprias (app/dia-do-concelho, app/25-de-novembro).
 // As festas das freguesias estão em lib/festas.ts.
 //

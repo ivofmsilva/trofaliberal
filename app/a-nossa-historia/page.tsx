@@ -256,7 +256,7 @@ export default function ANossaHistoria() {
           </Link>
           <p className="mt-6 text-sm text-white/90">
             <Link href="/datas" className="font-bold underline hover:text-sun">
-              Outras datas que celebramos
+              Outras datas que lembramos
             </Link>
           </p>
         </div>

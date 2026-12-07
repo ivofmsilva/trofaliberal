@@ -84,9 +84,9 @@ na página `/a-nossa-historia`.
 | 3 dez | Dia Internacional das Pessoas com Deficiência | /pessoas-com-deficiencia | Acessibilidade |
 | 9 dez | Dia Internacional contra a Corrupção | /contra-a-corrupcao | Transparência, portal Dados da Trofa |
 
-## Possíveis posts (não celebramos)
+## Possíveis posts (não lembramos no site)
 
-A lista das datas que não celebramos mas que dão para um post está só no Word do calendário (Ambiente de Trabalho), não aqui: este repositório é público.
+A lista das datas que não lembramos no site mas que dão para um post está só no Word do calendário (Ambiente de Trabalho), não aqui: este repositório é público.
 
 ## Datas da Trofa
 

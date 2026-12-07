@@ -134,7 +134,7 @@ export default function Imprensa() {
 
         {/* Ligação discreta ao calendário das datas (o banner de cada uma só aparece à volta do dia). */}
         <p className="mt-12 text-sm text-ink/70">
-          <span className="font-bold text-navy">Datas que celebramos:</span>{" "}
+          <span className="font-bold text-navy">Datas que lembramos:</span>{" "}
           <Link href="/datas" className="font-bold text-cyan-dark hover:underline">
             vê o calendário do ano
           </Link>

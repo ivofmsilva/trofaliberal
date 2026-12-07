@@ -8,7 +8,7 @@ import { fotosDatas as F } from "@/lib/fotosDatas";
 import type { Item } from "@/lib/imprensa";
 import type { MomentoComBanner } from "@/lib/historiaIL";
 
-// Banners das datas que celebramos e das festas das freguesias: só entram no carrossel da página inicial à volta
+// Banners das datas que lembramos e das festas das freguesias: só entram no carrossel da página inicial à volta
 // do dia (app/page.tsx e lib/datasAnuais.ts). Mesmo desenho do banner do 25 de Novembro.
 
 // `inteira`: a imagem aparece toda (cartazes ao alto, como as imagens dos artigos), sobre ela própria desfocada.
