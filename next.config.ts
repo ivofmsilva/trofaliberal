@@ -12,6 +12,10 @@ const antigas: [string, string][] = [
   ["/dados/taxas", "/dados/financas#taxas"],
   ["/dados/votos", "/dados/camara#como-votam"],
   ["/dados/orgaos", "/dados/camara#composicao"],
+  // O S. João do Porto deixou de ser data que celebramos (pedido do Ivo, 07/12/2026): fica só como ideia para posts.
+  ["/sao-joao", "/datas"],
+  // O Magusto também passou a ideia para posts (pedido do Ivo, 07/12/2026); o Magusto Liberal continua nos encontros.
+  ["/magusto", "/imprensa?t=eventos"],
   // As datas do partido e do núcleo passaram para uma página só (26/11/2026).
   ["/aniversario-iniciativa-liberal", "/a-nossa-historia#fundacao"],
   ["/iniciativa-liberal-no-parlamento", "/a-nossa-historia#parlamento"],

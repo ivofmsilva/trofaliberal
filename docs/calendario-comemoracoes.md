@@ -56,6 +56,7 @@ na página `/a-nossa-historia`.
 | 24 fev | Invasão da Ucrânia (2022) | /ucrania | Do lado da Ucrânia e da liberdade |
 | 8 mar | Dia Internacional da Mulher | /dia-da-mulher | Carolina Beatriz Ângelo; Mariana Leitão |
 | 19 mar | Dia do Pai | /dia-do-pai | Creches, horários flexíveis, menos impostos |
+| 20 mar | Dia Internacional da Felicidade (ONU, desde 2013) — juntado a 07/12/2026 | /dia-da-felicidade | Portugal em 69.º de 147 no World Happiness Report 2026; "Ninguém é feliz por decreto. Mas a liberdade ajuda." Atualizar os números todos os anos (o relatório sai a 19 de março) |
 | 1.º domingo de maio | Dia da Mãe | /dia-da-mae | Par do Dia do Pai |
 | 17 mai | Dia contra a Homofobia, a Transfobia e a Bifobia | /dia-contra-a-homofobia | Liberdade para amar (escolhido em vez do 28 de junho) |
 | 31 mai | Dia Nacional das Coletividades | /dia-das-coletividades | Associações, ranchos, bandas, voluntários |
@@ -73,17 +74,19 @@ na página `/a-nossa-historia`.
 | 3 mai | Dia Mundial da Liberdade de Imprensa | /liberdade-de-imprensa | Lápis azul; jornais locais |
 | 18 mai | Dia Internacional dos Museus | /dia-dos-museus | Memória e cultura |
 | 1 jun | Dia Mundial da Criança | /dia-da-crianca | Creches para todos |
-| 23 jun | S. João do Porto | /sao-joao | A noite mais longa |
 | 26 jul | Dia dos Avós | /dia-dos-avos | Par do Dia do Idoso |
 | 12 ago | Dia Internacional da Juventude | /dia-da-juventude | Casa, emprego, Conselho Municipal da Juventude |
 | meados de setembro | Regresso às aulas | /regresso-as-aulas | Bom ano letivo |
 | 21 set | Dia Internacional da Paz | /dia-da-paz | Não há paz sem liberdade |
 | 22 set | Dia Europeu sem Carros | /dia-sem-carros | Metro até à Trofa |
 | setembro (muda todos os anos) | Jornadas Europeias do Património | /jornadas-do-patrimonio | Confirmar as datas de cada ano |
-| 11 nov | Magusto e S. Martinho | /magusto | Magusto Liberal |
 | 20 nov | Dia Internacional dos Direitos da Criança | /direitos-da-crianca | Convenção da ONU (1989) |
 | 3 dez | Dia Internacional das Pessoas com Deficiência | /pessoas-com-deficiencia | Acessibilidade |
 | 9 dez | Dia Internacional contra a Corrupção | /contra-a-corrupcao | Transparência, portal Dados da Trofa |
+
+## Possíveis posts (não celebramos)
+
+A lista das datas que não celebramos mas que dão para um post está só no Word do calendário (Ambiente de Trabalho), não aqui: este repositório é público.
 
 ## Datas da Trofa
 
