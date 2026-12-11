@@ -9,6 +9,11 @@ export default function BannerArtigos() {
   if (!artigos.length) return null;
   const autores = autoresDe(artigos);
   const recente = artigos[0];
+  // Até 3 autores numa linha; com 4 ou mais, grelha (4 numa linha no telemóvel, 2 × 2 no computador) com caras mais pequenas no telemóvel.
+  const muitos = autores.length >= 4;
+  const cara = muitos
+    ? "h-16 w-16 sm:h-24 sm:w-24 md:h-24 md:w-24 lg:h-32 lg:w-32 xl:h-36 xl:w-36"
+    : "h-20 w-20 sm:h-28 sm:w-28 md:h-24 md:w-24 lg:h-32 lg:w-32 xl:h-36 xl:w-36";
   const iniciais = (nome: string) => nome.split(" ").filter(Boolean).map((p) => p[0]).slice(0, 2).join("");
 
   return (
@@ -36,15 +41,15 @@ export default function BannerArtigos() {
         </div>
 
         <div className="relative order-first flex items-center justify-center bg-[#0a4fa0] px-4 py-6 md:order-none md:py-12">
-          <ul className="flex flex-wrap items-start justify-center gap-3 sm:gap-6 md:gap-4 lg:gap-6 xl:gap-8">
+          <ul className={muitos ? "grid grid-cols-4 items-start justify-items-center gap-x-3 gap-y-4 sm:gap-x-6 md:grid-cols-2 md:gap-x-8 md:gap-y-6 lg:gap-x-12" : "flex flex-wrap items-start justify-center gap-3 sm:gap-6 md:gap-4 lg:gap-6 xl:gap-8"}>
             {autores.map((a) => {
               const foto = FOTOS_AUTORES[a.nome];
               return (
-                <li key={a.slug} className="flex w-20 flex-col items-center gap-2 text-center sm:w-28 md:w-24 lg:w-32 xl:w-36">
+                <li key={a.slug} className={`flex flex-col items-center gap-2 text-center ${muitos ? "w-16 sm:w-24 md:w-24 lg:w-32 xl:w-36" : "w-20 sm:w-28 md:w-24 lg:w-32 xl:w-36"}`}>
                   {foto ? (
-                    <Image src={foto} alt={a.nome} width={160} height={160} sizes="(min-width: 1024px) 144px, (min-width: 640px) 112px, 80px" className="h-20 w-20 rounded-full ring-4 ring-white/40 sm:h-28 sm:w-28 md:h-24 md:w-24 lg:h-32 lg:w-32 xl:h-36 xl:w-36" />
+                    <Image src={foto} alt={a.nome} width={160} height={160} sizes="(min-width: 1024px) 144px, (min-width: 640px) 112px, 80px" className={`rounded-full ring-4 ring-white/40 ${cara}`} />
                   ) : (
-                    <span aria-hidden className="grid h-20 w-20 place-items-center rounded-full bg-[#009de0] text-3xl font-bold ring-4 ring-white/40 sm:h-28 sm:w-28 md:h-24 md:w-24 lg:h-32 lg:w-32 xl:h-36 xl:w-36">
+                    <span aria-hidden className={`grid place-items-center rounded-full bg-[#009de0] text-3xl font-bold ring-4 ring-white/40 ${cara}`}>
                       {iniciais(a.nome)}
                     </span>
                   )}
