@@ -70,7 +70,7 @@ export default async function Artigo({
               )}
               <div className="space-y-4 text-lg text-ink/85">
                 {b.paragrafos.map((p) => (
-                  <p key={p}>{p}</p>
+                  <p key={p}>{negrito(p)}</p>
                 ))}
               </div>
             </section>
@@ -112,4 +112,10 @@ export default async function Artigo({
       </article>
     </>
   );
+}
+
+// **texto** no parágrafo aparece a negrito (como no Word do autor, ex.: o início de cada ponto de uma lista).
+function negrito(p: string) {
+  const partes = p.split(/\*\*(.+?)\*\*/);
+  return partes.length === 1 ? p : partes.map((t, i) => (i % 2 ? <strong key={i} className="font-bold text-navy">{t}</strong> : t));
 }

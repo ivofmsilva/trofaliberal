@@ -205,6 +205,39 @@ export const itens: Record<Categoria, Item[]> = {
   // e artigos com página própria neste site (com slug e corpo).
   artigos: [
     {
+      titulo: "Unir para construir: o mito das maiorias, a racionalidade política e o futuro de Bougado",
+      temas: ["camara"],
+      fonte: "José Pedro Reis",
+      autor: "José Pedro Reis",
+      data: "2026-12-11",
+      slug: "unir-para-construir",
+      href: "/imprensa/artigos/unir-para-construir",
+      corpo: [
+        {
+          paragrafos: [
+            "O debate em torno da eventual desagregação da União das Freguesias de Bougado (São Martinho e Santiago) tem sido ciclicamente alimentado por discursos inflamados, saudosismos e promessas de circunstância e muito pouca seriedade, além do bairrismo e de uma alegada rutura com a história. Contudo, quando afastamos o ruído político e olhamos para os factos, para os números e para a obra feita no terreno, torna-se evidente que dividir a maior freguesia do concelho seria um grave retrocesso estratégico. Enfraqueceríamos a posição de Bougado na Trofa em troca de uma ilusão administrativa que a própria realidade já demonstrou assentar em pés de barro que apenas serviria para alimentar um mapa administrativo surgido no século XIX que está longe de acompanhar a realidade de um país que está em constante mudança.",
+            "Não podemos aceitar mais a divisão do país com base numa carta geográfica criada numa época em que um simples telefone era uma miragem… os tempos mudaram, as mentalidades continuam estagnadas, ou então estão encapotadas em agendas pessoais.",
+            "Neste processo, é de elementar justiça destacar a coerência política de quem não cedeu à facilidade do aplauso imediato. A Iniciativa Liberal (IL) Trofa foi a única força política que, desde o primeiro momento, se manifestou frontalmente contra este conjunto de intenções de desagregar. Mesmo correndo o risco de parecer antipopulista num tema emocionalmente sensível, a IL Trofa pautou sempre a sua posição pela racionalidade e pelo rigor, compreendendo aquilo que muitos preferem ignorar: na gestão do interesse público, as paixões locais e os discursos apaixonados têm, muitas vezes, pouco ou mesmo nada de racional.",
+            "Eu prefiro ter uma ou duas catedrais (se me permitem a expressão) a ter apenas meia dúzia de capelinhas que funcionam como feudos pessoais ou então familiares, alimentando o ego dos partidos que mais apoios e pessoas mobilizam.",
+            "Aliás, a suposta vontade popular esmagadora que os defensores da divisão invocavam não resiste a uma análise séria dos números nem do comportamento político pós-eleitoral. Durante muito tempo, tentou fazer-se crer que existia uma maioria incontestável a exigir a separação, sustentada num abaixo-assinado que reuniu cerca de mil assinaturas. Ora, num universo de aproximadamente seis mil habitantes em Santiago de Bougado, mil assinaturas estão muitíssimo longe de representar a \"grande maioria\" que tanto apregoavam, estamos perante uma situação que não passa de fumaça estatística usada para legitimar uma agenda minoritária que o tempo aparentemente tem vindo a dar razão.",
+            "Contudo, mais revelador ainda é o contraste entre o ruído da campanha e o silêncio que se seguiu às eleições autárquicas. O Movimento por Santiago de Bougado, tão presente e reivindicativo na disputa eleitoral, depressa desapareceu de cena assim que os votos foram contados, deixando de se ouvir a sua voz no espaço público. Da mesma forma, apesar de o presidente da Junta de Freguesia de Bougado ter anunciado solenemente que iria mobilizar todas as influências em torno do debate sobre a desagregação e de outras forças políticas, como o movimento A Trofa é de Todos (TdT), terem acenado com a realização de um referendo na campanha eleitoral, o balanço prático até agora é rigorosamente zero. Passado o momento das urnas, nada saiu do papel, provando que a urgência da separação existiu sobretudo como bandeira eleitoral e não como uma prioridade real da população.",
+            "Mas o argumento mais forte contra a divisão não está apenas nas contradições dos seus defensores, está na evidência do que conseguimos construir juntos. A história recente demonstra que as grandes obras estruturantes em Bougado só se tornaram realidade depois da agregação acontecer. Um exemplo paradigmático é a Capela Mortuária de Santiago de Bougado: uma infraestrutura reivindicada há décadas por aquela população, que a antiga junta nunca conseguiu concretizar por manifesta falta de verbas e de escala financeira. Foi precisamente a união de freguesias que permitiu reunir a capacidade orçamental e técnica necessária para tirar do papel anseios antigos que, isoladamente, continuariam adiados.",
+            "Antes da agregação, vivia-se muitas vezes sob uma falsa independência. É certo que existiam duas juntas formalmente independentes, mas na prática estavam completamente dependentes da boa vontade de quem ocupava a Câmara Municipal para pagar as obras mais relevantes e para garantir apoios que não serviam propriamente para promover a vivência e o desenvolvimento da freguesia, mas apenas para assegurar a sua mera sobrevivência financeira.",
+            "É por isso que manter Bougado unido é uma escolha de inteligência estratégica, sustentada em pilares muito concretos:",
+            "**Esta estratégia poderá ser justificada com maior dimensão e peso político:** Ao sermos maiores em área e em população, garantimos uma representatividade determinante no quadro concelhio. Uma freguesia unida tem outra voz, outra estatura institucional e outra capacidade negocial para defender os interesses de todos os bougadenses junto do poder municipal e da administração central, evitando a fragmentação de reivindicações que, separadas, perderiam força e relevância. Não ignoro que S. Martinho de Bougado tem a maioria da população, todavia, com mais pessoas mais peso terá na agenda política concelhia e consolida o seu domínio no território concelhio.",
+            "**Estamos perante maior poder económico e capacidade de investimento:** A manutenção de uma estrutura administrativa unificada permite otimizar custos fixos, evitar a duplicação desnecessária de cargos políticos e concentrar um orçamento muito mais robusto no que realmente faz falta. Com mais receitas próprias e menos despesa corrente dispersa em burocracia, a Junta ganha músculo financeiro para executar obras estruturantes, requalificar o espaço público e apoiar de forma consistente o tecido associativo.",
+            "**Verdadeira autonomia e menor dependência da Câmara:** A verdadeira independência mede-se pela capacidade de decidir e executar sem ter de estender a mão a cada passo. Uma junta de freguesia forte, com escala e meios próprios, não fica refém de transferências pontuais ou do alinhamento político com o executivo camarário para resolver os problemas das pessoas. Dividir Bougado em duas freguesias menores significaria regressar ao passado: criar estruturas frágeis, condenadas a gerir escassos recursos e inevitavelmente subalternizadas perante o município.",
+            "Por fim, convém desfazer um equívoco recorrente: o sentido de pertença, o orgulho bairrista e as tradições de São Martinho e de Santiago não precisam de uma linha no mapa administrativo para sobreviverem ou prosperarem. A identidade de cada antiga freguesia vive nas suas gentes, nas suas coletividades, nas suas paróquias, nas suas festas e na sua memória coletiva, tudo elementos que continuam intactos e que merecem ser valorizados, enquanto a proximidade administrativa aos cidadãos permanece plenamente assegurada pelo funcionamento dos dois polos de atendimento.",
+            "Num tempo em que a escala é decisiva para afirmar territórios, atrair investimento e responder com eficácia aos desafios sociais e urbanos, a força de Bougado reside na sua coesão. Em vez de cedermos a nostalgias estéreis ou a promessas de campanha que morrem no dia seguinte às eleições, devemos escolher o caminho da racionalidade: consolidar uma freguesia grande, financeiramente robusta, verdadeiramente autónoma e capaz de construir, por si própria, o futuro que os bougadenses merecem.",
+          ],
+        },
+      ],
+      imagens: [
+        { src: "/images/artigos/unir-para-construir-titulo.webp", w: 1080, h: 1350, alt: "Imagem do artigo: «Unir para construir», de José Pedro Reis, Iniciativa Liberal Trofa." },
+        { src: "/images/artigos/unir-para-construir-frase.webp", w: 1080, h: 1350, alt: "Frase do artigo: «Eu prefiro ter uma ou duas catedrais (se me permitem a expressão) a ter apenas meia dúzia de capelinhas…»" },
+      ],
+    },
+    {
       titulo: "Todos PS diferentes, todos PS calados",
       temas: ["democracia", "camara"],
       fonte: "Bruno Magalhães",
@@ -925,6 +958,7 @@ export function autorDe(i: Item): string | undefined {
 // filtro sozinho; juntar aqui a foto dele (sem foto aparecem as iniciais).
 export const FOTOS_AUTORES: Record<string, string> = {
   "Diamantino Costa": "/images/autores/diamantino-costa.webp",
+  "José Pedro Reis": "/images/equipa/jose-pedro-reis.png",
   "Bruno Magalhães": "/images/equipa/bruno-magalhaes.png",
   "Ivo Silva": "/images/equipa/ivo-silva.png",
 };
