@@ -235,6 +235,7 @@ export const itens: Record<Categoria, Item[]> = {
       imagens: [
         { src: "/images/artigos/unir-para-construir-titulo.webp", w: 1080, h: 1350, alt: "Imagem do artigo: «Unir para construir», de José Pedro Reis, Iniciativa Liberal Trofa." },
         { src: "/images/artigos/unir-para-construir-frase.webp", w: 1080, h: 1350, alt: "Frase do artigo: «Eu prefiro ter uma ou duas catedrais (se me permitem a expressão) a ter apenas meia dúzia de capelinhas…»" },
+        { src: "/images/artigos/unir-para-construir-frase-2.webp", w: 1080, h: 1350, alt: "Frase do artigo: «A força de Bougado reside na sua coesão.»" },
       ],
     },
     {
