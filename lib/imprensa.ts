@@ -39,6 +39,8 @@ export type Item = {
   temas?: Tema[];
   // Artigos com página própria: quem assina e as imagens para partilhar (aparecem no fim do artigo).
   autor?: string;
+  // Artigos que saíram num jornal: link para o artigo no site do jornal (aparece no fim da página).
+  original?: string;
   imagens?: { src: string; w: number; h: number; alt: string }[];
 };
 

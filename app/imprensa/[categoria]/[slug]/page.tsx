@@ -80,6 +80,13 @@ export default async function Artigo({
             </section>
           ))}
         </div>
+        {item.original && (
+          <p className="mt-10">
+            <a href={item.original} target="_blank" rel="noopener noreferrer" className="font-bold text-navy underline underline-offset-4 hover:text-pink">
+              Ler o artigo original no jornal {item.fonte?.split(" · ")[1] ?? "onde foi publicado"} →
+            </a>
+          </p>
+        )}
         {cat.nota && item.autor && <p className="mt-10 text-sm text-ink/60">{cat.nota}</p>}
         {item.imagens && (
           <section className="mt-14" aria-label="Imagens do artigo">
