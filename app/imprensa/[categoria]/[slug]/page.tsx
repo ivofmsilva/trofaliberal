@@ -83,7 +83,8 @@ export default async function Artigo({
         {item.original && (
           <p className="mt-10">
             <a href={item.original} target="_blank" rel="noopener noreferrer" className="font-bold text-navy underline underline-offset-4 hover:text-pink">
-              Ler o artigo original no jornal {item.fonte?.split(" · ")[1] ?? "onde foi publicado"} →
+              {new URL(item.original).pathname === "/" ? "Ir ao site do jornal" : "Ler o artigo original no jornal"}{" "}
+              {item.fonte?.split(" · ")[1] ?? "onde foi publicado"} →
             </a>
           </p>
         )}

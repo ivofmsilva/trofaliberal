@@ -40,6 +40,7 @@ export type Item = {
   // Artigos com página própria: quem assina e as imagens para partilhar (aparecem no fim do artigo).
   autor?: string;
   // Artigos que saíram num jornal: link para o artigo no site do jornal (aparece no fim da página).
+  // Enquanto o jornal não o puser online, pode ser só o endereço do site do jornal (o texto do link muda).
   original?: string;
   imagens?: { src: string; w: number; h: number; alt: string }[];
 };
@@ -212,6 +213,7 @@ export const itens: Record<Categoria, Item[]> = {
       fonte: "Diamantino Costa · O Notícias da Trofa",
       autor: "Diamantino Costa",
       data: "2026-12-19",
+      original: "https://www.onoticiasdatrofa.pt/",
       slug: "a-palavra-nao-basta",
       href: "/imprensa/artigos/a-palavra-nao-basta",
       corpo: [
