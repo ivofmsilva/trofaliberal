@@ -62,6 +62,10 @@ export default async function Artigo({
       <PageHero eyebrow={[cat.titulo, data].filter(Boolean).join(" · ")} title={item.titulo} />
       <article className="mx-auto max-w-3xl px-4 py-16 sm:px-6">
         {item.autor && <p className="mb-8 text-lg font-bold text-navy">Por {item.autor}</p>}
+        {/* Artigos que também saíram num jornal: a fonte é "Autor · Jornal" (ex.: os do Diamantino n'O Notícias da Trofa). */}
+        {item.autor && item.fonte?.includes(" · ") && (
+          <p className="-mt-6 mb-8 text-sm text-ink/60">Publicado também no jornal {item.fonte.split(" · ")[1]}.</p>
+        )}
         <div className="space-y-10">
           {item.corpo.map((b, i) => (
             <section key={i}>
