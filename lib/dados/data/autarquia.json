@@ -1,6 +1,14 @@
 {
- "recolhido": "2026-12-14T14:31:25.569Z",
+ "recolhido": "2026-12-21T10:31:53.584Z",
  "camara": [
+  {
+   "tipo": "camara-ata",
+   "ano": 2026,
+   "data": null,
+   "numero": null,
+   "ficheiro": "Ata_2026-28",
+   "url": "https://mun-trofa.pt/upload_files/1/1/Munic%C3%ADpio/C%C3%A2mara%20Municipal/Reuni%C3%B5es%20de%20C%C3%A2mara/Atas/2026/Ata_2026-28.pdf"
+  },
   {
    "tipo": "camara-ata",
    "ano": 2026,
@@ -1652,6 +1660,14 @@
    "ficheiro": "0Atas2017-0",
    "url": "https://mun-trofa.pt/upload_files/1/1/documentos/Atas/2017/0Atas2017-0.PDF",
    "indice": 0
+  },
+  {
+   "tipo": "camara-deliberacoes",
+   "ano": 2026,
+   "data": "2026-12-17",
+   "numero": null,
+   "ficheiro": "Deliberações Ata 29_2026, 17 de dezembro",
+   "url": "https://mun-trofa.pt/upload_files/1/1/Munic%C3%ADpio/C%C3%A2mara%20Municipal/Reuni%C3%B5es%20de%20C%C3%A2mara/deliberacoes/2026/Delibera%C3%A7%C3%B5es%20Ata%2029_2026%2C%2017%20de%20dezembro.pdf"
   },
   {
    "tipo": "camara-deliberacoes",
