@@ -11,7 +11,6 @@ import CarrosselBanners from "@/components/CarrosselBanners";
 import BannerHabitacao from "@/components/BannerHabitacao";
 import BannerImpostos from "@/components/BannerImpostos";
 import BannerMetro from "@/components/BannerMetro";
-import BannerNatal from "@/components/BannerNatal";
 import InstagramImage from "@/components/InstagramImage";
 import PedirConvite from "@/components/PedirConvite";
 import { BannerArtigo, BannerAviso, BannerComemoracao, BannerFesta, BannerMomento } from "@/components/BannerComemoracao";
@@ -146,7 +145,6 @@ export default function Home() {
             "Trofa no topo da Educação",
             "Construir para o futuro",
             "Impostos na Trofa",
-            "Packs de Natal",
           ]}
         >
           {[
@@ -159,7 +157,6 @@ export default function Home() {
             <BannerEducacao key="educacao" />,
             <BannerHabitacao key="habitacao" />,
             <BannerImpostos key="impostos" />,
-            <BannerNatal key="natal" />,
           ]}
         </CarrosselBanners>
       </div>

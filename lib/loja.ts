@@ -65,7 +65,7 @@ export const packsNatal: PackNatal[] = [
     imagem: "/images/loja/pack-natal-a.webp",
     alt: "Pack de Natal: camisola, gorro e cachecol de malha azul-marinho com a frase O Natal é liberal",
     tamanhos: ["XS", "S", "M", "L", "XL", "XXL"],
-    disponivel: true,
+    disponivel: false,
   },
   {
     id: "b",

@@ -204,7 +204,6 @@ export const comemoracoes: Comemoracao[] = [
       "Neste Natal lembramo-nos também de quem o passa sozinho, de quem está longe e de quem trabalha nestes dias para que os outros possam estar com a família.",
       { imagem: fotos.natal },
       "No núcleo, o Natal tem as suas tradições: o jantar com os núcleos do distrito e o Porto Liberal, com pão de ló e vinho do Porto, que não falha desde 2021.",
-      { link: "Ver os packs de Natal da loja →", href: "/loja#natal" },
     ],
     fecho: "Feliz Natal e boas festas!",
     imagem: fotos.natal,

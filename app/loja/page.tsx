@@ -7,7 +7,7 @@ import { merchandising, packsNatal } from "@/lib/loja";
 
 export const metadata: Metadata = {
   title: "Loja — Iniciativa Liberal Trofa",
-  description: "A loja da Iniciativa Liberal Trofa: roupa, packs de Natal e artigos liberais. Compra e apoia o núcleo.",
+  description: "A loja da Iniciativa Liberal Trofa: roupa e artigos liberais. Compra e apoia o núcleo.",
 };
 
 type Produto = {
@@ -74,7 +74,7 @@ export default function Loja() {
         title="Bem-vindo(a) à nossa loja!"
         image={{ src: "/images/loja/hero.jpeg", alt: "Apoiantes da IL Trofa com bandeiras", w: 730, h: 912 }}
       >
-        Pins, canecas, t-shirts e malhas de Natal: tudo para mostrares, com orgulho, de que lado da liberdade
+        Pins, canecas e t-shirts: tudo para mostrares, com orgulho, de que lado da liberdade
         estás.
       </PageHero>
 
@@ -83,7 +83,7 @@ export default function Loja() {
         <h2 className="font-display mt-3 text-4xl font-bold text-navy md:text-5xl">
           Artigos da Trofa
         </h2>
-        <ul className="mt-10 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
+        <ul className={`mt-10 grid grid-cols-2 gap-3 sm:gap-6 ${produtos.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
           {produtos.map((p) => (
             <li key={p.nome} id={p.id} className="flex scroll-mt-24 flex-col overflow-hidden rounded-2xl bg-navy text-white">
               <Image
