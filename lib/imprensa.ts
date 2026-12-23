@@ -213,7 +213,7 @@ export const itens: Record<Categoria, Item[]> = {
       fonte: "Diamantino Costa · O Notícias da Trofa",
       autor: "Diamantino Costa",
       data: "2026-12-19",
-      original: "https://www.onoticiasdatrofa.pt/",
+      original: "https://www.onoticiasdatrofa.pt/a-palavra-nao-basta/",
       slug: "a-palavra-nao-basta",
       href: "/imprensa/artigos/a-palavra-nao-basta",
       corpo: [
