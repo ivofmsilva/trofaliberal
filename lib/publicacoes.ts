@@ -10,9 +10,9 @@ export type Publicacao = {
   h: number;
 };
 
-// As três mais recentes do @liberaltrofa (atualizado a 04/12/2026).
+// As três mais recentes do @liberaltrofa (atualizado a 26/12/2026).
 export const ultimasPublicacoes: Publicacao[] = [
-  { id: "Dgiaxn2xOSh", alt: "Novo artigo de opinião: «Todos PS diferentes, todos PS calados», de Bruno Magalhães, da Iniciativa Liberal Trofa. «O que me surpreendeu naquela Assembleia Municipal não foi a aprovação do orçamento por unanimidade. Foi o silêncio que a antecedeu.» Lê o artigo completo em trofaliberal.pt.", w: 1080, h: 1350 },
-  { id: "DgX8z7dAqP7", alt: "Última chamada para o Jantar de Natal dos núcleos liberais do distrito do Porto, em forma de cartão de embarque: sábado, 5 de dezembro, 20h, Casa da Agra, Maia, com a presença da presidente Mariana Leitão. Inscrições até quarta, 2 de dezembro.", w: 1080, h: 1350 },
-  { id: "DgSSaIcsMUq", alt: "Livres de amarras, ou Fazemos? Novo artigo de opinião de Ivo Silva sobre o movimento «A Trofa é de Todos».", w: 1080, h: 1350 },
+  { id: "DhU9He5oGB3", alt: "Feliz Natal, a todos os trofenses! Membros da Iniciativa Liberal Trofa juntos no brinde de Natal, com a torre iluminada da Senhora das Dores atrás: um cálice de vinho do Porto, uma fatia de pão de ló e boa companhia.", w: 1080, h: 1440 },
+  { id: "DhOSmEwoImH", alt: "Porto Liberal, 6.ª edição: um brinde de Natal com pão de ló e vinho do Porto, a 23 de dezembro, às 18h30, no Parque Nossa Senhora das Dores, na Trofa. «O Natal é tradição. O brinde é Liberal.»", w: 1080, h: 1350 },
+  { id: "DhIL7TnILxm", alt: "Acordo de governação: «Os trofenses não são meros espectadores de um entendimento entre duas forças políticas.» Diamantino Costa, Iniciativa Liberal Trofa, no artigo «A palavra não basta», n'O Notícias da Trofa.", w: 1080, h: 1350 },
 ];
